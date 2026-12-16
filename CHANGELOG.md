@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.1.3] - 2026-12-15
+
+- The data lives at github.com/yavapy/yavapy-data, not github.com/east-van-ai.
+- The workflows run the harvester's v0.1.3, from github.com/yavapy/yavapy-harvester.
+- A run queued behind another starts from the latest `main`.
+
 ## [0.1.2] - 2026-11-16
 
 - The workflows run the harvester's v0.1.2.
