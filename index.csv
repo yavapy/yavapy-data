@@ -71393,26 +71393,26 @@ licensespring,44366134,,,,,,,,,,,,
 up42-py,44366131,,,,2026-10-26T06:38:24+00:00,,,,,,,,
 libreflow-extensions-melvile-utilities,44366116,,,,,,,,,,,,
 minitrain,44366102,,,,,,,,,,,,
-rfl-web,44366096,1.10.0,Rackslab Foundation Library: web package,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: System Administrators; Programming Language :: Python :: 3; Topic :: System :: Systems Administration,2026-10-29T10:43:22+00:00,,https://github.com/rackslab/RFL,v1.10.0,0,,,LGPL-3.0,"utility, basic"
-rfl-settings,44366093,1.10.0,Rackslab Foundation Library: settings package,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: System Administrators; Programming Language :: Python :: 3; Topic :: System :: Systems Administration,2026-10-29T10:43:08+00:00,,https://github.com/rackslab/RFL,v1.10.0,0,,,LGPL-3.0,"utility, basic"
-samplemaker-sparrow,44366092,,,,,,,,,,,,
-rfl-permissions,44366076,1.10.0,Rackslab Foundation Library: permissions package,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: System Administrators; Programming Language :: Python :: 3; Topic :: System :: Systems Administration,2026-10-29T10:42:55+00:00,,https://github.com/rackslab/RFL,v1.10.0,0,,,LGPL-3.0,"utility, basic"
-rfl-log,44366057,1.10.0,Rackslab Foundation Library: log package,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: System Administrators; Programming Language :: Python :: 3; Topic :: System :: Systems Administration,2026-10-29T10:42:43+00:00,,https://github.com/rackslab/RFL,v1.10.0,0,,,LGPL-3.0,"utility, basic"
-swarmauri-llm-anthropic,44366046,,,,,,,,,,,,
-rfl-core,44366042,1.10.0,Rackslab Foundation Library: core package,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: System Administrators; Programming Language :: Python :: 3; Topic :: System :: Systems Administration,2026-10-29T10:42:16+00:00,,https://github.com/rackslab/RFL,v1.10.0,0,,,LGPL-3.0,"utility, basic"
-rfl-build,44366025,1.10.0,Rackslab Foundation Library: build package,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: System Administrators; Programming Language :: Python :: 3; Topic :: System :: Systems Administration,2026-10-29T10:40:35+00:00,,https://github.com/rackslab/RFL,v1.10.0,0,,,LGPL-3.0,"utility, basic"
-rfl-authentication,44365999,1.10.0,Rackslab Foundation Library: authentication package,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: System Administrators; Programming Language :: Python :: 3; Topic :: System :: Systems Administration,2026-10-29T10:40:07+00:00,,https://github.com/rackslab/RFL,v1.10.0,0,,,LGPL-3.0,"utility, basic"
-apexmusic,44365979,,,,,,,,,,,,
-pylibczirw,44365965,,,,,,,,,,,,
-coraplex,44365949,,,,2026-11-02T21:44:21+00:00,,,,,,,,
-swarmauri-llm-ai21,44365938,,,,,,,,,,,,
-sa-id-validator,44365935,,,,,,,,,,,,
-transcript-md,44365934,,,,2026-11-12T04:18:45+00:00,,,,,,,,
-awslabs-cloudformation-mcp-server,44365926,,,,,,,,,,,,
-semantic-digital-twin,44365922,,,,2026-11-02T21:48:38+00:00,,,,,,,,
-yimo-kit,44365900,,,,,,,,,,,,
-swarmauri-keyproviders-mirrored,44365866,,,,,,,,,,,,
-partsouq-api,44365861,,,,,,,,,,,,
+rfl-web,44366096,1.11.0,Rackslab Foundation Library: web package,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: System Administrators; Programming Language :: Python :: 3; Topic :: System :: Systems Administration,2026-11-30T09:21:51+00:00,2026-12-17T19:22:53+00:00,https://github.com/rackslab/RFL,v1.11.0,0,,,LGPL-3.0,"utility, basic"
+rfl-settings,44366093,1.11.0,Rackslab Foundation Library: settings package,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: System Administrators; Programming Language :: Python :: 3; Topic :: System :: Systems Administration,2026-11-30T09:21:42+00:00,2026-12-17T19:22:53+00:00,https://github.com/rackslab/RFL,v1.11.0,0,,,LGPL-3.0,"utility, basic"
+samplemaker-sparrow,44366092,,,,2026-11-30T09:21:41+00:00,2026-12-17T19:22:53+00:00,,,,,,,
+rfl-permissions,44366076,1.11.0,Rackslab Foundation Library: permissions package,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: System Administrators; Programming Language :: Python :: 3; Topic :: System :: Systems Administration,2026-11-30T09:21:30+00:00,2026-12-17T19:22:53+00:00,https://github.com/rackslab/RFL,v1.11.0,0,,,LGPL-3.0,"utility, basic"
+rfl-log,44366057,1.11.0,Rackslab Foundation Library: log package,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: System Administrators; Programming Language :: Python :: 3; Topic :: System :: Systems Administration,2026-11-30T09:21:17+00:00,2026-12-17T19:22:53+00:00,https://github.com/rackslab/RFL,v1.11.0,0,,,LGPL-3.0,"utility, basic"
+swarmauri-llm-anthropic,44366046,,,,2026-11-30T09:21:06+00:00,2026-12-17T19:22:53+00:00,,,,,,,
+rfl-core,44366042,1.11.0,Rackslab Foundation Library: core package,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: System Administrators; Programming Language :: Python :: 3; Topic :: System :: Systems Administration,2026-11-30T09:21:05+00:00,2026-12-17T19:22:53+00:00,https://github.com/rackslab/RFL,v1.11.0,0,,,LGPL-3.0,"utility, basic"
+rfl-build,44366025,1.11.0,Rackslab Foundation Library: build package,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: System Administrators; Programming Language :: Python :: 3; Topic :: System :: Systems Administration,2026-11-30T09:20:52+00:00,2026-12-17T19:22:53+00:00,https://github.com/rackslab/RFL,v1.11.0,0,,,LGPL-3.0,"utility, basic"
+rfl-authentication,44365999,1.11.0,Rackslab Foundation Library: authentication package,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: System Administrators; Programming Language :: Python :: 3; Topic :: System :: Systems Administration,2026-11-30T09:20:36+00:00,2026-12-17T19:22:53+00:00,https://github.com/rackslab/RFL,v1.11.0,0,,,LGPL-3.0,"utility, basic"
+apexmusic,44365979,1.0.1,A dark music brand,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12,2026-11-30T09:19:42+00:00,2026-12-17T19:22:53+00:00,,,,,,,"music, machine, audio, ai, lyrics"
+pylibczirw,44365965,,,,2026-11-30T09:19:19+00:00,2026-12-17T19:22:53+00:00,,,,,,,
+coraplex,44365949,,,,2026-11-30T09:18:58+00:00,2026-12-17T19:22:53+00:00,,,,,,,
+swarmauri-llm-ai21,44365938,,,,2026-11-30T09:18:42+00:00,2026-12-17T19:22:53+00:00,,,,,,,
+sa-id-validator,44365935,,,,2026-11-30T09:18:35+00:00,2026-12-17T19:22:53+00:00,,,,,,,
+transcript-md,44365934,,,,2026-11-30T09:18:33+00:00,2026-12-17T19:22:53+00:00,,,,,,,
+awslabs-cloudformation-mcp-server,44365926,,,,,2026-12-17T19:22:53+00:00,,,,,,,
+semantic-digital-twin,44365922,,,,2026-11-30T09:18:21+00:00,2026-12-17T19:22:53+00:00,,,,,,,
+yimo-kit,44365900,,,,2026-11-30T09:17:12+00:00,2026-12-17T19:22:53+00:00,,,,,,,
+swarmauri-keyproviders-mirrored,44365866,,,,2026-11-30T09:16:12+00:00,2026-12-17T19:22:53+00:00,,,,,,,
+partsouq-api,44365861,,,,2026-11-30T09:16:06+00:00,2026-12-17T19:22:53+00:00,,,,,,,
 django-magicauth,44365856,,,,2026-11-30T09:15:57+00:00,2026-12-17T19:07:44+00:00,,,,,,,
 krrood-compute-resources,44365853,,,,2026-11-30T09:15:49+00:00,2026-12-17T19:07:44+00:00,,,,,,,
 economize,44365849,,,,2026-11-30T09:15:36+00:00,2026-12-17T19:07:44+00:00,,,,,,,
