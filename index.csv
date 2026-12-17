@@ -21,7 +21,7 @@ yamlguard,45262946,3.5.2,"Validate YAML files for syntax, linting, and security 
 distribution-algebra,45262943,,,,,,,,,,,,
 rsbt,45262942,,,,2026-11-24T23:45:51+00:00,,,,,,,,
 half-orm-dev,45262937,,,,2026-10-29T13:47:35+00:00,,,,,,,,
-haindy,45262936,0.10.1,Autonomous AI Testing Agent with multi-agent architecture,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Quality Assurance; Topic :: Software Development :: Testing; Topic :: Software Development :: Testing :: Acceptance,2026-12-16T12:51:52+00:00,,https://github.com/Haindy/haindy,v0.10.1,6,haindy/skills/haindy/SKILL.md,,MIT,"testing, automation, ai, multi-agent, desktop-automation"
+haindy,45262936,0.11.0,Autonomous AI Testing Agent with multi-agent architecture,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Quality Assurance; Topic :: Software Development :: Testing; Topic :: Software Development :: Testing :: Acceptance,2026-12-17T09:50:54+00:00,2026-12-17T10:22:43+00:00,https://github.com/Haindy/haindy,v0.11.0,6,haindy/skills/haindy/SKILL.md,,MIT,"testing, automation, ai, multi-agent, desktop-automation"
 closeyourit,45262935,,,,2026-10-25T20:08:16+00:00,,,,,,,,
 ispravime-mcp,45262930,,,,,,,,,,,,
 extension-36,45262925,,,,,,,,,,,,
@@ -81,7 +81,7 @@ tree-sitter-aspx,45262647,,,,,,,,,,,,
 tokemizer-sdk,45262638,,,,,,,,,,,,
 arthur-observability-sdk,45262631,,,,2026-11-15T16:21:40+00:00,,,,,,,,
 polar-sdk,45262624,,,,2026-12-04T13:23:06+00:00,,,,,,,,
-mulebox,45262621,1.139.1,"Send AI coding agents' builds and tests to Linux machines on your network, through one queue",Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Testing,2026-12-16T19:06:17+00:00,,https://github.com/typerhack/mulebox,v1.139.1,2,skills/mulebox/SKILL.md,,MIT,
+mulebox,45262621,1.144.0,"Send AI coding agents' builds and tests to Linux machines on your network, through one queue",Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Testing,2026-12-17T09:43:24+00:00,2026-12-17T10:22:43+00:00,https://github.com/typerhack/mulebox,v1.144.0,2,skills/mulebox/SKILL.md,,MIT,
 rhoella-cldr,45262619,,,,,,,,,,,,
 netbox-firmware,45262617,,,,,,,,,,,,
 ntc-cli,45262614,,,,2026-11-05T14:24:32+00:00,,,,,,,,
