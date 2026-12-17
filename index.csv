@@ -155980,16 +155980,16 @@ adaptive-classifier,42002521,,,,2026-10-09T03:54:39+00:00,2026-12-17T12:52:52+00
 sagadeck,42002511,1.5.0,"Apresentações a partir de YAML: HTML animado, PowerPoint editável, PDF e roteiro — com temas, pictogramas e gráficos gerados na hora.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Education; Operating System :: OS Independent; Programming Language :: JavaScript; Programming Language :: Python :: 3; Topic :: Multimedia :: Graphics :: Presentation; Topic :: Office/Business :: Office Suites,2026-10-09T03:54:16+00:00,2026-12-17T12:52:52+00:00,https://github.com/naruminho/sagadeck,v1.5.0,1,SKILL.md,,MIT,"agents, deck, llm, powerpoint, pptx, presentation, slides, yaml"
 arm-test-data,42002483,,,,2026-10-09T03:52:57+00:00,2026-12-17T12:52:52+00:00,,,,,,,
 yalper,42002473,,,,2026-10-09T03:52:46+00:00,2026-12-17T12:52:52+00:00,,,,,,,
-autoware-carla-egodriver,42002400,,,,,,,,,,,,
-svromutils,42002356,,,,,,,,,,,,
-emgena-scan,42002316,,,,,,,,,,,,
-musatop,42002311,,,,,,,,,,,,
-bk-kms-sdk,42002284,,,,,,,,,,,,
-rulestamp-config-dsl-lint-snippet-pack,42002279,,,,,,,,,,,,
-rulestamp-bitnami-image-catalog-gate,42002274,,,,,,,,,,,,
-rulestamp-renpy-release-gate,42002269,,,,,,,,,,,,
-claude-code-multi-account-core,42002259,,,,,,,,,,,,
-rulestamp-crypto-export-notice-lint,42002254,,,,,,,,,,,,
+autoware-carla-egodriver,42002400,,,,,2026-12-17T13:07:52+00:00,,,,,,,
+svromutils,42002356,,,,2026-10-09T01:45:17+00:00,2026-12-17T13:07:52+00:00,,,,,,,
+emgena-scan,42002316,1.0.0,100% Offline Static AST Security & SRE Incident Scanner for Python & Cloud Infrastructure,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.9; Topic :: Security; Topic :: Software Development :: Quality Assurance,2026-10-09T03:47:32+00:00,2026-12-17T13:07:52+00:00,https://github.com/emgena/emgena-scan,,,,,,"mcp, ast, static-analysis, sre, security, linter, cursor, claude, fastapi, redis"
+musatop,42002311,,,,2026-10-09T03:47:22+00:00,2026-12-17T13:07:52+00:00,,,,,,,
+bk-kms-sdk,42002284,,,,2026-10-09T03:46:24+00:00,2026-12-17T13:07:52+00:00,,,,,,,
+rulestamp-config-dsl-lint-snippet-pack,42002279,0.1.6,"Your config files are never compiled — nothing fails until deploy. 36 snippets and 28 lint rules for 9 of them, inside the editor, offline. (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-09T03:46:22+00:00,2026-12-17T13:07:52+00:00,,,,,,,"microprofile, toml, devicetree, renpy, autohotkey"
+rulestamp-bitnami-image-catalog-gate,42002274,1.0.2,"Finds the Bitnami image lines that broke on 2025-09-29, when versioned docker.io/bitnami tags moved to the frozen docker.io/bitnamilegacy archive (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-09T03:45:51+00:00,2026-12-17T13:07:52+00:00,,,,,,,"bitnami, bitnamilegacy, docker compose, helm values, kubernetes, dockerfile, imagepullbackoff"
+rulestamp-renpy-release-gate,42002269,1.0.7,Find the .rpy lines that compile clean and only break inside a player's save (bundled Node.js runtime),Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-09T03:45:41+00:00,2026-12-17T13:07:52+00:00,,,,,,,"renpy, visual novel, rpy, game, lint"
+claude-code-multi-account-core,42002259,,,,2026-10-09T03:45:33+00:00,2026-12-17T13:07:52+00:00,,,,,,,
+rulestamp-crypto-export-notice-lint,42002254,1.0.4,Ten checks on the export paragraph of a repository that ships encryption (bundled Node.js runtime),Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-09T03:45:17+00:00,2026-12-17T13:07:52+00:00,,,,,,,"export control, ear, encryption, bis, eccn, open source compliance"
 mcp-changeatlas,42002249,,,,,,,,,,,,
 nickalgo,42002242,,,,,,,,,,,,
 kxco-verify,42002229,,,,,,,,,,,,
