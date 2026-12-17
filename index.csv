@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-intaglio-atac,45243421,,,,,,,,,,,,
-bankai-auto-arima,45243403,,,,,,,,,,,,
-riseonly-sdk,45243395,,,,,,,,,,,,
-repull-sdk,45243392,,,,2026-11-27T12:23:21+00:00,,,,,,,,
-ovok-sdk,45243389,,,,2026-12-08T09:49:47+00:00,,,,,,,,
-jupyterlab-a11y-checker,45243386,,,,,,,,,,,,
-mentiloop,45243381,1.0.12,"Persistent, cross-device autonomous coding agent with Desktop GUI, SQLite control plane, KV-cache two-stage compaction, and 50k-file repo intelligence",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Code Generators,2026-12-15T07:17:37+00:00,,https://github.com/Zane-L/MentiLoop-Releases,v1.0.12,0,,,NOASSERTION,"ai-agent, coding-agent, autonomous-agent, cli, sqlite, kv-cache, mcp"
-inventing-machine,45243380,,,,,,,,,,,,
-lazaret-ml,45243377,,,,2026-12-13T23:33:06+00:00,,,,,,,,
-bookbind,45243374,,,,,,,,,,,,
+intaglio-atac,45243421,,,,2026-12-17T02:03:18+00:00,2026-12-17T02:37:38+00:00,,,,,,,
+bankai-auto-arima,45243403,,,,2026-12-17T02:02:49+00:00,2026-12-17T02:37:38+00:00,,,,,,,
+riseonly-sdk,45243395,,,,2026-12-17T02:33:29+00:00,2026-12-17T02:37:38+00:00,,,,,,,
+repull-sdk,45243392,,,,2026-12-17T02:02:03+00:00,2026-12-17T02:37:38+00:00,,,,,,,
+ovok-sdk,45243389,,,,2026-12-08T09:49:47+00:00,2026-12-17T02:37:38+00:00,,,,,,,
+jupyterlab-a11y-checker,45243386,,,,2026-12-17T02:01:34+00:00,2026-12-17T02:37:38+00:00,,,,,,,
+mentiloop,45243381,1.0.24,"Persistent, cross-device autonomous coding agent with Desktop GUI, SQLite control plane, KV-cache two-stage compaction, and 50k-file repo intelligence",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Code Generators,2026-12-17T02:01:26+00:00,2026-12-17T02:37:38+00:00,https://github.com/Zane-L/MentiLoop-Releases,v1.0.24,0,,,NOASSERTION,"ai-agent, coding-agent, autonomous-agent, cli, sqlite, kv-cache, mcp"
+inventing-machine,45243380,,,,2026-12-17T02:01:19+00:00,2026-12-17T02:37:38+00:00,,,,,,,
+lazaret-ml,45243377,,,,2026-12-17T02:19:40+00:00,2026-12-17T02:37:38+00:00,,,,,,,
+bookbind,45243374,,,,2026-12-17T02:00:53+00:00,2026-12-17T02:37:38+00:00,,,,,,,
 uvpq,45243371,,,,,,,,,,,,
 hl-replay,45243368,,,,,,,,,,,,
 hmz,45243358,0.4.0,The agent flow system for token maxxing.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development; Typing :: Typed,2026-12-14T23:25:56+00:00,,https://github.com/humanfia/humanize,v0.4.0,2,.claude/skills/prot-coding/SKILL.md,agent; ai-agents; claude-code; codex; coding-agents; flow; harness; infra; llm; python; system; workflow,Apache-2.0,"agents, ai, claude-code, codex, coding-agents, infrastructure, llm, scheduling, tui"
