@@ -394,7 +394,7 @@ qpiai-opt,45239643,,,,2026-10-26T11:23:32+00:00,,,,,,,,
 bricksentry-mcp,45239640,,,,2026-11-17T03:01:16+00:00,,,,,,,,
 bricksentry,45239637,,,,2026-11-17T03:01:14+00:00,,,,,,,,
 tigrbl-codec-h265,45239607,,,,,,,,,,,,
-praxos-audit,45239601,0.6.0,"Horoscode, by Praxos: reads your own coding-agent sessions locally and tells you which of 16 builder types you are.",Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3,2026-12-14T22:17:36+00:00,,https://github.com/praxosAi/horoscode,v0.6.0,1,SKILL.md,,MIT,"claude-code, codex, gemini, coding-agents, developer-tools"
+praxos-audit,45239601,0.6.1,"Horoscode, by Praxos: reads your own coding-agent sessions locally and tells you which of 16 builder types you are.",Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3,2026-12-17T00:03:20+00:00,2026-12-17T01:52:38+00:00,https://github.com/praxosAi/horoscode,v0.6.1,1,SKILL.md,,MIT,"claude-code, codex, gemini, coding-agents, developer-tools"
 latentrace-financial-osint-mcp,45239600,,,,,,,,,,,,
 rdra-ish,45239594,,,,,,,,,,,,
 viva-mcp,45239592,,,,,,,,,,,,
