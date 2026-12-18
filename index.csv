@@ -159074,16 +159074,16 @@ physicalai-train,41973370,,,,2026-10-08T13:49:46+00:00,2026-12-18T15:22:58+00:00
 pysigma-backend-carbonblack,41973353,,,,2026-10-08T13:48:40+00:00,2026-12-18T15:22:58+00:00,,,,,,,
 dtw-python,41973340,,,,2026-10-08T13:48:24+00:00,2026-12-18T15:22:58+00:00,,,,,,,
 seofee,41973292,,,,2026-10-08T13:47:47+00:00,2026-12-18T15:22:58+00:00,,,,,,,
-oneport-review,41973259,,,,,,,,,,,,
-zero-ai-cli,41973175,,,,,,,,,,,,
-codelattice,41973137,,,,,,,,,,,,
-sase-listen,41973128,,,,,,,,,,,,
-pysigma-backend-cortexxdr,41973127,,,,,,,,,,,,
-fluidattacks-core-aio,41973106,,,,,,,,,,,,
-open-harness-suite,41973094,,,,,,,,,,,,
-open-harness-scopelens,41973086,,,,,,,,,,,,
-kikyo-notebook,41973085,,,,,,,,,,,,
-open-harness-testlens,41973072,,,,,,,,,,,,
+oneport-review,41973259,1.3.0,AI-powered code review for teams without a senior engineer,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Software Development :: Quality Assurance,2026-10-08T13:47:19+00:00,2026-12-18T15:38:07+00:00,https://github.com/oneport/oneport-review,,,,,,"code-review, ai, static-analysis, claude, anthropic"
+zero-ai-cli,41973175,1.1.6,ZeroAI - 终端 AI 编程助手（多专家协作·语音对话·文档生成·安全审计）,Environment :: Console; Intended Audience :: Developers; Intended Audience :: Science/Research; Intended Audience :: System Administrators; License :: OSI Approved :: Apache Software License; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: C; Programming Language :: Other; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Security; Topic :: Software Development :: Code Generators; Topic :: Terminals :: Terminal Emulators/X Terminals; Topic :: Text Processing :: Markup :: Markdown,2026-09-15T08:40:09+00:00,2026-12-18T15:38:07+00:00,https://github.com/gt17641001169-design/zero-ai,,,,,Apache-2.0,"ai, cli, assistant, coding, terminal, zeroai, agent, llm"
+codelattice,41973137,0.1.0,"Code knowledge graph for Claude Code — semantic code search, symbol lookup and dependency analysis that cut token usage",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Software Development,2026-10-08T13:42:47+00:00,2026-12-18T15:38:07+00:00,https://github.com/smrf1093/CodeLattice,v0.1.0,5,src/codelattice/skill/SKILL.md,,MIT,"claude, claude-code, code-search, knowledge-graph, mcp, semantic-search, tree-sitter"
+sase-listen,41973128,0.1.1,"Turn Markdown into chaptered, loudness-normalized MP3 audio editions for the commute",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: POSIX; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Multimedia :: Sound/Audio :: Speech; Topic :: Utilities; Typing :: Typed,2026-10-08T13:42:40+00:00,2026-12-18T15:38:07+00:00,https://github.com/sase-org/sase-listen,v0.1.1,0,,audiobook; cli; gemini; markdown; podcast; python; sase; sase--plugin; text-to-speech; tts,MIT,"audiobook, cli, gemini, markdown, podcast, sase, text-to-speech, tts"
+pysigma-backend-cortexxdr,41973127,,,,2026-10-08T13:42:41+00:00,2026-12-18T15:38:07+00:00,,,,,,,
+fluidattacks-core-aio,41973106,,,,,2026-12-18T15:38:07+00:00,,,,,,,
+open-harness-suite,41973094,,,,2026-10-08T13:42:17+00:00,2026-12-18T15:38:07+00:00,,,,,,,
+open-harness-scopelens,41973086,,,,2026-10-08T13:42:14+00:00,2026-12-18T15:38:07+00:00,,,,,,,
+kikyo-notebook,41973085,,,,2026-10-08T13:42:14+00:00,2026-12-18T15:38:07+00:00,,,,,,,
+open-harness-testlens,41973072,,,,2026-10-08T13:42:05+00:00,2026-12-18T15:38:07+00:00,,,,,,,
 open-harness-secretlens,41973057,,,,,,,,,,,,
 open-harness-dupelens,41973046,,,,,,,,,,,,
 open-harness-linelens,41973028,,,,,,,,,,,,
