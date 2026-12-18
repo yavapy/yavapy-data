@@ -159847,16 +159847,16 @@ cidr-calculator,41964155,2.1.1,"CLI CIDR network calculator — IPv4 & IPv6, sub
 callable-ai,41964145,,,,2026-10-08T09:46:03+00:00,2026-12-18T22:07:49+00:00,,,,,,,
 dube,41964142,2.1.1,"duBE — du But Easier: disk usage analyser with percentage bars, tree view, top-N, filters and JSON",Environment :: Console; Intended Audience :: System Administrators; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: System :: Filesystems,2026-10-08T09:14:56+00:00,2026-12-18T22:07:49+00:00,https://github.com/serber-info/duBE,,,,cli; disk-usage; du; filesystem; linux; ncdu; python; storage; sysadmin; terminal,MIT,"du, disk-usage, ncdu, filesystem, cli, sysadmin"
 python3-byoc,41964133,,,,2026-10-08T09:45:49+00:00,2026-12-18T22:07:49+00:00,,,,,,,
-litestar-keycloak-admin,41964092,,,,,,,,,,,,
-graffl,41964078,,,,,,,,,,,,
-socdl,41964016,,,,,,,,,,,,
-syslog-postmortem,41964003,,,,,,,,,,,,
-aigenguard,41963918,,,,,,,,,,,,
-extract-paradox-hive,41963844,,,,,,,,,,,,
-pycopro,41963786,,,,,,,,,,,,
-byot,41963774,,,,,,,,,,,,
-cot-config,41963697,,,,,,,,,,,,
-cot-capture,41963666,,,,,,,,,,,,
+litestar-keycloak-admin,41964092,,,,2026-10-08T09:45:10+00:00,2026-12-18T22:22:52+00:00,,,,,,,
+graffl,41964078,,,,2026-10-08T09:45:02+00:00,2026-12-18T22:22:52+00:00,,,,,,,
+socdl,41964016,0.1.8,"A fast, friendly CLI to download photos & videos from Instagram, TikTok, YouTube, Twitter/X, Reddit, Facebook, DoodStream player pages and more.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.9; Topic :: Internet :: WWW/HTTP; Topic :: Multimedia :: Video,2026-10-08T09:43:17+00:00,2026-12-18T22:22:52+00:00,https://github.com/Erzambayu/socdl,v0.1.8,0,,cli; doodstream; downloader; facebook; gallery-dl; instagram; instaloader; media-downloader; photo-downloader; python; reddit; tiktok; twitter; video-downloader; youtube; yt-dlp,MIT,"cli, doodstream, downloader, facebook, gallery-dl, instagram, instaloader, reddit, tiktok, tui, twitter, youtube, yt-dlp"
+syslog-postmortem,41964003,1.1.1,"Generate structured postmortem drafts from journalctl, syslog, auth.log and kern.log",Environment :: Console; Intended Audience :: System Administrators; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: System :: Logging; Topic :: System :: Systems Administration,2026-10-08T09:19:05+00:00,2026-12-18T22:22:52+00:00,https://github.com/serber-info/syslog-postmortem,,,,cli; devops; incident-response; journalctl; linux; log-analysis; logs; postmortem; sre; sysadmin; syslog,MIT,"postmortem, incident, sre, journalctl, syslog, logs, sysadmin"
+aigenguard,41963918,0.9.0,Local-first pre-commit policy guard for AI-agent repositories.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Information Technology; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Security; Topic :: Software Development :: Quality Assurance,2026-10-08T09:39:44+00:00,2026-12-18T22:22:52+00:00,https://github.com/vlcak27/aigenguard,v0.9.0,0,,agent-security; ai-agents; ai-security; cli; mcp; model-context-protocol; python; sarif; sbom; security-tools; static-analysis,MIT,"ai, agents, security, pre-commit, policy, mcp, sarif"
+extract-paradox-hive,41963844,,,,2026-10-08T09:37:34+00:00,2026-12-18T22:22:52+00:00,,,,,,,
+pycopro,41963786,,,,2026-10-08T09:36:25+00:00,2026-12-18T22:22:52+00:00,,,,,,,
+byot,41963774,,,,2026-10-08T09:36:16+00:00,2026-12-18T22:22:52+00:00,,,,,,,
+cot-config,41963697,,,,2026-10-08T09:33:11+00:00,2026-12-18T22:22:52+00:00,,,,,,,
+cot-capture,41963666,,,,2026-10-08T09:32:19+00:00,2026-12-18T22:22:52+00:00,,,,,,,
 cot-assert,41963648,,,,,,,,,,,,
 sma-net2,41963610,,,,,,,,,,,,
 preloan-cli,41963581,,,,,,,,,,,,
