@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-apdo,45350295,,,,,,,,,,,,
-rsm-lang,45350292,,,,2026-12-18T08:57:06+00:00,,,,,,,,
-roplu,45350289,,,,,,,,,,,,
-mezmorize,45350286,,,,,,,,,,,,
-net-deck,45350283,,,,2026-11-17T14:46:30+00:00,,,,,,,,
-linkml-data-synth,45350278,,,,,,,,,,,,
-ordy,45350270,,,,2026-11-22T23:35:52+00:00,,,,,,,,
-datalab-python-sdk,45350267,,,,,,,,,,,,
-papersmith-ai,45350257,,,,,,,,,,,,
-electricore,45350254,,,,2026-10-30T19:16:43+00:00,,,,,,,,
+apdo,45350295,,,,2026-12-18T22:07:13+00:00,2026-12-18T22:37:41+00:00,,,,,,,
+rsm-lang,45350292,,,,2026-12-18T22:07:09+00:00,2026-12-18T22:37:41+00:00,,,,,,,
+roplu,45350289,,,,2026-12-18T22:07:03+00:00,2026-12-18T22:37:41+00:00,,,,,,,
+mezmorize,45350286,0.33.1,Adds function memoization support,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Natural Language :: English; Operating System :: MacOS :: MacOS X; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: Implementation :: PyPy; Topic :: Software Development :: Libraries :: Python Modules,2026-12-18T22:06:55+00:00,2026-12-18T22:37:41+00:00,https://github.com/reubano/mezmorize,v0.33.1,0,,caching; memcached; memoization; python; redis,NOASSERTION,"memoize, memoization, Flask-Cache, cache"
+net-deck,45350283,,,,2026-12-18T22:06:53+00:00,2026-12-18T22:37:41+00:00,,,,,,,
+linkml-data-synth,45350278,,,,2026-12-18T22:06:46+00:00,2026-12-18T22:37:41+00:00,,,,,,,
+ordy,45350270,0.1.0a7,"Keep the complexity of your Python architecture under control: rules for your imports, checked on every change.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Rust; Topic :: Software Development :: Quality Assurance,2026-12-18T22:06:36+00:00,2026-12-18T22:37:41+00:00,https://github.com/multistable/ordy,,,,cli; complexity; dependency-graph; import-graph; linter; python; rust; software-architecture; static-analysis,Apache-2.0,"architecture, dependency-graph, import-linter, imports, linter"
+datalab-python-sdk,45350267,,,,2026-12-18T22:06:33+00:00,2026-12-18T22:37:41+00:00,,,,,,,
+papersmith-ai,45350257,0.92.6,CLI workspace orchestrator for the papersmith-ai scientific paper engineering framework,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Science/Research; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Scientific/Engineering; Topic :: Text Processing :: Markup :: LaTeX,2026-12-18T22:06:20+00:00,2026-12-18T22:37:41+00:00,https://github.com/LIAUNAL/papersmith-ai,v0.92.6,36,skills/datasets/SKILL.md,agent-tutors; ai-agents; claude-code; latex; pdf-to-markdown; research-automation; scientific-writing; workspace-orchestration,Apache-2.0,"research, academic-writing, latex, literature-review, agents, llm"
+electricore,45350254,,,,2026-12-18T22:05:55+00:00,2026-12-18T22:37:41+00:00,,,,,,,
 detoxify-sh,45350253,,,,,,,,,,,,
 mister-webhooks,45350248,,,,,,,,,,,,
 resend,45350245,,,,,,,,,,,,
