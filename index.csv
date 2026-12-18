@@ -158711,16 +158711,16 @@ odoo-addon-l10n-mx-res-partner-csf,41977684,,,,2026-10-08T15:36:36+00:00,2026-12
 pyarch-stress-test,41977671,,,,2026-10-08T15:35:44+00:00,2026-12-18T12:53:00+00:00,,,,,,,
 tmw-mcp,41977665,0.1.4,"A Python client for The Mana World, exposed as an MCP server so an AI agent can play the game.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Games/Entertainment :: Role-Playing,2026-10-08T15:35:35+00:00,2026-12-18T12:53:00+00:00,https://github.com/bjorn/tmw-mcp,v0.1.4,0,,mcp-server; tmwathena; vibe-coded,MIT,"mcp, model-context-protocol, themanaworld, tmw, tmwathena, game, ai-agent"
 saferm,41977518,0.12.0,"The `rm` replacement that is safe to hand to your AI Agents: deleted files can be restored, know exactly which session deleted a file, when, and why, with the reason being a required flag",Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux,2026-10-08T15:30:23+00:00,2026-12-18T12:53:00+00:00,https://github.com/stricttools/saferm,,,,,,"rm, safe-delete, undelete, trash, archive, audit-trail, cli, ai-agents, rlsbl"
-kliz,41977435,,,,,,,,,,,,
-ikarem,41977403,,,,,,,,,,,,
-rivaldefs,41977350,,,,,,,,,,,,
-ninjasignal,41977340,,,,,,,,,,,,
-panofabric,41977337,,,,,,,,,,,,
-lmliheng-hello,41977319,,,,,,,,,,,,
-dashtro-client,41977295,,,,,,,,,,,,
-palpites-mega-sena,41977138,,,,,,,,,,,,
-erispulse-testing,41977059,,,,,,,,,,,,
-bpi-py,41977036,,,,,,,,,,,,
+kliz,41977435,,,,2026-10-08T15:28:38+00:00,2026-12-18T13:08:00+00:00,,,,,,,
+ikarem,41977403,,,,2026-10-08T15:27:44+00:00,2026-12-18T13:08:00+00:00,,,,,,,
+rivaldefs,41977350,,,,2026-10-08T15:26:41+00:00,2026-12-18T13:08:00+00:00,,,,,,,
+ninjasignal,41977340,,,,2026-10-08T15:26:38+00:00,2026-12-18T13:08:00+00:00,,,,,,,
+panofabric,41977337,0.2.0,Command-line interface and Python SDK for the PanoFabric distributed-training control plane,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Scientific/Engineering :: Artificial Intelligence,2026-10-08T15:26:35+00:00,2026-12-18T13:08:00+00:00,,,,,,,"panofabric, distributed-training, diloco, torchtitan, cli, sdk, gpu"
+lmliheng-hello,41977319,,,,2026-10-08T15:26:22+00:00,2026-12-18T13:08:00+00:00,,,,,,,
+dashtro-client,41977295,,,,2026-10-08T15:25:44+00:00,2026-12-18T13:08:00+00:00,,,,,,,
+palpites-mega-sena,41977138,0.1.0,"Gerador de palpites aleatórios para a Mega-Sena, com custo e probabilidades.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: End Users/Desktop; Natural Language :: Portuguese (Brazilian); Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Games/Entertainment; Typing :: Typed,2026-10-08T15:23:14+00:00,2026-12-18T13:08:00+00:00,,,,,,,"caixa, loteria, mega-sena, palpites, sorteio"
+erispulse-testing,41977059,,,,2026-10-08T15:22:11+00:00,2026-12-18T13:08:00+00:00,,,,,,,
+bpi-py,41977036,,,,2026-10-08T15:21:38+00:00,2026-12-18T13:08:00+00:00,,,,,,,
 loopgrid-crewai,41977013,,,,,,,,,,,,
 tokenizerlab,41976985,,,,,,,,,,,,
 libusb,41976933,,,,,,,,,,,,
