@@ -159837,16 +159837,16 @@ prompt-composer,41964344,,,,2026-10-08T09:48:40+00:00,2026-12-18T21:53:07+00:00,
 grok-assistant,41964309,,,,2026-10-08T09:48:11+00:00,2026-12-18T21:53:07+00:00,,,,,,,
 cs2-movesim,41964274,,,,2026-10-08T09:47:24+00:00,2026-12-18T21:53:07+00:00,,,,,,,
 quickrib,41964268,,,,2026-10-08T09:47:14+00:00,2026-12-18T21:53:07+00:00,,,,,,,
-testteeth,41964259,,,,,,,,,,,,
-infradrift,41964255,,,,,,,,,,,,
-unee,41964250,,,,,,,,,,,,
-envlock-cli,41964244,,,,,,,,,,,,
-numbase-converter,41964218,,,,,,,,,,,,
-shellcolorize,41964194,,,,,,,,,,,,
-cidr-calculator,41964155,,,,,,,,,,,,
-callable-ai,41964145,,,,,,,,,,,,
-dube,41964142,,,,,,,,,,,,
-python3-byoc,41964133,,,,,,,,,,,,
+testteeth,41964259,,,,2026-10-08T09:47:09+00:00,2026-12-18T22:07:49+00:00,,,,,,,
+infradrift,41964255,1.1.1,"Detect drift between a known-good baseline and the current state of a Linux server — packages, ports, users, groups, crons and services.",Environment :: Console; Intended Audience :: System Administrators; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: Security; Topic :: System :: Systems Administration; Topic :: Utilities,2026-10-08T09:19:27+00:00,2026-12-18T22:07:49+00:00,https://github.com/serber-info/infradrift,,,,audit; cli; configuration-drift; devops; drift-detection; linux; python; security; server-monitoring; sysadmin; systemd,MIT,"infrastructure, drift, sysadmin, devops, security, audit, snapshot, linux"
+unee,41964250,,,,2026-10-08T09:46:54+00:00,2026-12-18T22:07:49+00:00,,,,,,,
+envlock-cli,41964244,1.1.1,"Freeze and compare Python, Node, and system environments — detect dependency drift before it breaks your builds.",Environment :: Console; Intended Audience :: Developers; Intended Audience :: System Administrators; Operating System :: POSIX; Programming Language :: Python :: 3; Topic :: Software Development :: Build Tools; Topic :: Utilities,2026-10-08T09:14:58+00:00,2026-12-18T22:07:49+00:00,https://github.com/serber-info/envlock,,,,ci; cli; dependencies; developer-tools; devops; drift-detection; environment; nodejs; python; reproducibility,MIT,"environment, dependencies, drift, reproducibility, devops, ci, python, node"
+numbase-converter,41964218,2.1.1,"Interactive number base converter — decimal, binary, hex and octal in one tool",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Utilities,2026-10-08T09:14:52+00:00,2026-12-18T22:07:49+00:00,https://github.com/serber-info/binaryConverter,,,,base-converter; bash; binary; cli; developer-tools; hexadecimal; number-converter; octal; python,MIT,"binary, hexadecimal, octal, converter, cli, sysadmin"
+shellcolorize,41964194,1.1.1,Add color and style to terminal output using ANSI codes,Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Terminals; Typing :: Typed,2026-10-08T09:14:50+00:00,2026-12-18T22:07:49+00:00,https://github.com/serber-info/shell-colorize,,,,ansi-colors; cli; console; no-color; python; python-library; terminal; terminal-colors,MIT,"ansi, color, terminal, cli, no-color"
+cidr-calculator,41964155,2.1.1,"CLI CIDR network calculator — IPv4 & IPv6, subnet division, address type, binary and JSON output",Environment :: Console; Intended Audience :: System Administrators; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: System :: Networking,2026-10-08T09:14:54+00:00,2026-12-18T22:07:49+00:00,https://github.com/serber-info/calculateCIDR,,,,cidr; cli; ipv4; ipv6; network-tools; networking; python; subnet-calculator; subnetting; sysadmin,MIT,"cidr, subnet, ipv4, ipv6, network, calculator, sysadmin"
+callable-ai,41964145,,,,2026-10-08T09:46:03+00:00,2026-12-18T22:07:49+00:00,,,,,,,
+dube,41964142,2.1.1,"duBE — du But Easier: disk usage analyser with percentage bars, tree view, top-N, filters and JSON",Environment :: Console; Intended Audience :: System Administrators; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: System :: Filesystems,2026-10-08T09:14:56+00:00,2026-12-18T22:07:49+00:00,https://github.com/serber-info/duBE,,,,cli; disk-usage; du; filesystem; linux; ncdu; python; storage; sysadmin; terminal,MIT,"du, disk-usage, ncdu, filesystem, cli, sysadmin"
+python3-byoc,41964133,,,,2026-10-08T09:45:49+00:00,2026-12-18T22:07:49+00:00,,,,,,,
 litestar-keycloak-admin,41964092,,,,,,,,,,,,
 graffl,41964078,,,,,,,,,,,,
 socdl,41964016,,,,,,,,,,,,
