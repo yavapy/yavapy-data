@@ -29,7 +29,7 @@ ultralytics-opencv-headless,45314649,,,,,,,,,,,,
 ultralytics,45314648,,,,,,,,,,,,
 bombyx,45314647,,,,,,,,,,,,
 abxpkg,45314646,,,,2026-12-18T02:21:00+00:00,,,,,,,,
-hmz,45314635,0.4.3,The agent flow system for token maxxing.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development; Typing :: Typed,2026-12-18T04:56:25+00:00,,https://github.com/humanfia/humanize,v0.4.3,2,.claude/skills/prot-coding/SKILL.md,agent; ai-agents; claude-code; codex; coding-agents; flow; harness; infra; llm; python; system; workflow,Apache-2.0,"agents, ai, claude-code, codex, coding-agents, infrastructure, llm, scheduling, tui"
+hmz,45314635,0.4.4,The agent flow system for token maxxing.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development; Typing :: Typed,2026-12-18T06:50:54+00:00,2026-12-18T07:37:47+00:00,https://github.com/humanfia/humanize,v0.4.4,2,.claude/skills/prot-coding/SKILL.md,agent; ai-agents; claude-code; codex; coding-agents; flow; harness; infra; llm; python; system; workflow,Apache-2.0,"agents, ai, claude-code, codex, coding-agents, infrastructure, llm, scheduling, tui"
 omnipython-applibs,45314634,,,,,,,,,,,,
 source-modelling,45314633,,,,2026-11-10T22:01:48+00:00,,,,,,,,
 stepss-cg-studio,45314625,,,,2026-11-02T11:30:30+00:00,,,,,,,,
@@ -203,7 +203,7 @@ prism-ledger,45313981,,,,,,,,,,,,
 chalkpy,45313970,,,,,,,,,,,,
 hayabusa,45313967,,,,,,,,,,,,
 agentic-asset-pipeline,45313964,,,,,,,,,,,,
-peerhub,45313961,0.47.4,Local transactional coordination for collaborating AI peers,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: Microsoft :: Windows; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Utilities,2026-12-17T14:23:00+00:00,,https://github.com/greatgc-flow/peerhub,v0.47.4,3,.claude/skills/refresh-model-profiles/SKILL.md,,MIT,"ai-agents, cli, coordination, multi-agent, orchestration"
+peerhub,45313961,0.47.5,Local transactional coordination for collaborating AI peers,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: Microsoft :: Windows; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Utilities,2026-12-18T06:26:09+00:00,2026-12-18T07:37:47+00:00,https://github.com/greatgc-flow/peerhub,v0.47.5,3,.claude/skills/refresh-model-profiles/SKILL.md,,MIT,"ai-agents, cli, coordination, multi-agent, orchestration"
 pulumi-kafka,45313960,,,,,,,,,,,,
 bakefile,45313955,,,,2026-12-12T10:03:20+00:00,,,,,,,,
 mini-oss-osdk,45313952,,,,2026-11-17T09:40:18+00:00,,,,,,,,
