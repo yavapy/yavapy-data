@@ -170997,16 +170997,16 @@ pydra-tasks-mrtrix3,41819820,3.1.0a9,pydra-tasks-mrtrix3 contains Pydra task spe
 fileformats-vendor-mrtrix3-extras,41819799,3.1.0a9,Classes for representing different file formats in Python classes for use in type hinting in data workflows,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Science/Research; License :: OSI Approved :: Apache Software License; Operating System :: MacOS :: MacOS X; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.8; Programming Language :: Python :: 3.9; Topic :: Scientific/Engineering,2026-10-05T01:16:19+00:00,2026-12-23T11:07:49+00:00,https://github.com/MRtrix3/mrtrix3,,,,,MPL-2.0,"data, file formats"
 fileformats-vendor-mrtrix3,41819796,3.1.0a9,Classes for representing different file formats in Python classes for use in type hinting in data workflows,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Science/Research; License :: OSI Approved :: Apache Software License; Operating System :: MacOS :: MacOS X; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.8; Programming Language :: Python :: 3.9; Topic :: Scientific/Engineering,2026-10-05T01:15:50+00:00,2026-12-23T11:07:49+00:00,https://github.com/MRtrix3/mrtrix3,,,,,MPL-2.0,"data, file formats"
 bat-img,41819781,1.1.7,"Fast multithreaded batch image processor (HEIC, JPEG, PNG, WebP, ...)",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3 :: Only; Programming Language :: Rust; Topic :: Multimedia :: Graphics; Topic :: Utilities,2026-10-05T01:15:22+00:00,2026-12-23T11:07:49+00:00,,,,,,,"strip-gps, image, heic, resize, exif, cli-tool, image-processing, batch-processing"
-whipscribe-mcp,41819771,,,,,,,,,,,,
-wazn-experimental,41819738,,,,,,,,,,,,
-store-fns-py,41819719,,,,,,,,,,,,
-camera-health,41819527,,,,,,,,,,,,
-image-redactor,41819519,,,,,,,,,,,,
-gpu-broker,41819495,,,,,,,,,,,,
-swichyssd,41819450,,,,,,,,,,,,
-mev-bot-watcher,41819430,,,,,,,,,,,,
-glove-word-embeddings,41819419,,,,,,,,,,,,
-thermaestro,41819380,,,,,,,,,,,,
+whipscribe-mcp,41819771,,,,2026-10-05T01:15:01+00:00,2026-12-23T11:22:53+00:00,,,,,,,
+wazn-experimental,41819738,,,,2026-10-05T01:13:07+00:00,2026-12-23T11:22:53+00:00,,,,,,,
+store-fns-py,41819719,,,,2026-10-05T01:10:29+00:00,2026-12-23T11:22:53+00:00,,,,,,,
+camera-health,41819527,,,,2026-10-05T01:04:49+00:00,2026-12-23T11:22:53+00:00,,,,,,,
+image-redactor,41819519,,,,2026-10-05T01:03:43+00:00,2026-12-23T11:22:53+00:00,,,,,,,
+gpu-broker,41819495,,,,2026-10-05T01:02:40+00:00,2026-12-23T11:22:53+00:00,,,,,,,
+swichyssd,41819450,,,,2026-10-05T01:00:34+00:00,2026-12-23T11:22:53+00:00,,,,,,,
+mev-bot-watcher,41819430,1.9.0,CLI tool for analyzing and realtime monitoring of MEV bot profitability on EVM-compatible networks,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Topic :: Office/Business :: Financial,2026-10-05T00:59:38+00:00,2026-12-23T11:22:53+00:00,https://github.com/Nov1kov/mev-bot-watcher,v1.9.0,0,,,MIT,"mev, ethereum, evm, arbitrage, monitoring, pnl"
+glove-word-embeddings,41819419,,,,2026-10-05T00:58:14+00:00,2026-12-23T11:22:53+00:00,,,,,,,
+thermaestro,41819380,,,,2026-10-05T00:56:24+00:00,2026-12-23T11:22:53+00:00,,,,,,,
 thermaestro-gateway,41819377,,,,,,,,,,,,
 bestsms,41819302,,,,,,,,,,,,
 traceburn,41819206,,,,,,,,,,,,
