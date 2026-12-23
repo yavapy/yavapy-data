@@ -171125,16 +171125,16 @@ utilspilw,41818189,,,,2026-10-04T23:55:09+00:00,2026-12-23T12:08:09+00:00,,,,,,,
 django-subadmin-unfold,41818180,,,,2026-10-04T23:54:39+00:00,2026-12-23T12:08:09+00:00,,,,,,,
 salus-ai,41818172,,,,,2026-12-23T12:08:09+00:00,,,,,,,
 eqvps,41818160,,,,2026-10-04T23:53:11+00:00,2026-12-23T12:08:09+00:00,,,,,,,
-mjbatch,41818148,,,,,,,,,,,,
-tramamind,41818096,,,,,,,,,,,,
-magic-afm,41818016,,,,,,,,,,,,
-rulestamp-biometric-consent-audit,41817993,,,,,,,,,,,,
-rulestamp-autorenew-signup-lint,41817982,,,,,,,,,,,,
-rulestamp-auditor-ibs-cbs-nfe,41817975,,,,,,,,,,,,
-readystack-angular-removed-api-lint,41817967,,,,,,,,,,,,
-qed-proof,41817946,,,,,,,,,,,,
-sphinx-rerediraffe,41817913,,,,,,,,,,,,
-prestige-uvs,41817881,,,,,,,,,,,,
+mjbatch,41818148,,,,2026-10-04T23:52:47+00:00,2026-12-23T12:22:57+00:00,,,,,,,
+tramamind,41818096,0.5.0,"Local proxy that caps chat context, keeps recent turns and code verbatim, and prints the tokens it did not send.",Development Status :: 4 - Beta; Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Scientific/Engineering :: Artificial Intelligence,2026-10-04T23:51:26+00:00,2026-12-23T12:22:57+00:00,https://github.com/bitfarmy/tramamind,v0.5.0,0,,llm; ollama; openai; proxy; python,MIT,"ollama, llm, context, tokens, proxy"
+magic-afm,41818016,,,,2026-10-04T23:47:38+00:00,2026-12-23T12:22:57+00:00,,,,,,,
+rulestamp-biometric-consent-audit,41817993,1.0.4,"14 rules over face, fingerprint and voiceprint code: written release, destruction schedule, the 1095-day cap and the three EU AI Act prohibitions (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-04T23:46:01+00:00,2026-12-23T12:22:57+00:00,,,,,,,"biometric, bipa, face recognition, consent, privacy, compliance, cubi"
+rulestamp-autorenew-signup-lint,41817982,1.0.8,"Sixteen statutory checks on the signup page AB 2863 rewrote, in your editor and in the browser (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-04T23:45:44+00:00,2026-12-23T12:22:57+00:00,,,,,,,"auto-renewal, subscription, checkout, california-arl, ab-2863, click-to-cancel, negative-option, compliance, dark-patterns"
+rulestamp-auditor-ibs-cbs-nfe,41817975,0.1.8,A rejeição por falta de IBS/CBS foi suspensa em 31/07/2026: sua NF-e é autorizada mesmo errada. Este auditor lê o XML no editor e aponta o que a SEFAZ deixou passar. (bundled Node.js runtime),Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-04T23:45:26+00:00,2026-12-23T12:22:57+00:00,,,,,,,"nfe, nfce, reforma-tributaria, ibs, cbs"
+readystack-angular-removed-api-lint,41817967,1.0.7,"32 checks for Angular APIs that were removed or deprecated, plus the support window on your version pin. The bundled legacy fixture — one NgModule file and its spec — returns 34 findings, 9 of them er (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-04T23:45:06+00:00,2026-12-23T12:22:57+00:00,,,,,,,"angular, deprecated, migration, upgrade, lint, typescript, ai-generated"
+qed-proof,41817946,,,,2026-10-04T23:43:50+00:00,2026-12-23T12:22:57+00:00,,,,,,,
+sphinx-rerediraffe,41817913,,,,2026-10-04T23:40:39+00:00,2026-12-23T12:22:57+00:00,,,,,,,
+prestige-uvs,41817881,,,,2026-10-04T23:37:46+00:00,2026-12-23T12:22:57+00:00,,,,,,,
 sysmlv2,41817871,,,,,,,,,,,,
 sqlalchemy-d1,41817809,,,,,,,,,,,,
 colint,41817755,,,,,,,,,,,,
