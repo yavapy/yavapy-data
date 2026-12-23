@@ -168124,7 +168124,7 @@ personos,41916078,,,,2026-10-07T08:59:35+00:00,2026-12-20T11:13:52+00:00,,,,,,,
 unifyvcf,41916075,,,,2026-10-07T08:59:32+00:00,2026-12-20T11:13:52+00:00,,,,,,,
 aa-bootswatch,41915969,,,,2026-10-07T08:56:19+00:00,2026-12-20T11:13:52+00:00,,,,,,,
 oddsrail,41915898,,,,2026-09-24T21:04:28+00:00,2026-12-20T11:13:52+00:00,,,,,,,
-omnion,41915892,,,,2026-10-07T08:52:38+00:00,2026-12-20T11:06:09+00:00,,,,,,,
+omnion,41915892,1.5.0,星途工作室出品。Omnion（万象永恒）· 永恒全能，编码与操作。作者 rain（下雨rain）。免费优先的 AI Agent 命令行工具，支持云端 API 与本地模型、Skill 扩展与 Computer Use。,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Code Generators; Topic :: Utilities,2026-10-07T08:52:38+00:00,2026-12-23T09:54:09+00:00,https://github.com/rain16370/omnion,,,,,,"ai, agent, cli, llm, coding, computer-use, skills, automation, qwen, ollama"
 drf-totp,41915883,,,,2026-10-07T08:52:20+00:00,2026-12-20T11:13:52+00:00,,,,,,,
 aa-top,41915839,,,,2026-10-07T08:49:54+00:00,2026-12-20T11:13:52+00:00,,,,,,,
 tazi-sdk,41915821,,,,2026-10-07T08:49:25+00:00,2026-12-20T11:13:52+00:00,,,,,,,
