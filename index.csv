@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-objectexplorer,45591160,,,,,,,,,,,,
-guardmeter,45591157,,,,,,,,,,,,
-flux7-supervisor,45591154,0.1.0,Standalone supervisor agent for flux7-mesh — L1 evaluation with pluggable LLM providers,Development Status :: 4 - Beta; Environment :: Console; Programming Language :: Python :: 3; Topic :: Software Development :: Libraries,2026-12-01T17:57:04+00:00,,https://github.com/KTCrisis/flux7-supervisor,,,,ai-agents; approval-workflow; autonomous-agents; governance; llm; mcp; ollama; python; supervisor,Apache-2.0,"agents, approval, flux7, governance, mcp, supervisor"
-rpa-bot-sdk-performer,45591151,,,,2026-11-10T14:18:23+00:00,,,,,,,,
-parakeet,45591148,,,,2026-11-24T19:05:33+00:00,,,,,,,,
-pro-katalk,45591145,,,,,,,,,,,,
-rpa-bot-sdk-dispatcher,45591144,,,,2026-11-06T11:18:20+00:00,,,,,,,,
-hexrift,45591139,,,,2026-11-21T14:44:22+00:00,,,,,,,,
-metaseed-seek,45591136,,,,2026-12-22T16:58:28+00:00,,,,,,,,
-verity-redteam-core,45591133,,,,2026-12-15T12:49:30+00:00,,,,,,,,
+objectexplorer,45591160,,,,2026-12-23T12:09:34+00:00,2026-12-23T12:37:44+00:00,,,,,,,
+guardmeter,45591157,,,,2026-12-23T12:09:29+00:00,2026-12-23T12:37:44+00:00,,,,,,,
+flux7-supervisor,45591154,0.1.1,Standalone supervisor agent for flux7-mesh — L1 evaluation with pluggable LLM providers,Development Status :: 4 - Beta; Environment :: Console; Programming Language :: Python :: 3; Topic :: Software Development :: Libraries,2026-12-23T12:09:25+00:00,2026-12-23T12:37:44+00:00,https://github.com/KTCrisis/flux7-supervisor,v0.1.1,0,,ai-agents; approval-workflow; autonomous-agents; governance; llm; mcp; ollama; python; supervisor,Apache-2.0,"agents, approval, flux7, governance, mcp, supervisor"
+rpa-bot-sdk-performer,45591151,,,,2026-12-23T12:09:23+00:00,2026-12-23T12:37:44+00:00,,,,,,,
+parakeet,45591148,,,,2026-12-23T12:09:20+00:00,2026-12-23T12:37:44+00:00,,,,,,,
+pro-katalk,45591145,0.24.3,Agent-friendly CLI to read and send in the KakaoTalk desktop app (macOS and Windows). 프로카톡: 카카오톡 · 카톡 스킬,Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Programming Language :: Python :: 3; Topic :: Communications :: Chat,2026-12-23T12:09:05+00:00,2026-12-23T12:37:44+00:00,https://github.com/Cassiiopeia/ProKaTalk,v0.24.3,1,skills/pro-katalk/SKILL.md,agent-skills; ai-agents; automation; claude-code; claude-skills; cli; codex; kakao; kakaotalk; kakaotalk-cli; macos; python; windows,MIT,"accessibility, agent, agent-skills, automation, cli, kakao, kakaotalk, kakaotalk-cli, kakaotalk-skill, 카카오톡, 카톡, 프로카톡"
+rpa-bot-sdk-dispatcher,45591144,,,,2026-12-23T12:09:05+00:00,2026-12-23T12:37:44+00:00,,,,,,,
+hexrift,45591139,,,,2026-12-23T12:08:57+00:00,2026-12-23T12:37:44+00:00,,,,,,,
+metaseed-seek,45591136,,,,2026-12-23T12:08:52+00:00,2026-12-23T12:37:44+00:00,,,,,,,
+verity-redteam-core,45591133,,,,2026-12-23T12:08:47+00:00,2026-12-23T12:37:44+00:00,,,,,,,
 frinzrs,45591130,,,,,,,,,,,,
 dontrun,45591129,,,,,,,,,,,,
 strata-python,45591127,,,,2026-12-19T20:19:47+00:00,,,,,,,,
