@@ -170987,16 +170987,16 @@ streamlit-segment-slider,41820358,,,,2026-10-05T01:48:07+00:00,2026-12-23T10:52:
 demucs-infer,41820288,,,,2026-10-05T01:41:43+00:00,2026-12-23T10:52:53+00:00,,,,,,,
 ordercloud-python,41820287,,,,2026-10-05T01:41:43+00:00,2026-12-23T10:52:53+00:00,,,,,,,
 srini-curation-test-20261005-24384,41820237,,,,2026-10-05T01:39:53+00:00,2026-12-23T10:52:53+00:00,,,,,,,
-fabric-chaincode-python,41820182,,,,,,,,,,,,
-torchrolling,41820131,,,,,,,,,,,,
-conclude,41820057,,,,,,,,,,,,
-aitwi-crm,41820045,,,,,,,,,,,,
-rtidb,41819911,,,,,,,,,,,,
-omron-connect-api,41819907,,,,,,,,,,,,
-pydra-tasks-mrtrix3,41819820,,,,,,,,,,,,
-fileformats-vendor-mrtrix3-extras,41819799,,,,,,,,,,,,
-fileformats-vendor-mrtrix3,41819796,,,,,,,,,,,,
-bat-img,41819781,,,,,,,,,,,,
+fabric-chaincode-python,41820182,,,,2026-10-05T01:37:07+00:00,2026-12-23T11:07:49+00:00,,,,,,,
+torchrolling,41820131,,,,2026-10-05T01:32:45+00:00,2026-12-23T11:07:49+00:00,,,,,,,
+conclude,41820057,1.1.0,"Set up your defaults; conclude infers the env vars, config-file keys, and CLI flags, and resolves them all into one settings object.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Operating System :: Unix; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Libraries; Topic :: Software Development :: Libraries :: Python Modules; Typing :: Typed,2026-10-05T01:28:47+00:00,2026-12-23T11:07:49+00:00,https://github.com/tanakapayam/conclude,,,,cli; config; configuration; dotenv; environment-variables; settings; toml,MIT,"cli, config, configuration, dotenv, environment-variables, settings, toml"
+aitwi-crm,41820045,,,,2026-10-05T01:28:32+00:00,2026-12-23T11:07:49+00:00,,,,,,,
+rtidb,41819911,,,,2026-10-05T01:20:32+00:00,2026-12-23T11:07:49+00:00,,,,,,,
+omron-connect-api,41819907,,,,2026-10-05T01:20:30+00:00,2026-12-23T11:07:49+00:00,,,,,,,
+pydra-tasks-mrtrix3,41819820,3.1.0a9,pydra-tasks-mrtrix3 contains Pydra task specifications for MRtrix3 tools,Development Status :: 2 - Pre-Alpha; Environment :: Console; Intended Audience :: Science/Research; License :: OSI Approved :: Apache Software License; Operating System :: MacOS :: MacOS X; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: Scientific/Engineering,2026-10-05T01:16:55+00:00,2026-12-23T11:07:49+00:00,,,,,,,pydra
+fileformats-vendor-mrtrix3-extras,41819799,3.1.0a9,Classes for representing different file formats in Python classes for use in type hinting in data workflows,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Science/Research; License :: OSI Approved :: Apache Software License; Operating System :: MacOS :: MacOS X; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.8; Programming Language :: Python :: 3.9; Topic :: Scientific/Engineering,2026-10-05T01:16:19+00:00,2026-12-23T11:07:49+00:00,https://github.com/MRtrix3/mrtrix3,,,,,MPL-2.0,"data, file formats"
+fileformats-vendor-mrtrix3,41819796,3.1.0a9,Classes for representing different file formats in Python classes for use in type hinting in data workflows,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Science/Research; License :: OSI Approved :: Apache Software License; Operating System :: MacOS :: MacOS X; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.8; Programming Language :: Python :: 3.9; Topic :: Scientific/Engineering,2026-10-05T01:15:50+00:00,2026-12-23T11:07:49+00:00,https://github.com/MRtrix3/mrtrix3,,,,,MPL-2.0,"data, file formats"
+bat-img,41819781,1.1.7,"Fast multithreaded batch image processor (HEIC, JPEG, PNG, WebP, ...)",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3 :: Only; Programming Language :: Rust; Topic :: Multimedia :: Graphics; Topic :: Utilities,2026-10-05T01:15:22+00:00,2026-12-23T11:07:49+00:00,,,,,,,"strip-gps, image, heic, resize, exif, cli-tool, image-processing, batch-processing"
 whipscribe-mcp,41819771,,,,,,,,,,,,
 wazn-experimental,41819738,,,,,,,,,,,,
 store-fns-py,41819719,,,,,,,,,,,,
