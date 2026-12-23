@@ -14,13 +14,13 @@ permissions:
   contents: write
 
 env:
-  HARVESTER: git+https://github.com/yavapy/yavapy-harvester@v0.1.3
+  HARVESTER: git+https://github.com/yavapy/yavapy-harvester@v0.1.4
 
 jobs:
   sync:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v5
+      - uses: actions/checkout@v7
         # the tip when the job starts, not the commit that triggered a queued run
         with:
           ref: main

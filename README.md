@@ -62,12 +62,14 @@ agent. To report a row, write to <east-van-ai@proton.me>.
 An empty `skill_count` means the repository was not checked, not that it holds
 none. Only GitHub repositories are checked, at the tag of the released
 version: `v{version}`, or the bare version. A project tagged another way, or
-not at all, is left unchecked. So is a repository on GitLab, Codeberg, or
-Bitbucket, though it is still recorded.
+not at all, is left unchecked. So is a repository GitHub refuses to read, such
+as an empty one. So is a repository on GitLab, Codeberg, or Bitbucket, though it
+is still recorded.
 
-`topics` and `license` come from GitHub, so a repository elsewhere leaves them
-empty. They describe the repository when it was checked, not at the release
-tag. An empty cell in these three columns says nothing about the project.
+`topics` and `license` come from GitHub, so a repository elsewhere, or one GitHub
+refuses to read, can leave them empty. They describe the repository when it was
+checked, not at the release tag. An empty cell in these three columns says
+nothing about the project.
 
 The serial is the one PyPI's simple index lists for the project. The project's
 own pages on PyPI can report an older one.

@@ -2,6 +2,12 @@
 
 ## [Unreleased]
 
+## [0.1.4] - 2026-12-23
+
+- The workflows run the harvester's v0.1.4, which leaves a project unchecked when
+  GitHub refuses its repository.
+- The workflows use actions/checkout v7, not v5.
+
 ## [0.1.3] - 2026-12-15
 
 - The data lives at github.com/yavapy/yavapy-data, not github.com/east-van-ai.
