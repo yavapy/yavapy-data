@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-topiary,45675194,6.25.0,"Predict, filter, and rank MHC-presented peptides from any antigen source",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Science/Research; Operating System :: OS Independent; Programming Language :: Python; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Scientific/Engineering :: Bio-Informatics,2026-12-19T20:23:54+00:00,,https://github.com/openvax/topiary,v6.25.0,0,,,Apache-2.0,
-onefollowup-cli,45675192,0.14.0,"The follow-up loop for any orchestrator repository: draft, verify, file one ticket per root cause, and answer comments, over onetaskgraph.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Rust; Topic :: Software Development :: Build Tools,2026-11-27T10:04:49+00:00,,https://github.com/nickderobertis/onefollowup,v0.14.0,0,,,MIT,"follow-up, tickets, triage, onetaskgraph, cli"
-brainrc,45675191,,,,2026-11-27T02:45:35+00:00,,,,,,,,
-doordie,45675188,,,,,,,,,,,,
-typed-gtrade,45675186,,,,2026-11-19T17:27:20+00:00,,,,,,,,
-cokuyo,45675184,,,,,,,,,,,,
-code-is-magic-agent-sessions,45675166,,,,,,,,,,,,
-pulumi-aws-apigateway,45675165,,,,,,,,,,,,
-pybase-io,45675160,,,,,,,,,,,,
-n47lens,45675157,0.1.0,"Monitor the online presence of research outputs across GitHub, Zenodo, PyPI and OpenAlex.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Science/Research; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Scientific/Engineering,2026-12-04T20:52:56+00:00,,https://github.com/Strugiss/N47Lens,v0.1.0,0,,github; monitoring; open-science; openalex; provenance; pypi; research; zenodo,MIT,"research, monitoring, provenance, open-science, github, zenodo, pypi, openalex"
+topiary,45675194,6.32.0,"Predict, filter, and rank MHC-presented peptides from any antigen source",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Science/Research; Operating System :: OS Independent; Programming Language :: Python; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Scientific/Engineering :: Bio-Informatics,2026-12-24T19:57:10+00:00,2026-12-24T20:37:42+00:00,https://github.com/openvax/topiary,v6.32.0,0,,,Apache-2.0,
+onefollowup-cli,45675192,0.30.0,"The follow-up loop for any orchestrator repository: draft, verify, file one ticket per root cause, and answer comments, over onetaskgraph.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Rust; Topic :: Software Development :: Build Tools,2026-12-24T19:57:41+00:00,2026-12-24T20:37:42+00:00,https://github.com/nickderobertis/onefollowup,v0.30.0,0,,,MIT,"follow-up, tickets, triage, onetaskgraph, cli"
+brainrc,45675191,,,,2026-12-24T19:57:01+00:00,2026-12-24T20:37:42+00:00,,,,,,,
+doordie,45675188,,,,2026-12-24T19:56:52+00:00,2026-12-24T20:37:42+00:00,,,,,,,
+typed-gtrade,45675186,,,,2026-12-24T19:56:50+00:00,2026-12-24T20:37:42+00:00,,,,,,,
+cokuyo,45675184,,,,2026-12-24T19:56:49+00:00,2026-12-24T20:37:42+00:00,,,,,,,
+code-is-magic-agent-sessions,45675166,,,,2026-12-24T19:56:35+00:00,2026-12-24T20:37:42+00:00,,,,,,,
+pulumi-aws-apigateway,45675165,,,,2025-07-22T12:48:56+00:00,2026-12-24T20:37:42+00:00,,,,,,,
+pybase-io,45675160,,,,2026-12-24T19:56:32+00:00,2026-12-24T20:37:42+00:00,,,,,,,
+n47lens,45675157,0.3.0,"Monitor the online presence of research outputs across GitHub, Zenodo, PyPI and OpenAlex.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Science/Research; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Scientific/Engineering,2026-12-24T19:56:31+00:00,2026-12-24T20:37:42+00:00,https://github.com/Strugiss/N47Lens,v0.3.0,0,,github; monitoring; open-science; openalex; provenance; pypi; research; zenodo,MIT,"research, monitoring, provenance, open-science, github, zenodo, pypi, openalex"
 orchest-py,45675154,,,,2026-11-26T14:40:18+00:00,,,,,,,,
 fibernet,45675147,,,,,,,,,,,,
 open-paleo,45675144,,,,,,,,,,,,
