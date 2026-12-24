@@ -173878,16 +173878,16 @@ minismu-py,41779875,,,,2026-10-03T18:56:06+00:00,2026-12-24T12:52:53+00:00,,,,,,
 smartblinds-ble,41779776,,,,2026-10-03T18:53:02+00:00,2026-12-24T12:52:53+00:00,,,,,,,
 django-secured-fields,41779757,,,,2026-10-03T18:52:51+00:00,2026-12-24T12:52:53+00:00,,,,,,,
 opensafety,41779750,,,,2026-10-03T18:52:34+00:00,2026-12-24T12:52:53+00:00,,,,,,,
-luma-oled,41779735,,,,,,,,,,,,
-env-gradoom-turbo-torch,41779720,,,,,,,,,,,,
-repo-assurance,41779710,,,,,,,,,,,,
-qpsu,41779705,,,,,,,,,,,,
-keyenv-macos,41779644,,,,,,,,,,,,
-paperclean-cli,41779639,,,,,,,,,,,,
-eeklang,41779636,,,,,,,,,,,,
-pwman-python,41779593,,,,,,,,,,,,
-ansi-pixel,41779501,,,,,,,,,,,,
-zfs-tenant,41779495,,,,,,,,,,,,
+luma-oled,41779735,,,,2026-10-03T18:51:39+00:00,2026-12-24T13:07:50+00:00,,,,,,,
+env-gradoom-turbo-torch,41779720,,,,2026-10-03T18:50:52+00:00,2026-12-24T13:07:50+00:00,,,,,,,
+repo-assurance,41779710,,,,2026-10-03T18:50:20+00:00,2026-12-24T13:07:50+00:00,,,,,,,
+qpsu,41779705,,,,2026-10-03T18:50:02+00:00,2026-12-24T13:07:50+00:00,,,,,,,
+keyenv-macos,41779644,0.1.3,Inject macOS Keychain credentials into explicitly launched processes,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Security; Topic :: Software Development :: Build Tools,2026-10-03T18:47:44+00:00,2026-12-24T13:07:50+00:00,https://github.com/tsilva/keyenv,v0.1.3,1,.codex/skills/build-release/SKILL.md,cli; developer-tools; environment-variables; keychain; macos; python; secrets,MIT,"cli, developer-tools, environment, keychain, macos, secrets"
+paperclean-cli,41779639,0.1.2,Conservatively clean phone-scanned PDF and image documents with image generation and strict review.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: End Users/Desktop; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Multimedia :: Graphics :: Capture :: Scanners; Topic :: Office/Business,2026-10-03T18:47:30+00:00,2026-12-24T13:07:50+00:00,https://github.com/tsilva/paperclean-cli,,,,,MIT,"document, image-generation, openrouter, pdf, scanner"
+eeklang,41779636,,,,2026-10-03T18:47:25+00:00,2026-12-24T13:07:50+00:00,,,,,,,
+pwman-python,41779593,2.14,Commandline password manager,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Intended Audience :: End Users/Desktop; Intended Audience :: Information Technology; Intended Audience :: System Administrators; Operating System :: OS Independent; Programming Language :: Python :: 3,2026-10-03T18:46:05+00:00,2026-12-24T13:07:50+00:00,,,,,,,"password, manager, command, line, TOTP, 2FA"
+ansi-pixel,41779501,0.2.1,"Convert images into true-color ANSI art for terminal banners, SSH previews, and Markdown.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: System Administrators; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.9; Topic :: Multimedia :: Graphics :: Graphics Conversion; Topic :: Terminals; Typing :: Typed,2026-10-03T18:43:02+00:00,2026-12-24T13:07:50+00:00,https://github.com/senurah/ansi-pixel,v0.2.1,0,,,MIT,"ansi, ascii-art, cli, converter, image, terminal, true-color"
+zfs-tenant,41779495,0.4.0,"Give a friend a quota-capped corner of your ZFS pool for raw encrypted backups, without giving them a shell",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: System Administrators; License :: OSI Approved :: MIT License; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Security; Topic :: System :: Archiving :: Backup; Topic :: System :: Filesystems; Typing :: Typed,2026-10-03T18:42:08+00:00,2026-12-24T13:07:50+00:00,https://github.com/basnijholt/zfs-tenant,v0.4.0,0,,backup; nixos; openzfs; sanoid; ssh; syncoid; user-namespaces; zfs,MIT,"backup, delegation, forced-command, nixos, openzfs, sanoid, ssh, syncoid, zfs"
 vigilo-stream,41779453,,,,,,,,,,,,
 zebbern-kali-mcp,41779394,,,,,,,,,,,,
 oracle-task,41779300,,,,,,,,,,,,
