@@ -175049,16 +175049,16 @@ directops-operator,41762322,,,,2026-10-03T07:18:06+00:00,2026-12-24T23:23:06+00:
 pygame-eyes,41762245,,,,2026-10-03T07:14:04+00:00,2026-12-24T23:23:06+00:00,,,,,,,
 simcenter-dlml,41762240,,,,2026-10-03T07:13:55+00:00,2026-12-24T23:23:06+00:00,,,,,,,
 frondori-engine,41762216,,,,2026-10-03T07:12:27+00:00,2026-12-24T23:23:06+00:00,,,,,,,
-loom-batch,41762208,,,,,,,,,,,,
-hugpy-server,41762167,,,,,,,,,,,,
-hugpy-ops,41762161,,,,,,,,,,,,
-hugpy-discord,41762157,,,,,,,,,,,,
-wokwi-client,41761960,,,,,,,,,,,,
-crestron-swamp-controller,41761920,,,,,,,,,,,,
-marionette-mc,41761891,,,,,,,,,,,,
-localizer-py,41761886,,,,,,,,,,,,
-localizer,41761866,,,,,,,,,,,,
-zipget,41761778,,,,,,,,,,,,
+loom-batch,41762208,0.7.0,"Weave batch LLM jobs across OpenAI, Anthropic, and Google.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Software Development :: Libraries :: Python Modules; Topic :: Utilities,2026-10-03T07:11:47+00:00,2026-12-24T23:25:36+00:00,https://github.com/jannehring/loom,,,,,,"llm, batch, openai, anthropic, gemini, cli, library"
+hugpy-server,41762167,,,,2026-10-03T07:09:49+00:00,2026-12-24T23:25:36+00:00,,,,,,,
+hugpy-ops,41762161,0.2.6,"Hugpy operations: sentinel, chaos runner, keeper REPL, todo keeper and provisioner for declared-but-missing model weights",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: System :: Monitoring,2026-10-03T07:09:45+00:00,2026-12-24T23:25:36+00:00,https://github.com/hugpy/hugpy,,,,,,"hugpy, llm, self-hosted, operations, sentinel, chaos-testing, provisioning"
+hugpy-discord,41762157,,,,2026-10-03T07:09:41+00:00,2026-12-24T23:25:36+00:00,,,,,,,
+wokwi-client,41761960,,,,2026-10-03T07:00:47+00:00,2026-12-24T23:25:36+00:00,,,,,,,
+crestron-swamp-controller,41761920,,,,2026-10-03T06:58:22+00:00,2026-12-24T23:25:36+00:00,,,,,,,
+marionette-mc,41761891,,,,2026-10-03T06:54:59+00:00,2026-12-24T23:25:36+00:00,,,,,,,
+localizer-py,41761886,,,,2026-10-03T06:54:19+00:00,2026-12-24T23:25:36+00:00,,,,,,,
+localizer,41761866,0.6.0,"Render your Typer, Click or argparse CLI in the user's language with Localizer catalogs.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Internationalization; Topic :: Software Development :: Localization; Typing :: Typed,2026-10-03T06:52:58+00:00,2026-12-24T23:25:36+00:00,https://github.com/DABH/localizer,v0.6.0,0,,argparse; cli; click; cobra; github-action; github-app; go; golang; i18n; l10n; localization; python; translation; typer,NCSA,"argparse, cli, click, i18n, localization, typer"
+zipget,41761778,2.4.0,"Download and extract archives from GitHub releases, URLs, and S3 via recipes",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Rust; Topic :: Software Development :: Build Tools; Topic :: System :: Archiving :: Packaging; Topic :: Utilities,2026-10-03T06:43:04+00:00,2026-12-24T23:25:36+00:00,https://github.com/vivainio/zipget-rs,v2.4.0,0,,,MIT,"github, download, archive, release, recipe, cli"
 tikhub,41761763,,,,,,,,,,,,
 mcp-workflow-core,41761616,,,,,,,,,,,,
 pipeline-lint,41761498,,,,,,,,,,,,
