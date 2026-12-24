@@ -173560,16 +173560,16 @@ rafikidb,41784560,,,,2026-10-03T23:02:37+00:00,2026-12-24T09:38:11+00:00,,,,,,,
 judgly,41784500,,,,2026-10-03T23:00:01+00:00,2026-12-24T09:38:11+00:00,,,,,,,
 crimsons,41784445,,,,2026-10-03T22:58:54+00:00,2026-12-24T09:38:11+00:00,,,,,,,
 thonny-pseudocode-i18n,41784435,,,,2026-10-03T22:58:48+00:00,2026-12-24T09:38:11+00:00,,,,,,,
-boomarr,41784395,,,,,,,,,,,,
-suno-archiver,41784386,,,,,,,,,,,,
-wiktionary-org,41784355,,,,,,,,,,,,
-soundgraft,41784342,,,,,,,,,,,,
-subneutralize,41784335,,,,,,,,,,,,
-garage-rag,41784297,,,,,,,,,,,,
-readystack-ai-model-retirement-lint,41784294,,,,,,,,,,,,
-readystack-cran-policy-submission-lint,41784287,,,,,,,,,,,,
-mkdocs-pseudocode-i18n,41784282,,,,,,,,,,,,
-readystack-autohotkey-toml-devicetree-snippets,41784278,,,,,,,,,,,,
+boomarr,41784395,1.4.0,"🔊 Symlink-based audio language filter for Plex & Jellyfin - automatically mirrors your media library, keeping only files with your desired audio tracks.",Development Status :: 4 - Beta; Environment :: Console; Environment :: Web Environment; Framework :: FastAPI; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.14; Topic :: Multimedia :: Video; Typing :: Typed,2026-10-03T22:56:34+00:00,2026-12-24T09:52:54+00:00,https://github.com/EuleMitKeule/boomarr,1.4.0,0,,,MIT,"audio, emby, ffprobe, homelab, jellyfin, language, plex, symlink"
+suno-archiver,41784386,2.0.0,"Archive your Suno music library: audio, cover art, and complete metadata, with incremental sync",Development Status :: 5 - Production/Stable; Environment :: Console; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Topic :: Multimedia :: Sound/Audio,2026-10-03T22:53:59+00:00,2026-12-24T09:52:54+00:00,,,,,,,"ai-music, archive, backup, cli, downloader, music-generation, suno"
+wiktionary-org,41784355,,,,2026-10-03T22:49:19+00:00,2026-12-24T09:52:54+00:00,,,,,,,
+soundgraft,41784342,,,,2026-10-03T22:48:01+00:00,2026-12-24T09:52:54+00:00,,,,,,,
+subneutralize,41784335,,,,2026-10-03T22:47:21+00:00,2026-12-24T09:52:54+00:00,,,,,,,
+garage-rag,41784297,,,,2026-10-03T22:46:19+00:00,2026-12-24T09:52:54+00:00,,,,,,,
+readystack-ai-model-retirement-lint,41784294,0.1.8,"Finds the LLM model IDs pinned in your code that vendors have already switched off, or have dated to switch off, with the replacement and the date. (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-03T22:46:13+00:00,2026-12-24T09:52:54+00:00,,,,,,,"llm, openai, anthropic, gemini, deprecation"
+readystack-cran-policy-submission-lint,41784287,1.0.8,Catch the CRAN Repository Policy violations before the volunteer team does (bundled Node.js runtime),Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-03T22:45:55+00:00,2026-12-24T09:52:54+00:00,,,,,,,"cran, r, rstats, package, submission, policy, lint, devtools, roxygen, description"
+mkdocs-pseudocode-i18n,41784282,,,,2026-10-03T22:45:48+00:00,2026-12-24T09:52:54+00:00,,,,,,,
+readystack-autohotkey-toml-devicetree-snippets,41784278,0.1.8,"A DeviceTree overlay with status = ""enabled"" boots the node disabled and a TOML integer with a leading zero stops the parser. Neither is an editor error. 22 checks and 46 snippets across 9 language pa (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-03T22:45:38+00:00,2026-12-24T09:52:54+00:00,,,,,,,"autohotkey, ahk v2, toml, devicetree, dts overlay"
 readystack-aurora-mysql57-upgrade-blocker-lint,41784270,,,,,,,,,,,,
 healpy,41784253,,,,,,,,,,,,
 garvisometerui,41784192,,,,,,,,,,,,
