@@ -175079,16 +175079,16 @@ iqvigilant-workbench,41760923,,,,2026-10-03T05:56:12+00:00,2026-12-24T23:52:46+0
 hyperproc,41760696,,,,2026-10-03T05:50:15+00:00,2026-12-24T23:52:46+00:00,,,,,,,
 cutejax,41760687,,,,2026-10-03T05:47:33+00:00,2026-12-24T23:52:46+00:00,,,,,,,
 cuqu-mcp,41760678,,,,2026-10-03T05:46:36+00:00,2026-12-24T23:52:46+00:00,,,,,,,
-dr-ansible,41760598,,,,,,,,,,,,
-pagelens-ocr,41760566,,,,,,,,,,,,
-sprout-toolkit,41760537,,,,,,,,,,,,
-pytoniq-core,41760531,,,,,,,,,,,,
-unitpulse-channels,41760525,,,,,,,,,,,,
-ipmax,41760480,,,,,,,,,,,,
-gravitype,41760453,,,,,,,,,,,,
-fastapi-mcp-azure-oauth,41760444,,,,,,,,,,,,
-longwei,41760396,,,,,,,,,,,,
-gigaxml,41760390,,,,,,,,,,,,
+dr-ansible,41760598,0.2.0,Find Ansible modules with missing RETURN docs and draft them from evidence,Development Status :: 3 - Alpha; Environment :: Console; Framework :: Ansible; Intended Audience :: Developers; Intended Audience :: System Administrators; Operating System :: POSIX; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.13; Topic :: Documentation; Topic :: Software Development :: Quality Assurance; Topic :: System :: Systems Administration; Typing :: Typed,2026-10-03T05:40:48+00:00,2026-12-25T00:08:03+00:00,https://github.com/jeedo/dr-ansible,v0.2.0,0,,,GPL-3.0,"ansible, ansible-core, documentation, return-values, modules, validate-modules, static-analysis"
+pagelens-ocr,41760566,,,,2026-10-03T05:38:46+00:00,2026-12-25T00:08:03+00:00,,,,,,,
+sprout-toolkit,41760537,0.4.1,Deterministic procedural 2D asset generation for Expo + react-native-skia,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Topic :: Games/Entertainment; Topic :: Multimedia :: Graphics; Topic :: Software Development :: Code Generators,2026-10-03T05:37:46+00:00,2026-12-25T00:08:03+00:00,https://github.com/Tzinny-dev/sprout-toolkit,v0.4.1,0,,cli; expo; game-dev; gamedev; pixel-art; procgen; python; react-native; skia; spritesheet,MIT,"procgen, sprites, spritesheet, skia, expo, react-native, game-dev"
+pytoniq-core,41760531,,,,2026-10-03T05:36:54+00:00,2026-12-25T00:08:03+00:00,,,,,,,
+unitpulse-channels,41760525,,,,2026-10-03T05:36:38+00:00,2026-12-25T00:08:03+00:00,,,,,,,
+ipmax,41760480,,,,2026-10-03T05:33:24+00:00,2026-12-25T00:08:03+00:00,,,,,,,
+gravitype,41760453,1.2.0,A terminal typing game where the words fall from the sky,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: End Users/Desktop; Natural Language :: English; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.9; Topic :: Games/Entertainment; Topic :: Terminals,2026-10-03T05:31:21+00:00,2026-12-25T00:08:03+00:00,https://github.com/kanakOS01/gravitype,v1.2.0,0,,terminal; terminal-app; terminal-game; textual; textualize; typing; typing-game; typing-test,MIT,"cli, game, terminal, textual, tui, typing, typing-game"
+fastapi-mcp-azure-oauth,41760444,,,,2026-10-03T05:30:39+00:00,2026-12-25T00:08:03+00:00,,,,,,,
+longwei,41760396,,,,2026-10-03T05:28:02+00:00,2026-12-25T00:08:03+00:00,,,,,,,
+gigaxml,41760390,2.0.0,"Extract structured data from multi-gigabyte XML files with bounded memory, as a command line tool and a desktop application.",Development Status :: 4 - Beta; Environment :: Console; Environment :: X11 Applications :: Qt; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Text Processing :: Markup :: XML; Typing :: Typed,2026-10-03T05:27:46+00:00,2026-12-25T00:08:03+00:00,https://github.com/gg320324492-lgtm/GigaXML-Memory-Efficient-XML-Extraction-Toolkit,v2.0.0,0,,big-data; cli; data-engineering; desktop; etl; gui; large-xml; lxml; memory-efficient; parquet; pyside6; streaming; xml; xml-to-csv; xml-to-json; xml-to-parquet,MIT,"xml, streaming, etl, iterparse, large-files, cli, gui, memory-efficient, parquet, csv, jsonl"
 wagtail-skyneta11y-pdf-remediation,41760387,,,,,,,,,,,,
 agentsbridge,41760382,,,,,,,,,,,,
 mitransient,41760229,,,,,,,,,,,,
