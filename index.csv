@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-krepis,45730082,,,,2026-12-25T00:31:08+00:00,,,,,,,,
-dau-core,45730079,,,,,,,,,,,,
-awsherlock,45730076,0.5.1,Open-source AWS security scanner with evidence-aware investigations and standalone reports.,Development Status :: 4 - Beta; Environment :: Console; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Security,2026-10-21T16:03:54+00:00,,https://github.com/0gulcandogann/awsherlock,v0.5.1,0,,aws; aws-security; cli; cloud-security; cloudtrail; devsecops; iam; multi-account; python; s3; security-scanner,MIT,"aws, cloud, scanner, security"
-eeg-positions,45730073,,,,,,,,,,,,
-mediavocab,45730070,,,,2026-06-23T16:49:14+00:00,,,,,,,,
-qtoggleserver-mqtt,45730067,,,,,,,,,,,,
-jennings-handler,45730064,,,,,,,,,,,,
-desflow,45730063,,,,2026-10-30T21:26:45+00:00,,,,,,,,
-mkconvert,45730058,,,,,,,,,,,,
-auto-mas-m7a-cloud-adapter,45730053,,,,,,,,,,,,
+krepis,45730082,,,,2026-12-25T22:44:51+00:00,2026-12-25T23:07:58+00:00,,,,,,,
+dau-core,45730079,,,,2026-12-25T22:44:37+00:00,2026-12-25T23:07:58+00:00,,,,,,,
+awsherlock,45730076,0.24.0,"A read-only AWS security harness: scan accounts and pipelines, measure load, and ask with the AI plan you already have.",Development Status :: 4 - Beta; Environment :: Console; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Security,2026-12-25T22:44:33+00:00,2026-12-25T23:07:58+00:00,https://github.com/0gulcandogann/awsherlock,v0.24.0,0,,aws; aws-security; cli; cloud-security; cloudtrail; devsecops; iam; multi-account; python; s3; security-scanner,MIT,"agent, aws, ci-cd, cloud, harness, mcp, scanner, security"
+eeg-positions,45730073,,,,2026-12-25T22:44:09+00:00,2026-12-25T23:07:58+00:00,,,,,,,
+mediavocab,45730070,,,,2026-06-23T16:49:14+00:00,2026-12-25T23:07:58+00:00,,,,,,,
+qtoggleserver-mqtt,45730067,,,,2026-12-25T22:43:58+00:00,2026-12-25T23:07:58+00:00,,,,,,,
+jennings-handler,45730064,,,,2026-12-25T22:43:54+00:00,2026-12-25T23:07:58+00:00,,,,,,,
+desflow,45730063,,,,2026-12-25T22:43:54+00:00,2026-12-25T23:07:58+00:00,,,,,,,
+mkconvert,45730058,,,,2026-12-25T22:43:45+00:00,2026-12-25T23:07:58+00:00,,,,,,,
+auto-mas-m7a-cloud-adapter,45730053,,,,2026-12-25T22:43:39+00:00,2026-12-25T23:07:58+00:00,,,,,,,
 xcrs,45730049,1.8.0,Cross-platform mobile and TV app automation over MCP.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Rust; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Testing; Topic :: Utilities,2026-12-25T15:53:01+00:00,,https://github.com/smbcloudXYZ/smbcloud-cli,v1.8.0,12,.agents/skills/ci-cd/SKILL.md,agent-client-protocol; ai-agents; authentication; claude-code; cli; cloud; command-line; command-line-tool; developer-tools; email-api; email-routing; headless; mcp; mcp-server; model-context-protocol; oauth; push-to-deploy; rust; transactional-email,NOASSERTION,"mcp, mobile, ios, android, tv, automation, adb, cli"
 chtypes,45730042,,,,2026-10-06T20:25:46+00:00,,,,,,,,
 ferrosql,45730031,,,,,,,,,,,,
