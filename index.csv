@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-hector-ts,45774239,,,,,,,,,,,,
-mocaos-cortex,45774237,,,,,,,,,,,,
-cdx-manager,45774234,0.27.13,Terminal session manager for Codex and Claude accounts.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development; Topic :: Terminals,2026-11-15T00:53:48+00:00,,https://github.com/AlexAgo83/cdx-manager,v0.27.13,0,,account-manager; ai-tools; antigravity; claude; claude-code; cli; codex; codex-cli; developer-tools; npm; ollama; python; session-manager; terminal,MIT,"codex, claude, cli, terminal, session-manager, ai-tools"
-odoo-addon-l10n-br-nfe-spec,45774231,,,,,,,,,,,,
-silmaril-security-sdk,45774229,,,,,,,,,,,,
-ionbus-parquet-cache,45774226,,,,,,,,,,,,
-kgpu,45774223,,,,,,,,,,,,
-meridian-cli,45774220,,,,2026-12-20T21:55:54+00:00,,,,,,,,
-starling-ml,45774219,,,,,,,,,,,,
-forge-dashboard-sdk,45774218,,,,2026-12-24T15:53:44+00:00,,,,,,,,
+hector-ts,45774239,,,,2026-12-26T20:28:31+00:00,2026-12-26T21:07:43+00:00,,,,,,,
+mocaos-cortex,45774237,,,,2026-12-26T20:27:51+00:00,2026-12-26T21:07:43+00:00,,,,,,,
+cdx-manager,45774234,0.31.8,Terminal session manager for Codex and Claude accounts.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development; Topic :: Terminals,2026-12-26T20:27:45+00:00,2026-12-26T21:07:43+00:00,https://github.com/AlexAgo83/cdx-manager,v0.31.8,0,,account-manager; ai-tools; antigravity; claude; claude-code; cli; codex; codex-cli; developer-tools; npm; ollama; python; session-manager; terminal,MIT,"codex, claude, cli, terminal, session-manager, ai-tools"
+odoo-addon-l10n-br-nfe-spec,45774231,,,,2026-12-26T20:27:36+00:00,2026-12-26T21:07:43+00:00,,,,,,,
+silmaril-security-sdk,45774229,,,,2026-12-26T20:27:27+00:00,2026-12-26T21:07:43+00:00,,,,,,,
+ionbus-parquet-cache,45774226,,,,2026-12-26T17:45:22+00:00,2026-12-26T21:07:43+00:00,,,,,,,
+kgpu,45774223,0.10.0,"Run your Python training code on Kaggle's free GPUs from the terminal, with a live GPU dashboard.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Science/Research; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Scientific/Engineering :: Artificial Intelligence,2026-12-26T20:27:04+00:00,2026-12-26T21:07:43+00:00,https://github.com/RajashSankarBordoloi/kgpu,v0.10.0,1,src/kgpu/templates/SKILL.md,cli; deep-learning; gpu; kaggle; machine-learning; pytorch,Apache-2.0,"cli, deep-learning, gpu, kaggle, pytorch, remote-execution"
+meridian-cli,45774220,,,,2026-12-26T20:27:00+00:00,2026-12-26T21:07:43+00:00,,,,,,,
+starling-ml,45774219,,,,2026-12-26T20:26:59+00:00,2026-12-26T21:07:43+00:00,,,,,,,
+forge-dashboard-sdk,45774218,,,,2026-12-26T20:54:15+00:00,2026-12-26T21:07:43+00:00,,,,,,,
 meridian-sync,45774211,,,,2026-12-26T16:24:33+00:00,,,,,,,,
 basstler-plan,45774205,,,,2026-12-25T09:23:13+00:00,,,,,,,,
 wardlint,45774204,,,,,,,,,,,,
