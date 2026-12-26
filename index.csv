@@ -433,7 +433,7 @@ awsherlock,45760540,0.24.0,"A read-only AWS security harness: scan accounts and 
 zapfault,45760535,,,,,,,,,,,,
 kranial,45760532,,,,,,,,,,,,
 cal-mcp,45760522,,,,,,,,,,,,
-peerpedia-cli,45760514,0.1.3,Edit Markdown locally and submit frozen Peerpedia proposals,Development Status :: 4 - Beta; Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Scientific/Engineering,2026-11-24T13:35:03+00:00,,https://github.com/peerpedia/peerpedia,v0.1.3,1,plugins/peerpedia/skills/peerpedia/SKILL.md,,MIT,
+peerpedia-cli,45760514,0.2.0,Edit Markdown locally and submit frozen Peerpedia proposals,Development Status :: 4 - Beta; Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Scientific/Engineering,2026-12-26T13:56:42+00:00,2026-12-26T15:52:43+00:00,https://github.com/peerpedia/peerpedia,v0.2.0,1,plugins/peerpedia/skills/peerpedia/SKILL.md,,MIT,
 byron,45760478,,,,,,,,,,,,
 es-spdx-check,45760475,0.2.0,Utility to scan source files for valid SPDX license expressions.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Rust; Topic :: Software Development :: Quality Assurance,2026-11-30T22:05:01+00:00,,https://github.com/jdknight/es-spdx-check,,,,linter; spdx,BSD-2-Clause,
 ionforge,45760470,,,,,,,,,,,,
