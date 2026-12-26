@@ -178277,16 +178277,16 @@ linkedin-ads-mcp,41704690,,,,2026-10-01T20:55:10+00:00,2026-12-26T08:22:54+00:00
 payfast,41704653,,,,2026-10-01T20:53:40+00:00,2026-12-26T08:22:54+00:00,,,,,,,
 argonx,41704622,,,,2026-10-01T20:52:02+00:00,2026-12-26T08:22:54+00:00,,,,,,,
 opendots,41704594,,,,2026-10-01T20:51:13+00:00,2026-12-26T08:22:54+00:00,,,,,,,
-concavewrap-geo,41704534,,,,,,,,,,,,
-waveletvit,41704527,,,,,,,,,,,,
-klab-pytest-toolkit-web,41704493,,,,,,,,,,,,
-klab-pytest-toolkit-prompt,41704490,,,,,,,,,,,,
-readystack-mssql-container-licence-lint,41704479,,,,,,,,,,,,
-skillforge-client,41704474,,,,,,,,,,,,
-readystack-agentforce-action-audit,41704465,,,,,,,,,,,,
-readystack-robots-txt-ai-crawler-audit,41704456,,,,,,,,,,,,
-clef-evals,41704446,,,,,,,,,,,,
-readystack-play-declaration-gap-lint,41704445,,,,,,,,,,,,
+concavewrap-geo,41704534,,,,2026-10-01T20:47:49+00:00,2026-12-26T08:38:04+00:00,,,,,,,
+waveletvit,41704527,,,,2026-10-01T20:47:28+00:00,2026-12-26T08:38:04+00:00,,,,,,,
+klab-pytest-toolkit-web,41704493,,,,2026-10-01T20:46:13+00:00,2026-12-26T08:38:04+00:00,,,,,,,
+klab-pytest-toolkit-prompt,41704490,,,,2026-10-01T20:46:10+00:00,2026-12-26T08:38:04+00:00,,,,,,,
+readystack-mssql-container-licence-lint,41704479,1.0.2,"mssql docker licence check for compose, Kubernetes and Dockerfiles (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-01T20:46:00+00:00,2026-12-26T08:38:04+00:00,,,,,,,"mssql, sql server, docker, MSSQL_PID, licence audit, kubernetes, docker-compose, licensing"
+skillforge-client,41704474,,,,,2026-12-26T08:38:04+00:00,,,,,,,
+readystack-agentforce-action-audit,41704465,1.0.1,"13 rules on a Salesforce Agentforce topic file, before the deploy and before Article 50 (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-01T20:45:43+00:00,2026-12-26T08:38:04+00:00,,,,,,,"agentforce, salesforce, genaiplugin, ai-act-article-50, metadata-lint, sfdx"
+readystack-robots-txt-ai-crawler-audit,41704456,0.1.8,"Checks robots.txt line by line and says what each AI crawler token actually controls - training, AI-search citation, or user fetch - and which lines silently do nothing. (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-01T20:45:35+00:00,2026-12-26T08:38:04+00:00,,,,,,,"robots.txt, AI crawler, GPTBot, Google-Extended, SEO"
+clef-evals,41704446,,,,2026-10-01T20:45:17+00:00,2026-12-26T08:38:04+00:00,,,,,,,
+readystack-play-declaration-gap-lint,41704445,1.0.4,15 checks that name every Play Console declaration your manifest opens (bundled Node.js runtime),Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-10-01T20:45:17+00:00,2026-12-26T08:38:04+00:00,,,,,,,"androidmanifest, google play, play console, permissions, declaration, foreground service, android lint"
 gmcluster,41704437,,,,,,,,,,,,
 caronte-sdk,41704422,,,,,,,,,,,,
 bad-decisions-client,41704385,,,,,,,,,,,,
