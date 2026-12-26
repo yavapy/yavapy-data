@@ -177576,16 +177576,16 @@ retornatus,41714857,1.9.1,Repo-native governance harness for AI-assisted softwar
 agents-u-cash,41714803,,,,2026-10-02T03:20:31+00:00,2026-12-26T01:38:15+00:00,,,,,,,
 bos-ai,41714768,,,,2026-10-02T03:18:43+00:00,2026-12-26T01:38:15+00:00,,,,,,,
 webrtcvad-wheels,41714739,,,,2026-10-02T03:17:54+00:00,2026-12-26T01:38:15+00:00,,,,,,,
-jit-protocol,41714646,,,,,,,,,,,,
-sahajmails,41714622,,,,,,,,,,,,
-models-provider,41714592,,,,,,,,,,,,
-toolkit-rag-quality,41714565,,,,,,,,,,,,
-toolkit-mmqa,41714527,,,,,,,,,,,,
-toolkit-policy-test-bench,41714509,,,,,,,,,,,,
-toolkit-ml-provenance,41714487,,,,,,,,,,,,
-odoo14-addon-helpdesk-mgmt-sla,41714472,,,,,,,,,,,,
-odoo14-addon-helpdesk-mgmt,41714466,,,,,,,,,,,,
-odoo12-addon-helpdesk-mgmt,41714464,,,,,,,,,,,,
+jit-protocol,41714646,,,,2026-10-02T03:16:07+00:00,2026-12-26T01:52:59+00:00,,,,,,,
+sahajmails,41714622,,,,2026-10-02T03:14:03+00:00,2026-12-26T01:52:59+00:00,,,,,,,
+models-provider,41714592,,,,2026-10-02T03:13:09+00:00,2026-12-26T01:52:59+00:00,,,,,,,
+toolkit-rag-quality,41714565,1.0.0,"Retrieval regression testing in CI: trec_eval-equal metrics, per-query diffs, significance tests and leakage checks.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Scientific/Engineering :: Artificial Intelligence; Typing :: Typed,2026-10-02T03:12:31+00:00,2026-12-26T01:52:59+00:00,https://github.com/AKIVA-AI/toolkit-rag-quality,v1.0.0,0,,ci-cd; data-quality; information-retrieval; python; rag; retrieval-evaluation,Apache-2.0,"rag, retrieval, evaluation, qa, leakage"
+toolkit-mmqa,41714527,1.0.0,"Dataset pre-flight QA gate: train/eval and benchmark contamination, record and file dedup, image and audio checks, with a signable in-toto report.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Science/Research; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Scientific/Engineering :: Artificial Intelligence; Typing :: Typed,2026-10-02T03:10:59+00:00,2026-12-26T01:52:59+00:00,https://github.com/AKIVA-AI/toolkit-mmqa,v1.0.0,0,,data-quality; dataset-qa; deduplication; hashing; multimodal; python,Apache-2.0,"dataset, qa, contamination, benchmark, deduplication, near-duplicate, minhash, perceptual-hash, llm, evaluation, in-toto, attestation"
+toolkit-policy-test-bench,41714509,1.0.0,"LLM safety and compliance evidence: policy tests, garak/promptfoo/PyRIT import, control mapping and CI gates.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Scientific/Engineering :: Artificial Intelligence; Typing :: Typed,2026-10-02T03:10:47+00:00,2026-12-26T01:52:59+00:00,https://github.com/AKIVA-AI/toolkit-policy-test-bench,v1.0.0,0,,compliance; llm-security; pii-detection; policy-testing; python; red-teaming,Apache-2.0,"llm, security, pii, redteam, policy, compliance, garak, promptfoo, pyrit, owasp, nist-ai-rmf, eu-ai-act"
+toolkit-ml-provenance,41714487,1.0.0,"AI-BOM in one command: CycloneDX 1.6 ML-BOMs, unsafe-pickle scanning, OpenSSF model signing and DSSE/Sigstore file signing for ML models.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Scientific/Engineering :: Artificial Intelligence; Typing :: Typed,2026-10-02T03:10:33+00:00,2026-12-26T01:52:59+00:00,https://github.com/AKIVA-AI/toolkit-ml-provenance,v1.0.0,0,,integrity; ml; provenance; python; reproducibility; sbom,Apache-2.0,"ml, sbom, aibom, mlbom, cyclonedx, provenance, sigstore, model-signing, pickle, supply-chain"
+odoo14-addon-helpdesk-mgmt-sla,41714472,,,,2023-10-29T11:36:13+00:00,2026-12-26T01:52:59+00:00,,,,,,,
+odoo14-addon-helpdesk-mgmt,41714466,,,,2025-06-30T07:06:10+00:00,2026-12-26T01:52:59+00:00,,,,,,,
+odoo12-addon-helpdesk-mgmt,41714464,,,,2022-02-06T18:36:06+00:00,2026-12-26T01:52:59+00:00,,,,,,,
 dynosure-slcanv1,41714444,,,,,,,,,,,,
 agyat,41714434,,,,,,,,,,,,
 odoo14-addon-fieldservice-recurring,41714416,,,,,,,,,,,,
