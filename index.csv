@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-emcd-agents,45745871,,,,2026-12-01T13:09:33+00:00,,,,,,,,
-zenagent-py,45745869,0.22.6,"A minimal, Pythonic coding agent: streaming LLM client, async-generator agent loop, and terminal harness.",Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Libraries; Typing :: Typed,2026-12-25T06:20:12+00:00,,https://github.com/encyc/zen-agent,v0.22.6,3,zenagent/plugins/data/zen.wecom/skills/wecom-guide/SKILL.md,,NOASSERTION,"agent, llm, ai, cli, async, coding-agent"
-parcha-agentrun,45745868,,,,2026-12-09T01:56:58+00:00,,,,,,,,
-fast-mcp-telegram,45745863,,,,2026-11-11T04:48:14+00:00,,,,,,,,
-tldscout,45745860,,,,,,,,,,,,
-anime365-cli,45745855,,,,,,,,,,,,
-taut-format,45745852,,,,,,,,,,,,
-nousergon-lib,45745849,,,,2026-12-26T00:02:43+00:00,,,,,,,,
-webposture,45745846,,,,,,,,,,,,
-pulumi-nomad,45745843,,,,,,,,,,,,
+emcd-agents,45745871,,,,2026-12-26T06:50:38+00:00,2026-12-26T07:37:42+00:00,,,,,,,
+zenagent-py,45745869,0.22.7,"A minimal, Pythonic coding agent: streaming LLM client, async-generator agent loop, and terminal harness.",Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Libraries; Typing :: Typed,2026-12-26T06:50:30+00:00,2026-12-26T07:37:42+00:00,https://github.com/encyc/zen-agent,v0.22.7,3,zenagent/plugins/data/zen.wecom/skills/wecom-guide/SKILL.md,,NOASSERTION,"agent, llm, ai, cli, async, coding-agent"
+parcha-agentrun,45745868,,,,2026-12-26T06:50:30+00:00,2026-12-26T07:37:42+00:00,,,,,,,
+fast-mcp-telegram,45745863,,,,2026-12-26T06:50:28+00:00,2026-12-26T07:37:42+00:00,,,,,,,
+tldscout,45745860,,,,2026-12-26T06:50:21+00:00,2026-12-26T07:37:42+00:00,,,,,,,
+anime365-cli,45745855,0.2.5,"AI-first Anime365 (Smotret-Anime) and AniList CLI, 2-way sync daemon, public subtitle/FTS5 toolkit, and bundled agent skill",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: End Users/Desktop; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15,2026-12-26T07:22:11+00:00,2026-12-26T07:37:42+00:00,https://github.com/gridness/anime365,v0.2.5,1,skills/anime365/SKILL.md,,NOASSERTION,"agent-skill, anilist, anime365, anki, cli, smotret-anime, subtitles, sync"
+taut-format,45745852,,,,2026-12-26T06:50:04+00:00,2026-12-26T07:37:42+00:00,,,,,,,
+nousergon-lib,45745849,,,,2026-12-26T07:23:01+00:00,2026-12-26T07:37:42+00:00,,,,,,,
+webposture,45745846,0.10.1,"Web security and post-quantum readiness checks for domains you have verified you own, with a report in English or Korean mapped to KISA and ISMS-P",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Intended Audience :: System Administrators; Natural Language :: English; Natural Language :: Korean; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Security; Typing :: Typed,2026-12-26T06:49:27+00:00,2026-12-26T07:37:42+00:00,https://github.com/kbj804/webposture,v0.10.1,1,skills/webposture/SKILL.md,cli; isms-p; kisa; ml-kem; post-quantum; pqc; python; security; security-headers; tls,Apache-2.0,"isms-p, kisa, mcp, ml-kem, post-quantum, pqc, scanner, security, tls"
+pulumi-nomad,45745843,,,,2026-12-24T11:35:15+00:00,2026-12-26T07:37:42+00:00,,,,,,,
 kite-sa,45745840,,,,2026-12-20T06:24:17+00:00,,,,,,,,
 llm-gateway-doctor,45745839,,,,,,,,,,,,
 korean-tax-calc-mcp,45745834,,,,2026-12-03T11:07:30+00:00,,,,,,,,
