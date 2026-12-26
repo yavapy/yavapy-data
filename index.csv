@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-tribulnation-pacifica,45770834,,,,,,,,,,,,
-instarec,45770832,,,,2026-11-30T09:13:42+00:00,,,,,,,,
-tribulnation-bingx,45770831,,,,,,,,,,,,
-algex,45770826,,,,2026-12-04T23:02:00+00:00,,,,,,,,
-pyfasm2027,45770818,,,,2026-12-26T15:27:46+00:00,,,,,,,,
-ventpy,45770805,,,,2026-11-16T05:00:23+00:00,,,,,,,,
-bc-engine,45770799,,,,,,,,,,,,
-freeflix-cli,45770794,,,,,,,,,,,,
-mcp-poison-lint,45770784,,,,,,,,,,,,
-pycryptodome,45770771,,,,,,,,,,,,
+tribulnation-pacifica,45770834,,,,2026-12-26T18:56:38+00:00,2026-12-26T19:37:43+00:00,,,,,,,
+instarec,45770832,,,,2026-12-26T19:28:53+00:00,2026-12-26T19:37:43+00:00,,,,,,,
+tribulnation-bingx,45770831,,,,2026-12-26T18:56:27+00:00,2026-12-26T19:37:43+00:00,,,,,,,
+algex,45770826,,,,2026-12-26T18:56:13+00:00,2026-12-26T19:37:43+00:00,,,,,,,
+pyfasm2027,45770818,,,,2026-12-26T19:31:33+00:00,2026-12-26T19:37:43+00:00,,,,,,,
+ventpy,45770805,,,,2026-12-26T18:55:53+00:00,2026-12-26T19:37:43+00:00,,,,,,,
+bc-engine,45770799,0.1.26,"BoardCraft Engines from the command line: install, update and run chess, shogi, xiangqi, go and mancala engines",Environment :: Console; License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+); Programming Language :: Rust; Topic :: Games/Entertainment :: Board Games,2026-12-26T18:55:50+00:00,2026-12-26T19:37:43+00:00,https://github.com/kotan-tech/boardcraft-engines,v0.1.26,0,,,GPL-3.0,"chess, engine, uci, stockfish, go, shogi"
+freeflix-cli,45770794,3.4.0,"Watch movies, series, and anime from your terminal — multi-language, multi-source, no browser required. A maintained fork of autoflix-cli.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: End Users/Desktop; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Multimedia :: Video,2026-12-26T18:55:47+00:00,2026-12-26T19:37:43+00:00,https://github.com/freedy237/freeflix-cli,,,,android; anilist; anime; anime-sama; anime4k; cli; desktop-app; flutter; french; movies; mpv; python; rust; series; streaming; terminal; tui; vf; vostfr; yt-dlp,GPL-3.0,"VF, VOSTFR, anime, anime-sama, haruna, movies, mpv, series, streaming"
+mcp-poison-lint,45770784,0.4.0,"Offline security linter for MCP servers, SKILL.md files and agent prompts: finds prompt injection, tool poisoning, hidden text and secret exfiltration.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Information Technology; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Security; Topic :: Software Development :: Quality Assurance,2026-12-26T18:55:44+00:00,2026-12-26T19:37:43+00:00,https://github.com/1Eymen-Baki1/mcp-poison-lint,v0.4.0,2,tests/fixtures/clean_skill/SKILL.md,ai-agents; cli; llm; mcp; prompt-injection; python; security; static-analysis,MIT,"mcp, model-context-protocol, prompt-injection, tool-poisoning, supply-chain, security, linter, sarif, ai-agents, ai-security, llm-security, agent-skills, mcp-server, claude-code, cursor, static-analysis"
+pycryptodome,45770771,,,,2026-12-26T18:55:31+00:00,2026-12-26T19:37:43+00:00,,,,,,,
 ask-piazza,45770770,,,,,,,,,,,,
 inference-tracker,45770742,,,,,,,,,,,,
 mailmanapi-sdk,45770736,,,,,,,,,,,,
