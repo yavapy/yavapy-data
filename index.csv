@@ -180356,16 +180356,16 @@ thai-talking-clock,41676154,,,,2026-10-01T08:20:37+00:00,2026-12-27T05:38:14+00:
 tau-guard,41676070,0.5.0,"The owner guard for tau: the hub's guard service with reflex locks, a worker subprocess per check, protected /guard routes, an audit log and the tau guard command.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Topic :: Home Automation; Topic :: Security,2026-10-01T08:18:22+00:00,2026-12-27T05:38:14+00:00,https://github.com/fport/tau,v0.5.0,0,,,MIT,"agent, assistant, face, guard, macos, presence, tau"
 tau-tui,41676069,0.5.0,"Textual terminal UI for tau: streamed markdown replies, tool cards, live events and in-TUI approvals.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Topic :: Home Automation,2026-10-01T08:18:22+00:00,2026-12-27T05:38:14+00:00,https://github.com/fport/tau,v0.5.0,0,,,MIT,"agent, assistant, cli, tau, terminal, textual, tui"
 tau-core,41676068,0.5.0,"tau's agent core: build_agent, persona, tiers, roles, sessions and the tau CLI.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Topic :: Home Automation,2026-10-01T08:18:22+00:00,2026-12-27T05:38:14+00:00,https://github.com/fport/tau,v0.5.0,0,,,MIT,"agent, assistant, cli, home-automation, llm, robot, strands, tau"
-tau-net,41676062,,,,,,,,,,,,
-panos-response-pages,41676043,,,,,,,,,,,,
-simbricks-corundum-sim-rtl-py,41675933,,,,,,,,,,,,
-simbricks-corundum-sys-py,41675930,,,,,,,,,,,,
-swmmanywhere,41675906,,,,,,,,,,,,
-oculix-operix,41675883,,,,,,,,,,,,
-stock-indicators-cn,41675861,,,,,,,,,,,,
-immune-ai,41675821,,,,,,,,,,,,
-autoworker,41675794,,,,,,,,,,,,
-pyrentri,41675729,,,,,,,,,,,,
+tau-net,41676062,0.2.0,"The tau network: identity keys, signed and sealed envelopes, contacts, the net hub service, owner tools and the tau net command.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Topic :: Communications; Topic :: Home Automation,2026-10-01T08:18:20+00:00,2026-12-27T05:53:01+00:00,https://github.com/fport/tau,v0.2.0,0,,,MIT,"agent, assistant, cloudflare, ed25519, federation, tau, x25519"
+panos-response-pages,41676043,0.1.4,"Self-contained PAN-OS URL Filtering and Anti-Phishing response pages, generated from templates",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: System Administrators; Programming Language :: Python :: 3 :: Only; Topic :: Security; Topic :: System :: Networking :: Firewalls,2026-10-01T08:18:13+00:00,2026-12-27T05:53:01+00:00,https://github.com/kaisero/panos-response-pages,v0.1.4,2,.claude/skills/add-portal-page/SKILL.md,,MIT,"anti-phishing, palo-alto, pan-os, response-pages, url-filtering"
+simbricks-corundum-sim-rtl-py,41675933,,,,2026-10-01T08:15:59+00:00,2026-12-27T05:53:01+00:00,,,,,,,
+simbricks-corundum-sys-py,41675930,,,,2026-10-01T08:15:57+00:00,2026-12-27T05:53:01+00:00,,,,,,,
+swmmanywhere,41675906,,,,2026-10-01T08:14:57+00:00,2026-12-27T05:53:01+00:00,,,,,,,
+oculix-operix,41675883,,,,2026-09-30T23:50:39+00:00,2026-12-27T05:53:01+00:00,,,,,,,
+stock-indicators-cn,41675861,,,,2026-10-01T08:11:58+00:00,2026-12-27T05:53:01+00:00,,,,,,,
+immune-ai,41675821,,,,2026-10-01T08:10:15+00:00,2026-12-27T05:53:01+00:00,,,,,,,
+autoworker,41675794,,,,2026-10-01T08:09:28+00:00,2026-12-27T05:53:01+00:00,,,,,,,
+pyrentri,41675729,,,,2026-10-01T08:08:04+00:00,2026-12-27T05:53:01+00:00,,,,,,,
 reprollm,41675700,,,,,,,,,,,,
 robotframework-request-logger,41675648,,,,,,,,,,,,
 ckparser,41675556,,,,,,,,,,,,
