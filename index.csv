@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-zetaapi-mcp,45783781,,,,,,,,,,,,
-krepis,45783778,,,,2026-12-27T01:00:08+00:00,,,,,,,,
-geode-common,45783775,,,,2026-11-16T00:28:54+00:00,,,,,,,,
-greenrobin-stocks,45783770,,,,,,,,,,,,
-python-aidot-cameras,45783769,,,,,,,,,,,,
-kranial,45783764,,,,,,,,,,,,
-odisplay,45783761,,,,,,,,,,,,
-toolframe-sdk,45783758,,,,2026-10-24T16:29:18+00:00,,,,,,,,
-portability-receipt,45783755,,,,,,,,,,,,
-erdscope,45783752,,,,,,,,,,,,
+zetaapi-mcp,45783781,,,,2026-12-27T01:00:24+00:00,2026-12-27T01:37:47+00:00,,,,,,,
+krepis,45783778,,,,2026-12-27T01:18:29+00:00,2026-12-27T01:37:47+00:00,,,,,,,
+geode-common,45783775,,,,2026-12-27T01:00:04+00:00,2026-12-27T01:37:47+00:00,,,,,,,
+greenrobin-stocks,45783770,,,,2026-12-27T00:59:50+00:00,2026-12-27T01:37:47+00:00,,,,,,,
+python-aidot-cameras,45783769,,,,2026-12-27T00:59:50+00:00,2026-12-27T01:37:47+00:00,,,,,,,
+kranial,45783764,0.1.0a5,Harness-agnostic lease/checkpoint/resume ledger over SQLite for agent work in progress.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Topic :: Software Development :: Libraries :: Python Modules,2026-12-27T00:59:38+00:00,2026-12-27T01:37:47+00:00,https://github.com/kranial-dev/kranial,,,,,,"agents, ledger, leases, checkpoints, sqlite, harness"
+odisplay,45783761,,,,2026-12-27T01:15:48+00:00,2026-12-27T01:37:47+00:00,,,,,,,
+toolframe-sdk,45783758,,,,2026-12-27T00:59:11+00:00,2026-12-27T01:37:47+00:00,,,,,,,
+portability-receipt,45783755,,,,2026-12-27T00:59:04+00:00,2026-12-27T01:37:47+00:00,,,,,,,
+erdscope,45783752,0.17.0,"Your SQL, database, or code as one interactive ER diagram file. Reads MySQL, PostgreSQL, SQLite, .sql files, Rails, Prisma, Drizzle, TypeORM, Django, SQLAlchemy, and Laravel; no required dependencies.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Topic :: Database; Topic :: Documentation; Topic :: Software Development :: Documentation,2026-12-27T00:58:54+00:00,2026-12-27T01:37:47+00:00,https://github.com/orapli/erdscope,v0.17.0,0,,,MIT,"erd, er-diagram, sql, database, schema, mysql, postgresql, postgres, sqlite, rails, prisma, drizzle, typeorm, django, sqlalchemy, laravel, documentation"
 atqo,45783749,,,,2026-10-20T10:02:58+00:00,,,,,,,,
 perch-mcp,45783746,,,,,,,,,,,,
 webgrep-tool,45783743,1.20,Grep for a Web page with extra features like JS deobfuscation and OCR,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: End Users/Desktop; Intended Audience :: Information Technology; Intended Audience :: System Administrators; License :: OSI Approved :: GNU General Public License v3 (GPLv3); Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: Security; Topic :: Software Development :: Libraries :: Python Modules,2026-11-10T23:56:49+00:00,,https://github.com/dhondta/webgrep,,,,css-unminifier; ctf-tools; exif-metadata; grep; js-deobfuscator; ocr; python; security-tools; webpage,GPL-3.0,"grep, webpage, js-deobfuscator, css-unminifier, exif-metadata, ocr, steghide, ctf-tools"
