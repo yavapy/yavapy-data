@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-action-platform,45826547,0.109.8,"Your platform team, as a CLI.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Natural Language :: English; Operating System :: OS Independent; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Version Control :: Git; Topic :: System :: Software Distribution; Topic :: System :: Systems Administration,2026-12-26T07:01:50+00:00,,https://github.com/actionplatform/action-platform,,,,,,"scaffolding, cookiecutter, devops, platform-engineering, internal-developer-platform, ci, cd, release, deploy, github, gitlab, jenkins, aws, lambda, amplify, docker, git-flow, conventional-commits, mcp, model-context-protocol"
-acadus-kb,45826544,,,,,,,,,,,,
-acadus-exp,45826543,,,,,,,,,,,,
-retiqo,45826538,,,,,,,,,,,,
-parleml-mli,45826535,,,,2026-10-20T18:43:05+00:00,,,,,,,,
-ovos-tv-provider-dk-regions,45826534,,,,,,,,,,,,
-anime-sama-cli-api,45826526,0.4.1.2,Api for anime-sama,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+); Programming Language :: Python; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Topic :: Multimedia :: Video :: Capture; Topic :: System :: Archiving,2026-11-15T00:33:22+00:00,,https://github.com/Mathieux83/anime-sama_api,,,,,GPL-3.0,"anime, anime-sama, downloader"
-noether-jax,45826517,,,,,,,,,,,,
-parleml-ml4,45826516,,,,2026-10-20T18:42:40+00:00,,,,,,,,
-exalt-engine,45826510,,,,,,,,,,,,
+action-platform,45826547,0.114.0,"Your platform team, as a CLI.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Natural Language :: English; Operating System :: OS Independent; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Version Control :: Git; Topic :: System :: Software Distribution; Topic :: System :: Systems Administration,2026-12-27T21:40:23+00:00,2026-12-27T22:37:42+00:00,https://github.com/actionplatform/action-platform,,,,,,"scaffolding, cookiecutter, devops, platform-engineering, internal-developer-platform, ci, cd, release, deploy, github, gitlab, jenkins, aws, lambda, amplify, docker, git-flow, conventional-commits, mcp, model-context-protocol"
+acadus-kb,45826544,,,,2026-12-27T21:40:02+00:00,2026-12-27T22:37:42+00:00,,,,,,,
+acadus-exp,45826543,,,,2026-12-27T21:40:02+00:00,2026-12-27T22:37:42+00:00,,,,,,,
+retiqo,45826538,,,,2026-12-27T21:39:58+00:00,2026-12-27T22:37:42+00:00,,,,,,,
+parleml-mli,45826535,,,,2026-12-27T21:39:28+00:00,2026-12-27T22:37:42+00:00,,,,,,,
+ovos-tv-provider-dk-regions,45826534,,,,2026-12-27T21:39:29+00:00,2026-12-27T22:37:42+00:00,,,,,,,
+anime-sama-cli-api,45826526,0.4.2.3,Api for anime-sama,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+); Programming Language :: Python; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Topic :: Multimedia :: Video :: Capture; Topic :: System :: Archiving,2026-12-27T21:39:19+00:00,2026-12-27T22:37:42+00:00,https://github.com/Mathieux83/anime-sama_api,v0.4.2.3,0,,anime; anime-downloader; anime-sama; anime-scraper; api-client; async; cli; downloader; python; python-api; scraper; streaming; yt-dlp,GPL-3.0,"anime, anime-sama, downloader"
+noether-jax,45826517,,,,2026-12-27T22:25:07+00:00,2026-12-27T22:37:42+00:00,,,,,,,
+parleml-ml4,45826516,,,,2026-12-27T21:39:06+00:00,2026-12-27T22:37:42+00:00,,,,,,,
+exalt-engine,45826510,,,,2026-12-27T21:38:57+00:00,2026-12-27T22:37:42+00:00,,,,,,,
 jupyterlab-classiq,45826498,,,,,,,,,,,,
 classiq,45826496,,,,,,,,,,,,
 krita-studio-mcp,45826494,,,,,,,,,,,,
