@@ -182862,16 +182862,16 @@ masakari,41635577,,,,2026-09-30T10:49:24+00:00,2026-12-28T06:08:06+00:00,,,,,,,
 readystack-epub-a11y-metadata-lint,41635560,1.0.7.post1,"18 rules over the accessibility metadata in your .opf: 12 findings in the sample file, 9 of them errors, 6 of them invented or malformed values (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:49:10+00:00,2026-12-28T06:08:06+00:00,,,,,,,"epub, accessibility, publishing, eaa, metadata, ebook, onix"
 readystack-bulk-sender-lint,41635535,1.0.7.post1,"21 dated checks over SPF, DKIM, DMARC, RFC 8058 one-click unsubscribe and TLS, in VS Code and in the browser (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:48:52+00:00,2026-12-28T06:08:06+00:00,,,,,,,"dmarc, spf, dkim, email deliverability, list-unsubscribe, rfc8058, gmail bulk sender, yahoo, outlook, smtp"
 blazar,41635530,,,,2026-09-30T10:48:48+00:00,2026-12-28T06:08:06+00:00,,,,,,,
-readystack-ai-model-license-lint,41635521,,,,,,,,,,,,
-readystack-view-in-browser-leak-audit,41635503,,,,,,,,,,,,
-readystack-model-card-lint-gpai,41635500,,,,,,,,,,,,
-esd-services-api-client,41635497,,,,,,,,,,,,
-networking-bgpvpn,41635496,,,,,,,,,,,,
-networking-sfc,41635493,,,,,,,,,,,,
-networking-bagpipe,41635492,,,,,,,,,,,,
-mistral-dashboard,41635485,,,,,,,,,,,,
-readystack-hex-image-audit,41635473,,,,,,,,,,,,
-readystack-einvoice-mandate-lint,41635460,,,,,,,,,,,,
+readystack-ai-model-license-lint,41635521,1.0.7.post1,"Reads the open-weight model IDs in your code and names the licence clause that binds you - 22 rules, 17 findings on a 33-line fixture (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:48:37+00:00,2026-12-28T06:22:55+00:00,,,,,,,"llama license, model license, open weights, compliance, gemma terms, flux dev non-commercial, ai act, attribution"
+readystack-view-in-browser-leak-audit,41635503,1.0.3.post1,"24 rules read the .html file you are about to open in the browser and flag every line that behaves differently once the page has a public URL: live API keys, localhost and file:// paths, http:// resou (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:48:21+00:00,2026-12-28T06:22:55+00:00,,,,,,,"view in browser, html, preview, api key, secret, localhost, publish, static site, audit, leak"
+readystack-model-card-lint-gpai,41635500,1.0.9.post1,"Lints a Hugging Face model card against the Hub metadata spec and the EU AI Act general-purpose AI documentation duties, line by line. (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:48:06+00:00,2026-12-28T06:22:55+00:00,,,,,,,"model card, hugging face, eu ai act, gpai, machine learning, lint, model-index, compliance"
+esd-services-api-client,41635497,,,,2026-09-30T10:48:01+00:00,2026-12-28T06:22:55+00:00,,,,,,,
+networking-bgpvpn,41635496,,,,2026-09-30T10:48:00+00:00,2026-12-28T06:22:55+00:00,,,,,,,
+networking-sfc,41635493,,,,2026-09-30T10:47:59+00:00,2026-12-28T06:22:55+00:00,,,,,,,
+networking-bagpipe,41635492,,,,2026-09-30T10:47:59+00:00,2026-12-28T06:22:55+00:00,,,,,,,
+mistral-dashboard,41635485,,,,2026-09-30T10:47:57+00:00,2026-12-28T06:22:55+00:00,,,,,,,
+readystack-hex-image-audit,41635473,1.0.10.post1,"Recomputes every checksum in a .hex or .srec image and maps every address it writes, before the image reaches the programmer. (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:47:50+00:00,2026-12-28T06:22:55+00:00,,,,,,,"intel-hex, srec, firmware, embedded, binary"
+readystack-einvoice-mandate-lint,41635460,1.0.10.post1,Lints UBL and CII invoice XML against EN 16931 and the national e-invoicing mandates that are live in 2026 (bundled Node.js runtime),Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:47:34+00:00,2026-12-28T06:22:55+00:00,,,,,,,"e-invoicing, en16931, peppol, xrechnung, ubl, factur-x, ksef, vat"
 readystack-maven-central-publish-gate,41635446,,,,,,,,,,,,
 readystack-vsix-publish-lint,41635437,,,,,,,,,,,,
 masakari-monitors,41635434,,,,,,,,,,,,
