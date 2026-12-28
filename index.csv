@@ -182842,16 +182842,16 @@ tacker,41635724,,,,2026-09-30T10:54:19+00:00,2026-12-28T05:38:12+00:00,,,,,,,
 mycar-package-2026,41635722,,,,2026-09-30T10:54:19+00:00,2026-12-28T05:38:12+00:00,,,,,,,
 tacker-horizon,41635713,,,,2026-09-30T10:54:12+00:00,2026-12-28T05:38:12+00:00,,,,,,,
 rasad-vision,41635675,,,,2026-09-30T10:52:41+00:00,2026-12-28T05:38:12+00:00,,,,,,,
-neutron-vpnaas-dashboard,41635658,,,,,,,,,,,,
-octavia,41635655,,,,,,,,,,,,
-manila-ui,41635654,,,,,,,,,,,,
-heat-dashboard,41635649,,,,,,,,,,,,
-readystack-privacy-manifest-lint,41635646,,,,,,,,,,,,
-readystack-optout-signal-lint,41635640,,,,,,,,,,,,
-designate-dashboard,41635637,,,,,,,,,,,,
-readystack-mcp-config-audit,41635634,,,,,,,,,,,,
-readystack-livewire3-upgrade-blocker-lint,41635631,,,,,,,,,,,,
-readystack-latex-submission-lint,41635625,,,,,,,,,,,,
+neutron-vpnaas-dashboard,41635658,,,,2026-09-30T10:51:46+00:00,2026-12-28T05:53:03+00:00,,,,,,,
+octavia,41635655,,,,2026-09-30T10:51:44+00:00,2026-12-28T05:53:03+00:00,,,,,,,
+manila-ui,41635654,,,,2026-09-30T10:51:44+00:00,2026-12-28T05:53:03+00:00,,,,,,,
+heat-dashboard,41635649,,,,2026-09-30T10:51:39+00:00,2026-12-28T05:53:03+00:00,,,,,,,
+readystack-privacy-manifest-lint,41635646,0.1.8.post1,"Checks PrivacyInfo.xcprivacy and your C#, Dart, JS, Swift and Kotlin source for Apple required-reason APIs, and decodes all 17 reason codes back to the category they belong to. (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:51:24+00:00,2026-12-28T05:53:03+00:00,,,,,,,"xcprivacy, privacy-manifest, itms-91053, ios, maui"
+readystack-optout-signal-lint,41635640,0.1.8.post1,Finds the ad and analytics code that keeps firing after a visitor’s browser has already sent Global Privacy Control. (bundled Node.js runtime),Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:51:07+00:00,2026-12-28T05:53:03+00:00,,,,,,,"privacy, gpc, ccpa, consent, analytics"
+designate-dashboard,41635637,,,,2026-09-30T10:50:57+00:00,2026-12-28T05:53:03+00:00,,,,,,,
+readystack-mcp-config-audit,41635634,1.0.7.post1,"Audit one mcp.json for what an agent config gives away — inline API keys, unpinned npx launches, plaintext remote servers, shell wrappers, auto-approved tools, whole-machine filesystem roots — with li (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:50:48+00:00,2026-12-28T05:53:03+00:00,,,,,,,"mcp, mcp.json, model context protocol, ai agent, security, copilot, cursor, claude"
+readystack-livewire3-upgrade-blocker-lint,41635631,1.0.6.post1,"The Livewire 2 lines that die quietly in Livewire 3 — named, with the v3 replacement beside each (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:50:31+00:00,2026-12-28T05:53:03+00:00,,,,,,,"livewire, laravel, blade, upgrade, migration, lint, php"
+readystack-latex-submission-lint,41635625,1.0.8.post1,"Seventeen rules on your .tex file: the statements the editorial office looks for, and the source that breaks the publisher's build. (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:50:15+00:00,2026-12-28T05:53:03+00:00,,,,,,,"latex, tex, journal submission, desk rejection, manuscript, elsevier, springer nature, ieee, plos, research paper"
 neutron-fwaas-dashboard,41635619,,,,,,,,,,,,
 readystack-k8s-removed-api-lint,41635616,,,,,,,,,,,,
 neutron-vpnaas,41635601,,,,,,,,,,,,
