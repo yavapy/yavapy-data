@@ -182942,16 +182942,16 @@ neutron-dynamic-routing,41635418,,,,2026-09-30T10:46:33+00:00,2026-12-28T06:38:0
 glance,41635409,33.0.0,OpenStack Image Service,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Operating System :: POSIX :: Linux; Programming Language :: Python; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14,2026-09-30T10:46:17+00:00,2026-12-28T06:38:08+00:00,,,,,,,
 readystack-firmware-release-gate,41635406,0.1.9.post1,"Finds the build-config lines that ship an ESP-IDF or Zephyr device with secure boot off, a debug port open, unsigned images or plaintext OTA. (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:46:14+00:00,2026-12-28T06:38:08+00:00,,,,,,,"esp-idf, zephyr, sdkconfig, mcuboot, firmware"
 readystack-age-gate-lint,41635395,1.0.6.post1,"8 rules for Ofcom's highly effective age assurance duty, in force since 25 July 2025, where the penalty ceiling is £18m (£18 million) or 10% of qualifying worldwide revenue. One sample vape storefront (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:45:58+00:00,2026-12-28T06:38:08+00:00,,,,,,,"age verification, age assurance, online safety act, ofcom, html lint, age gate"
-egypttranslit,41635392,,,,,,,,,,,,
-designate,41635381,,,,,,,,,,,,
-readystack-actions-deprecation-lint-2026,41635373,,,,,,,,,,,,
-magnum-ui,41635370,,,,,,,,,,,,
-cloudkitty-dashboard,41635367,,,,,,,,,,,,
-magnum,41635364,,,,,,,,,,,,
-aetos,41635358,,,,,,,,,,,,
-readystack-action-runtime-sunset-lint,41635357,,,,,,,,,,,,
-freezer,41635352,,,,,,,,,,,,
-kuryr-libnetwork,41635347,,,,,,,,,,,,
+egypttranslit,41635392,,,,2026-09-30T10:45:50+00:00,2026-12-28T06:52:59+00:00,,,,,,,
+designate,41635381,,,,2026-09-30T10:45:44+00:00,2026-12-28T06:52:59+00:00,,,,,,,
+readystack-actions-deprecation-lint-2026,41635373,0.1.9.post1,Node 20 is removed from GitHub-hosted runners on 2026-09-23 and ubuntu-22.04 deprecation opens 2026-09-17. This checks a workflow file against 25 dated GitHub shutdowns and names the date each line st (bundled Node.js runtime),Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:45:42+00:00,2026-12-28T06:52:59+00:00,,,,,,,"github-actions, ci, workflow, deprecation, yaml"
+magnum-ui,41635370,,,,2026-09-30T10:45:40+00:00,2026-12-28T06:52:59+00:00,,,,,,,
+cloudkitty-dashboard,41635367,,,,2026-09-30T10:45:39+00:00,2026-12-28T06:52:59+00:00,,,,,,,
+magnum,41635364,,,,2026-09-30T10:45:33+00:00,2026-12-28T06:52:59+00:00,,,,,,,
+aetos,41635358,,,,2026-09-30T10:45:26+00:00,2026-12-28T06:52:59+00:00,,,,,,,
+readystack-action-runtime-sunset-lint,41635357,1.0.5.post1,"Finds the GitHub Actions steps that stop running on 2026-09-23, with the version to move to (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:45:25+00:00,2026-12-28T06:52:59+00:00,,,,,,,"github actions, node20, workflow, deprecation, ci, yaml, runtime"
+freezer,41635352,,,,2026-09-30T10:45:16+00:00,2026-12-28T06:52:59+00:00,,,,,,,
+kuryr-libnetwork,41635347,,,,2026-09-30T10:45:14+00:00,2026-12-28T06:52:59+00:00,,,,,,,
 keystone,41635340,,,,,,,,,,,,
 readystack-accessibility-statement-lint,41635334,,,,,,,,,,,,
 freezer-web-ui,41635316,,,,,,,,,,,,
