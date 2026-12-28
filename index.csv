@@ -182976,16 +182976,16 @@ aetos,41635358,,,,2026-09-30T10:45:26+00:00,2026-12-28T06:52:59+00:00,,,,,,,
 readystack-action-runtime-sunset-lint,41635357,1.0.5.post1,"Finds the GitHub Actions steps that stop running on 2026-09-23, with the version to move to (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:45:25+00:00,2026-12-28T06:52:59+00:00,,,,,,,"github actions, node20, workflow, deprecation, ci, yaml, runtime"
 freezer,41635352,,,,2026-09-30T10:45:16+00:00,2026-12-28T06:52:59+00:00,,,,,,,
 kuryr-libnetwork,41635347,,,,2026-09-30T10:45:14+00:00,2026-12-28T06:52:59+00:00,,,,,,,
-keystone,41635340,,,,,,,,,,,,
-readystack-accessibility-statement-lint,41635334,,,,,,,,,,,,
-freezer-web-ui,41635316,,,,,,,,,,,,
-readystack-pytest-deprecation-lint,41635311,,,,,,,,,,,,
-freezer-api,41635308,,,,,,,,,,,,
-heat-agents,41635305,,,,,,,,,,,,
-readystack-jdk25-upgrade-blocker-lint,41635302,,,,,,,,,,,,
-snaplink-sso,41635297,,,,,,,,,,,,
-readystack-oracle-jdk-license-gate,41635289,,,,,,,,,,,,
-blazar-nova,41635281,,,,,,,,,,,,
+keystone,41635340,,,,2026-09-30T10:45:11+00:00,2026-12-28T07:08:04+00:00,,,,,,,
+readystack-accessibility-statement-lint,41635334,1.0.7.post1,Checks the accessibility statement you already published against the EU model statement and its two dates (bundled Node.js runtime),Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:45:08+00:00,2026-12-28T07:08:04+00:00,,,,,,,"accessibility statement, en 301 549, european accessibility act, web accessibility directive, wcag, eu compliance, a11y"
+freezer-web-ui,41635316,,,,2026-09-30T10:44:52+00:00,2026-12-28T07:08:04+00:00,,,,,,,
+readystack-pytest-deprecation-lint,41635311,1.0.7.post2,Marks the lines in your test suite that current pytest no longer runs — and the config keys it silently ignores.,Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:44:50+00:00,2026-12-28T07:08:04+00:00,,,,,,,"pytest, deprecation, pytest 8, python testing, conftest, migration"
+freezer-api,41635308,,,,2026-09-30T10:44:47+00:00,2026-12-28T07:08:04+00:00,,,,,,,
+heat-agents,41635305,,,,2026-09-30T10:44:37+00:00,2026-12-28T07:08:04+00:00,,,,,,,
+readystack-jdk25-upgrade-blocker-lint,41635302,1.0.7.post2,Finds the Java lines the new LTS removed — 18 rules; 23 findings in one 64-line fixture,Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:44:34+00:00,2026-12-28T07:08:04+00:00,,,,,,,"java, jdk, migration, jakarta, linter, upgrade"
+snaplink-sso,41635297,,,,2026-09-30T10:43:54+00:00,2026-12-28T07:08:04+00:00,,,,,,,
+readystack-oracle-jdk-license-gate,41635289,1.0.6.post1,"Finds the Java lines in your build that Oracle now bills for, and the free line that replaces each one (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:43:35+00:00,2026-12-28T07:08:04+00:00,,,,,,,"java, jdk, oracle, license, compliance, docker, graalvm, temurin, ci"
+blazar-nova,41635281,,,,2026-09-30T10:43:26+00:00,2026-12-28T07:08:04+00:00,,,,,,,
 blazar-dashboard,41635266,,,,,,,,,,,,
 remote-fs-browser,41635241,,,,,,,,,,,,
 python-adjutant,41635238,,,,,,,,,,,,
