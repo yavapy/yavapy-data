@@ -182932,16 +182932,16 @@ networking-bagpipe,41635492,,,,2026-09-30T10:47:59+00:00,2026-12-28T06:22:55+00:
 mistral-dashboard,41635485,,,,2026-09-30T10:47:57+00:00,2026-12-28T06:22:55+00:00,,,,,,,
 readystack-hex-image-audit,41635473,1.0.10.post1,"Recomputes every checksum in a .hex or .srec image and maps every address it writes, before the image reaches the programmer. (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:47:50+00:00,2026-12-28T06:22:55+00:00,,,,,,,"intel-hex, srec, firmware, embedded, binary"
 readystack-einvoice-mandate-lint,41635460,1.0.10.post1,Lints UBL and CII invoice XML against EN 16931 and the national e-invoicing mandates that are live in 2026 (bundled Node.js runtime),Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:47:34+00:00,2026-12-28T06:22:55+00:00,,,,,,,"e-invoicing, en16931, peppol, xrechnung, ubl, factur-x, ksef, vat"
-readystack-maven-central-publish-gate,41635446,,,,,,,,,,,,
-readystack-vsix-publish-lint,41635437,,,,,,,,,,,,
-masakari-monitors,41635434,,,,,,,,,,,,
-readystack-coverage-gate-lint,41635430,,,,,,,,,,,,
-django-toosimple-q,41635425,,,,,,,,,,,,
-ceilometer,41635423,,,,,,,,,,,,
-neutron-dynamic-routing,41635418,,,,,,,,,,,,
-glance,41635409,,,,,,,,,,,,
-readystack-firmware-release-gate,41635406,,,,,,,,,,,,
-readystack-age-gate-lint,41635395,,,,,,,,,,,,
+readystack-maven-central-publish-gate,41635446,1.0.7.post1,"Read a pom.xml the way the Central Portal reads it, before you burn a release tag (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:47:19+00:00,2026-12-28T06:38:08+00:00,,,,,,,"maven, pom.xml, maven central, sonatype, release, java, publishing"
+readystack-vsix-publish-lint,41635437,1.0.10.post1,Find the package.json lines that stop vsce before you run the release build (bundled Node.js runtime),Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:47:03+00:00,2026-12-28T06:38:08+00:00,,,,,,,"vsce, vsix, publish, manifest, open vsx, extension development, package.json"
+masakari-monitors,41635434,,,,2026-09-30T10:46:49+00:00,2026-12-28T06:38:08+00:00,,,,,,,
+readystack-coverage-gate-lint,41635430,1.0.10.post1,Finds the coverage gates in your repo that can never fail a build (bundled Node.js runtime),Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:46:46+00:00,2026-12-28T06:38:08+00:00,,,,,,,"coverage, codecov, ci, code coverage, pytest-cov, jest, quality gate"
+django-toosimple-q,41635425,,,,2026-09-30T10:46:44+00:00,2026-12-28T06:38:08+00:00,,,,,,,
+ceilometer,41635423,,,,2026-09-30T10:46:41+00:00,2026-12-28T06:38:08+00:00,,,,,,,
+neutron-dynamic-routing,41635418,,,,2026-09-30T10:46:33+00:00,2026-12-28T06:38:08+00:00,,,,,,,
+glance,41635409,33.0.0,OpenStack Image Service,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Operating System :: POSIX :: Linux; Programming Language :: Python; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14,2026-09-30T10:46:17+00:00,2026-12-28T06:38:08+00:00,,,,,,,
+readystack-firmware-release-gate,41635406,0.1.9.post1,"Finds the build-config lines that ship an ESP-IDF or Zephyr device with secure boot off, a debug port open, unsigned images or plaintext OTA. (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:46:14+00:00,2026-12-28T06:38:08+00:00,,,,,,,"esp-idf, zephyr, sdkconfig, mcuboot, firmware"
+readystack-age-gate-lint,41635395,1.0.6.post1,"8 rules for Ofcom's highly effective age assurance duty, in force since 25 July 2025, where the penalty ceiling is £18m (£18 million) or 10% of qualifying worldwide revenue. One sample vape storefront (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:45:58+00:00,2026-12-28T06:38:08+00:00,,,,,,,"age verification, age assurance, online safety act, ofcom, html lint, age gate"
 egypttranslit,41635392,,,,,,,,,,,,
 designate,41635381,,,,,,,,,,,,
 readystack-actions-deprecation-lint-2026,41635373,,,,,,,,,,,,
