@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-cloudrepo-inspect,45884163,,,,,,,,,,,,
-qtoggleserver,45884160,,,,2026-11-15T09:53:25+00:00,,,,,,,,
-logicpacks,45884159,,,,,,,,,,,,
-incendium,45884154,,,,,,,,,,,,
-astro-render,45884151,,,,,,,,,,,,
-agy-bridge,45884146,,,,,,,,,,,,
-actuatorid,45884145,,,,,,,,,,,,
-apigeecli,45884140,,,,,,,,,,,,
-fidopt,45884137,,,,,,,,,,,,
-metricflow-sql-sidecar,45884134,,,,,,,,,,,,
+cloudrepo-inspect,45884163,0.6.1,"See your Nexus 3's known CVEs and when its support ends, with no login. See what your Nexus 3, Nexus 2 or Artifactory fetched from public registries, checked against OSV.dev's public malicious-package and advisory lists.",Environment :: Console; License :: Other/Proprietary License; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Topic :: Security; Topic :: Software Development :: Build Tools,2026-12-28T21:20:49+00:00,2026-12-28T21:37:41+00:00,,,,,,,
+qtoggleserver,45884160,,,,2026-12-28T21:20:45+00:00,2026-12-28T21:37:41+00:00,,,,,,,
+logicpacks,45884159,1.0.39,"Skills, tools and compute for AI agents: packs your agent can run, keys it can use but never see, and a machine to run on. Free to start; CLI and keys are Apache-2.0.",Environment :: Console; Programming Language :: Python :: 3; Topic :: Software Development :: Libraries,2026-12-28T21:20:44+00:00,2026-12-28T21:37:41+00:00,https://github.com/Tech-Realm/logicpacks-cli,v1.0.39,2,integrations/claude-plugin/skills/logicpacks/SKILL.md,agents; ai-agents; api-keys; cli; developer-tools; logicpacks; mcp; pack-protocol; secrets,Apache-2.0,"ai-agents, agent-skills, mcp, outcomes, logicpacks, pack-protocol, verified"
+incendium,45884154,,,,2026-12-28T21:27:01+00:00,2026-12-28T21:37:41+00:00,,,,,,,
+astro-render,45884151,,,,2026-12-28T21:20:35+00:00,2026-12-28T21:37:41+00:00,,,,,,,
+agy-bridge,45884146,2.8.6,"Bridge NEAR AI Cloud (including hardware-attested TEE models), Google Colab GPU, Grok, and local/cloud LLM providers with Google Antigravity CLI, IDE, and Desktop App.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Security :: Cryptography; Topic :: Software Development :: Build Tools,2026-12-28T21:20:29+00:00,2026-12-28T21:37:41+00:00,https://github.com/seamusclawbot/antigravity-bridge,v2.8.6,0,,antigravity; colab; dlp; huggingface; llm-gateway; mcp; near-ai; ollama; python; tee,MIT,"near-ai, antigravity, agy, tee, confidential-computing, openai, llm"
+actuatorid,45884145,,,,2026-12-28T21:20:29+00:00,2026-12-28T21:37:41+00:00,,,,,,,
+apigeecli,45884140,0.60.0,User-friendly wrapper for the Apigee Edge admin APIs.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Programming Language :: Python :: 3.9,2026-12-28T21:20:26+00:00,2026-12-28T21:37:41+00:00,https://github.com/mdelotavo/apigee-cli,v0.60.0,0,,,Apache-2.0,"apigee, cli, api, automation"
+fidopt,45884137,,,,2026-12-28T21:20:18+00:00,2026-12-28T21:37:41+00:00,,,,,,,
+metricflow-sql-sidecar,45884134,,,,2026-12-28T21:19:59+00:00,2026-12-28T21:37:41+00:00,,,,,,,
 bowmark-web-stubs,45884131,,,,2026-12-22T13:56:45+00:00,,,,,,,,
 metricflow-sql,45884125,,,,,,,,,,,,
 sliveshow,45884122,,,,2026-10-15T11:23:25+00:00,,,,,,,,
