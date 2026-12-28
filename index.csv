@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-agentlint,45889183,2.12.0,Real-time quality guardrails for AI coding agents,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Quality Assurance; Typing :: Typed,2026-11-07T21:55:54+00:00,,https://github.com/mauhpr/agentlint,v2.12.0,0,,agentlinter; ai-agents; ai-safety; claude-code; cli; code-quality; codex; cursor; developer-tools; gemini-cl; gemini-cli; guardrails; hooks; linting; mcp; python; security,MIT,"agent-guardrails, agentic, ai-agents, ai-code-review, ai-linting, ai-safety, claude-code, code-quality, code-review, codex, continue, cursor, gemini, grok, guardrails, hooks, kimi, linting, mcp, pre-commit, tool-use"
-rattlesql,45889182,,,,,,,,,,,,
-sworkflow-hpc,45889178,,,,,,,,,,,,
-snapvault,45889177,,,,,,,,,,,,
-defipy,45889174,,,,,,,,,,,,
-whattrack,45889169,,,,,,,,,,,,
-healthcloud-sdk,45889166,,,,2026-12-23T23:15:31+00:00,,,,,,,,
-ovos-radio-provider-vatican,45889163,,,,,,,,,,,,
-splent-feature-recaptcha,45889158,,,,2026-11-08T10:58:49+00:00,,,,,,,,
-pybots,45889157,,,,,,,,,,,,
+agentlint,45889183,2.17.1,Real-time quality guardrails for AI coding agents,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Quality Assurance; Typing :: Typed,2026-12-28T23:23:27+00:00,2026-12-28T23:38:49+00:00,https://github.com/mauhpr/agentlint,v2.17.1,0,,agentlinter; ai-agents; ai-safety; claude-code; cli; code-quality; codex; cursor; developer-tools; gemini-cl; gemini-cli; guardrails; hooks; linting; mcp; python; security,MIT,"agent-guardrails, agentic, ai-agents, ai-code-review, ai-linting, ai-safety, claude-code, code-quality, code-review, codex, continue, cursor, gemini, grok, guardrails, hooks, kimi, linting, mcp, pre-commit, tool-use"
+rattlesql,45889182,,,,2026-12-28T23:23:26+00:00,2026-12-28T23:38:49+00:00,,,,,,,
+sworkflow-hpc,45889178,,,,2026-12-28T22:58:57+00:00,2026-12-28T23:38:49+00:00,,,,,,,
+snapvault,45889177,,,,2026-12-28T23:23:25+00:00,2026-12-28T23:38:49+00:00,,,,,,,
+defipy,45889174,,,,2026-12-28T23:23:23+00:00,2026-12-28T23:38:49+00:00,,,,,,,
+whattrack,45889169,,,,2026-12-28T23:23:04+00:00,2026-12-28T23:38:49+00:00,,,,,,,
+healthcloud-sdk,45889166,,,,2026-12-28T23:35:44+00:00,2026-12-28T23:38:49+00:00,,,,,,,
+ovos-radio-provider-vatican,45889163,,,,2026-12-28T23:22:57+00:00,2026-12-28T23:38:49+00:00,,,,,,,
+splent-feature-recaptcha,45889158,,,,2026-12-28T23:22:45+00:00,2026-12-28T23:38:49+00:00,,,,,,,
+pybots,45889157,2.4.0,Devkit for quickly creating client robots for remote communications,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+); Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Libraries :: Python Modules,2026-12-28T23:22:45+00:00,2026-12-28T23:38:49+00:00,https://github.com/dhondta/python-pybots,,,,bot; cli; client; development; devkit; http; irc; programming; python; ringzer0; rootme; tcp; tinyscript,GPL-3.0,"python, development, programming, framework, cli, devkit, robots"
 eml-parser,45889156,,,,2026-11-30T10:31:13+00:00,,,,,,,,
 isovar,45889149,1.118.0,Determine mutant protein sequences from RNA using assembly around variants,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Science/Research; Operating System :: OS Independent; Programming Language :: Python; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Scientific/Engineering :: Bio-Informatics,2026-12-15T17:22:18+00:00,,https://github.com/openvax/isovar,v1.118.0,0,,,Apache-2.0,
 uniswappy,45889146,,,,,,,,,,,,
