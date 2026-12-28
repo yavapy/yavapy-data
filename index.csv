@@ -182852,16 +182852,16 @@ designate-dashboard,41635637,,,,2026-09-30T10:50:57+00:00,2026-12-28T05:53:03+00
 readystack-mcp-config-audit,41635634,1.0.7.post1,"Audit one mcp.json for what an agent config gives away — inline API keys, unpinned npx launches, plaintext remote servers, shell wrappers, auto-approved tools, whole-machine filesystem roots — with li (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:50:48+00:00,2026-12-28T05:53:03+00:00,,,,,,,"mcp, mcp.json, model context protocol, ai agent, security, copilot, cursor, claude"
 readystack-livewire3-upgrade-blocker-lint,41635631,1.0.6.post1,"The Livewire 2 lines that die quietly in Livewire 3 — named, with the v3 replacement beside each (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:50:31+00:00,2026-12-28T05:53:03+00:00,,,,,,,"livewire, laravel, blade, upgrade, migration, lint, php"
 readystack-latex-submission-lint,41635625,1.0.8.post1,"Seventeen rules on your .tex file: the statements the editorial office looks for, and the source that breaks the publisher's build. (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:50:15+00:00,2026-12-28T05:53:03+00:00,,,,,,,"latex, tex, journal submission, desk rejection, manuscript, elsevier, springer nature, ieee, plos, research paper"
-neutron-fwaas-dashboard,41635619,,,,,,,,,,,,
-readystack-k8s-removed-api-lint,41635616,,,,,,,,,,,,
-neutron-vpnaas,41635601,,,,,,,,,,,,
-neutron-fwaas,41635598,,,,,,,,,,,,
-readystack-freelance-act-order-lint-jp,41635595,,,,,,,,,,,,
-readystack-france-einvoice-reception-lint,41635583,,,,,,,,,,,,
-masakari,41635577,,,,,,,,,,,,
-readystack-epub-a11y-metadata-lint,41635560,,,,,,,,,,,,
-readystack-bulk-sender-lint,41635535,,,,,,,,,,,,
-blazar,41635530,,,,,,,,,,,,
+neutron-fwaas-dashboard,41635619,,,,2026-09-30T10:50:05+00:00,2026-12-28T06:08:06+00:00,,,,,,,
+readystack-k8s-removed-api-lint,41635616,1.0.8.post1,"15 checks for the apiVersions kubectl no longer serves, on the manifest open in your editor (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:49:57+00:00,2026-12-28T06:08:06+00:00,,,,,,,"kubernetes, apiversion, deprecated-api, manifest, helm, kubectl, cluster-upgrade, yaml, migration"
+neutron-vpnaas,41635601,,,,2026-09-30T10:49:48+00:00,2026-12-28T06:08:06+00:00,,,,,,,
+neutron-fwaas,41635598,,,,2026-09-30T10:49:43+00:00,2026-12-28T06:08:06+00:00,,,,,,,
+readystack-freelance-act-order-lint-jp,41635595,1.0.6.post1,発注書1通を21ルールで検査し、支払サイトの日数まで計算する (bundled Node.js runtime),Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:49:41+00:00,2026-12-28T06:08:06+00:00,,,,,,,"フリーランス新法, 発注書, 業務委託, 下請法, コンプライアンス, freelance, japan"
+readystack-france-einvoice-reception-lint,41635583,1.0.8.post1,"12 checks for the French mandatory mentions a PDP rejects, on Factur-X, UBL and CII invoices (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:49:25+00:00,2026-12-28T06:08:06+00:00,,,,,,,"factur-x, e-invoicing, france, en16931, chorus-pro, siren, ubl, cii, facturation-electronique"
+masakari,41635577,,,,2026-09-30T10:49:24+00:00,2026-12-28T06:08:06+00:00,,,,,,,
+readystack-epub-a11y-metadata-lint,41635560,1.0.7.post1,"18 rules over the accessibility metadata in your .opf: 12 findings in the sample file, 9 of them errors, 6 of them invented or malformed values (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:49:10+00:00,2026-12-28T06:08:06+00:00,,,,,,,"epub, accessibility, publishing, eaa, metadata, ebook, onix"
+readystack-bulk-sender-lint,41635535,1.0.7.post1,"21 dated checks over SPF, DKIM, DMARC, RFC 8058 one-click unsubscribe and TLS, in VS Code and in the browser (bundled Node.js runtime)",Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-09-30T10:48:52+00:00,2026-12-28T06:08:06+00:00,,,,,,,"dmarc, spf, dkim, email deliverability, list-unsubscribe, rfc8058, gmail bulk sender, yahoo, outlook, smtp"
+blazar,41635530,,,,2026-09-30T10:48:48+00:00,2026-12-28T06:08:06+00:00,,,,,,,
 readystack-ai-model-license-lint,41635521,,,,,,,,,,,,
 readystack-view-in-browser-leak-audit,41635503,,,,,,,,,,,,
 readystack-model-card-lint-gpai,41635500,,,,,,,,,,,,
