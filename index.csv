@@ -331,7 +331,7 @@ oneiric,45842393,,,,,,,,,,,,
 mcp-manager-gateway,45842382,,,,2026-11-06T09:46:02+00:00,,,,,,,,
 parcha-agentrun,45842379,,,,2026-12-26T06:50:30+00:00,,,,,,,,
 pdb2reaction,45842373,,,,2026-11-09T08:50:49+00:00,,,,,,,,
-mlmm-toolkit,45842370,0.10.2,mlmm - ML/MM toolkit for enzyme reaction analysis,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Science/Research; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Scientific/Engineering :: Chemistry,2026-12-27T23:57:07+00:00,,https://github.com/t-0hmura/mlmm_toolkit,v0.10.2,6,skills/mlmm-cli/SKILL.md,computational-chemistry; enzyme; machine-learning-interatomic-potential; mlip; pdb; reaction-mechanism; transition-states,GPL-3.0,"computational-chemistry, enzyme, QM/MM, ML/MM, UMA, transition-state, reaction-mechanism"
+mlmm-toolkit,45842370,0.11.0,mlmm - ML/MM toolkit for enzyme reaction analysis,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Science/Research; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Scientific/Engineering :: Chemistry,2026-12-28T05:37:26+00:00,2026-12-28T06:52:42+00:00,https://github.com/t-0hmura/mlmm_toolkit,v0.11.0,6,skills/mlmm-cli/SKILL.md,computational-chemistry; enzyme; machine-learning-interatomic-potential; mlip; pdb; reaction-mechanism; transition-states,GPL-3.0,"computational-chemistry, enzyme, QM/MM, ML/MM, UMA, transition-state, reaction-mechanism"
 adam-tts,45842367,,,,,,,,,,,,
 apputil,45842358,,,,,,,,,,,,
 sbmlsim-core,45842351,,,,2026-12-20T02:53:25+00:00,,,,,,,,
@@ -358,7 +358,7 @@ torchspin,45842193,,,,2026-12-03T14:57:39+00:00,,,,,,,,
 bathos,45842190,,,,2026-11-03T20:08:59+00:00,,,,,,,,
 akf,45842183,,,,2026-10-20T03:32:22+00:00,,,,,,,,
 lofop,45842180,,,,,,,,,,,,
-abx-plugins,45842177,1.14.490,"ArchiveBox-compatible plugin suite (hooks, configs, binaries manifests)",Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14,2026-12-28T03:28:42+00:00,,https://github.com/ArchiveBox/abx-plugins,v1.14.490,1,skills/abx-plugins/SKILL.md,abx; archivebox; archivebox-plugins; chromium; forum-dl; gallery-dl; headless-browser; internet-archiving; papers-dl; puppeteer; readability; scraping; singlefile; web-scraping; wget; yt-dlp,MIT,"archivebox, hooks, plugins, scraping, web-archiving"
+abx-plugins,45842177,1.14.492,"ArchiveBox-compatible plugin suite (hooks, configs, binaries manifests)",Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14,2026-12-28T05:33:26+00:00,2026-12-28T06:52:42+00:00,https://github.com/ArchiveBox/abx-plugins,v1.14.492,1,skills/abx-plugins/SKILL.md,abx; archivebox; archivebox-plugins; chromium; forum-dl; gallery-dl; headless-browser; internet-archiving; papers-dl; puppeteer; readability; scraping; singlefile; web-scraping; wget; yt-dlp,MIT,"archivebox, hooks, plugins, scraping, web-archiving"
 agentkernel-sdk,45842174,,,,2026-12-07T03:46:14+00:00,,,,,,,,
 better-semantic-release,45842171,,,,2026-12-01T13:19:48+00:00,,,,,,,,
 context-dev,45842170,,,,,,,,,,,,
@@ -399,7 +399,7 @@ osa-extension-index,45842003,,,,,,,,,,,,
 osa-faster-whisper,45842001,,,,,,,,,,,,
 stataflow,45841998,,,,2026-12-02T07:56:09+00:00,,,,,,,,
 creatorsignal-mcp,45841995,,,,,,,,,,,,
-code-coordinator,45841989,0.5.988,Coordinate Claude Code workers across multiple machines and repos.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3.12; Topic :: Software Development :: Build Tools,2026-12-28T05:26:53+00:00,,https://github.com/JDonaghy/claude-coordinator,v0.5.988,10,coord/skills/release-now/SKILL.md,,NOASSERTION,"claude, claude-code, multi-agent, coordinator, automation"
+code-coordinator,45841989,0.5.988,Coordinate Claude Code workers across multiple machines and repos.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3.12; Topic :: Software Development :: Build Tools,2026-12-28T05:26:53+00:00,2026-12-28T06:52:42+00:00,https://github.com/JDonaghy/claude-coordinator,v0.5.988,10,coord/skills/release-now/SKILL.md,,NOASSERTION,"claude, claude-code, multi-agent, coordinator, automation"
 rask-cli,45841987,,,,,,,,,,,,
 pydantic-resolve,45841985,,,,2026-10-06T19:48:14+00:00,,,,,,,,
 theculturepost-sdk,45841977,,,,,,,,,,,,
