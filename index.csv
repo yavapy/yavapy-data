@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-splent-feature-team,45924564,,,,2026-11-25T07:19:55+00:00,,,,,,,,
-logifos,45924563,,,,2026-12-20T04:06:19+00:00,,,,,,,,
-baltimore-patapsco,45924559,,,,2026-10-25T17:32:53+00:00,,,,,,,,
-mcta,45924555,,,,2026-11-25T12:13:04+00:00,,,,,,,,
-nspec,45924550,3.26.0,Feature request and implementation specification management tool,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Topic :: Software Development :: Documentation; Topic :: Software Development :: Quality Assurance,2026-11-23T01:13:21+00:00,,https://github.com/Novabuiltdevv/nspec-issues,v3.26.0,0,,,,"requirements, specifications, project-management, validation, cli"
-splent-feature-slider,45924548,,,,2026-11-08T11:47:59+00:00,,,,,,,,
-cybrid-api-bank-python,45924541,,,,2026-12-23T14:09:45+00:00,,,,,,,,
-easy-searxng-mcp-server,45924540,2026.11.30.0,"Open-source MCP server for SearXNG metasearch with VectorRAG reranking, audio transcription (FasterWhisper), and multi-format document support",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.8; Programming Language :: Python :: 3.9; Topic :: Internet :: WWW/HTTP :: HTTP Servers; Topic :: Software Development :: Libraries :: Python Modules,2026-11-30T02:57:52+00:00,,https://github.com/sheldonrobinson/easy-searxng-mcp-server,,,,,BSD-2-Clause,"mcp, searxng, search, metasearch, agent"
-oldman,45924535,,,,2026-10-21T07:46:22+00:00,,,,,,,,
-cua-bench,45924534,,,,,,,,,,,,
+splent-feature-team,45924564,,,,2026-12-29T15:01:57+00:00,2026-12-29T15:37:43+00:00,,,,,,,
+logifos,45924563,,,,2026-12-29T15:02:13+00:00,2026-12-29T15:37:43+00:00,,,,,,,
+baltimore-patapsco,45924559,,,,2026-12-29T15:01:54+00:00,2026-12-29T15:37:43+00:00,,,,,,,
+mcta,45924555,,,,2026-12-29T15:01:34+00:00,2026-12-29T15:37:43+00:00,,,,,,,
+nspec,45924550,3.27.0,Feature request and implementation specification management tool,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Topic :: Software Development :: Documentation; Topic :: Software Development :: Quality Assurance,2026-12-29T15:01:34+00:00,2026-12-29T15:37:43+00:00,https://github.com/Novabuiltdevv/nspec-issues,v3.27.0,0,,,,"requirements, specifications, project-management, validation, cli"
+splent-feature-slider,45924548,,,,2026-12-29T15:01:34+00:00,2026-12-29T15:37:43+00:00,,,,,,,
+cybrid-api-bank-python,45924541,,,,2026-12-29T15:01:31+00:00,2026-12-29T15:37:43+00:00,,,,,,,
+easy-searxng-mcp-server,45924540,2026.12.29.1,"Open-source MCP server for SearXNG metasearch with VectorRAG reranking, audio transcription (NeMo Speech), and multi-format document intelligence (Xberg)",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.8; Programming Language :: Python :: 3.9; Topic :: Internet :: WWW/HTTP :: HTTP Servers; Topic :: Software Development :: Libraries :: Python Modules,2026-12-29T15:01:31+00:00,2026-12-29T15:37:43+00:00,https://github.com/sheldonrobinson/easy-searxng-mcp-server,v2026.12.29.1,0,,,BSD-2-Clause,"mcp, searxng, search, metasearch, agent"
+oldman,45924535,,,,2026-12-29T15:01:18+00:00,2026-12-29T15:37:43+00:00,,,,,,,
+cua-bench,45924534,,,,2026-12-29T15:01:17+00:00,2026-12-29T15:37:43+00:00,,,,,,,
 splent-feature-research-projects,45924529,,,,2026-11-08T11:28:49+00:00,,,,,,,,
 snowllm-kernels,45924526,,,,2026-11-10T18:42:19+00:00,,,,,,,,
 splent-feature-projects,45924525,,,,2026-11-25T07:14:04+00:00,,,,,,,,
