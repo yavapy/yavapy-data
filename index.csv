@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-envloop-cli,45930175,,,,,,,,,,,,
-code-coordinator,45930173,0.5.988,Coordinate Claude Code workers across multiple machines and repos.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3.12; Topic :: Software Development :: Build Tools,2026-12-28T05:26:53+00:00,,https://github.com/JDonaghy/claude-coordinator,v0.5.988,10,coord/skills/release-now/SKILL.md,,NOASSERTION,"claude, claude-code, multi-agent, coordinator, automation"
-sqlmodel,45930170,,,,2026-11-13T17:00:38+00:00,,,,,,,,
-braindecode,45930161,,,,2026-11-02T19:54:10+00:00,,,,,,,,
-agentlint,45930154,2.17.1,Real-time quality guardrails for AI coding agents,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Quality Assurance; Typing :: Typed,2026-12-28T23:23:27+00:00,,https://github.com/mauhpr/agentlint,v2.17.1,0,,agentlinter; ai-agents; ai-safety; claude-code; cli; code-quality; codex; cursor; developer-tools; gemini-cl; gemini-cli; guardrails; hooks; linting; mcp; python; security,MIT,"agent-guardrails, agentic, ai-agents, ai-code-review, ai-linting, ai-safety, claude-code, code-quality, code-review, codex, continue, cursor, gemini, grok, guardrails, hooks, kimi, linting, mcp, pre-commit, tool-use"
-volant-via-sdk,45930153,,,,2026-12-22T17:58:28+00:00,,,,,,,,
-neodesk-cdap,45930144,,,,,,,,,,,,
-tensformats,45930134,,,,,,,,,,,,
-pytest-pg,45930132,,,,,,,,,,,,
-python-fast-logger,45930125,,,,,,,,,,,,
+envloop-cli,45930175,,,,2026-12-29T17:02:54+00:00,2026-12-29T17:37:40+00:00,,,,,,,
+code-coordinator,45930173,0.5.995,Coordinate Claude Code workers across multiple machines and repos.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3.12; Topic :: Software Development :: Build Tools,2026-12-29T16:53:32+00:00,2026-12-29T17:37:40+00:00,https://github.com/JDonaghy/claude-coordinator,v0.5.995,10,coord/skills/release-now/SKILL.md,,NOASSERTION,"claude, claude-code, multi-agent, coordinator, automation"
+sqlmodel,45930170,,,,2026-12-29T17:02:49+00:00,2026-12-29T17:37:40+00:00,,,,,,,
+braindecode,45930161,,,,2026-11-23T18:23:18+00:00,2026-12-29T17:37:40+00:00,,,,,,,
+agentlint,45930154,2.18.1,Real-time quality guardrails for AI coding agents,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Quality Assurance; Typing :: Typed,2026-12-29T17:02:30+00:00,2026-12-29T17:37:40+00:00,https://github.com/mauhpr/agentlint,v2.18.1,0,,agentlinter; ai-agents; ai-safety; claude-code; cli; code-quality; codex; cursor; developer-tools; gemini-cl; gemini-cli; guardrails; hooks; linting; mcp; python; security,MIT,"agent-guardrails, agentic, ai-agents, ai-code-review, ai-linting, ai-safety, claude-code, code-quality, code-review, codex, continue, cursor, gemini, grok, guardrails, hooks, kimi, linting, mcp, pre-commit, tool-use"
+volant-via-sdk,45930153,,,,2026-12-29T17:02:30+00:00,2026-12-29T17:37:40+00:00,,,,,,,
+neodesk-cdap,45930144,,,,2026-12-29T17:02:24+00:00,2026-12-29T17:37:40+00:00,,,,,,,
+tensformats,45930134,,,,2026-12-29T16:58:10+00:00,2026-12-29T17:37:40+00:00,,,,,,,
+pytest-pg,45930132,,,,2026-12-23T14:23:53+00:00,2026-12-29T17:37:40+00:00,,,,,,,
+python-fast-logger,45930125,,,,2026-12-29T17:02:04+00:00,2026-12-29T17:37:40+00:00,,,,,,,
 cst-studio-cli,45930113,,,,,,,,,,,,
 unref,45930109,,,,2026-11-19T14:24:07+00:00,,,,,,,,
 curious-astronaut,45930104,,,,2026-12-24T15:54:27+00:00,,,,,,,,
