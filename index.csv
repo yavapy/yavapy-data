@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-dominance-analysis,45915158,,,,,,,,,,,,
-embed-client,45915157,,,,2026-12-13T16:50:21+00:00,,,,,,,,
-ipor-fusion,45915154,4.6.0,The IPOR Fusion SDK for Python,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Financial and Insurance Industry; Natural Language :: English; Operating System :: OS Independent; Programming Language :: Python; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Office/Business; Topic :: Office/Business :: Financial; Topic :: Office/Business :: Financial :: Accounting; Topic :: Office/Business :: Financial :: Investment; Topic :: Software Development :: Libraries :: Python Modules; Topic :: Utilities,2026-12-28T12:14:49+00:00,,https://github.com/IPOR-Labs/ipor-fusion.py,v4.6.0,1,skills/ipor-deploy-vault/SKILL.md,,BSD-3-Clause,"defi, ethereum, evm, ipor, plasma-vault, web3"
-autoware-carla-scenario,45915151,,,,2026-12-27T23:18:49+00:00,,,,,,,,
-jmcomic,45915148,,,,2026-11-12T12:38:51+00:00,,,,,,,,
-maratus,45915145,,,,,,,,,,,,
-mobilerun-agents,45915142,,,,,,,,,,,,
-ht8-wiki-mcp,45915139,,,,,,,,,,,,
-cf-webui-pipeline-manager,45915136,,,,,,,,,,,,
-moxi,45915134,0.1.1,"Moxi's core: the names, paths, config and module discovery every Moxi module shares, and the moxi command",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Software Development,2026-10-24T03:09:38+00:00,,https://github.com/moxihq/moxi,v0.1.1,0,,,MIT,"agents, claude-code, codex, harness"
+dominance-analysis,45915158,,,,2023-04-11T19:14:50+00:00,2026-12-29T11:37:42+00:00,,,,,,,
+embed-client,45915157,,,,2026-12-29T11:27:02+00:00,2026-12-29T11:37:42+00:00,,,,,,,
+ipor-fusion,45915154,4.6.0,The IPOR Fusion SDK for Python,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Financial and Insurance Industry; Natural Language :: English; Operating System :: OS Independent; Programming Language :: Python; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Office/Business; Topic :: Office/Business :: Financial; Topic :: Office/Business :: Financial :: Accounting; Topic :: Office/Business :: Financial :: Investment; Topic :: Software Development :: Libraries :: Python Modules; Topic :: Utilities,2026-12-28T12:14:49+00:00,2026-12-29T11:37:42+00:00,https://github.com/IPOR-Labs/ipor-fusion.py,v4.6.0,1,skills/ipor-deploy-vault/SKILL.md,,BSD-3-Clause,"defi, ethereum, evm, ipor, plasma-vault, web3"
+autoware-carla-scenario,45915151,,,,2026-12-29T11:26:57+00:00,2026-12-29T11:37:42+00:00,,,,,,,
+jmcomic,45915148,,,,2026-12-29T11:26:54+00:00,2026-12-29T11:37:42+00:00,,,,,,,
+maratus,45915145,,,,2026-12-29T11:26:44+00:00,2026-12-29T11:37:42+00:00,,,,,,,
+mobilerun-agents,45915142,,,,2026-12-29T11:26:35+00:00,2026-12-29T11:37:42+00:00,,,,,,,
+ht8-wiki-mcp,45915139,,,,2026-12-29T11:26:19+00:00,2026-12-29T11:37:42+00:00,,,,,,,
+cf-webui-pipeline-manager,45915136,,,,2026-12-29T11:26:16+00:00,2026-12-29T11:37:42+00:00,,,,,,,
+moxi,45915134,0.1.16,"Moxi's core: the names, paths, config and module discovery every Moxi module shares, and the moxi command",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.12; Topic :: Software Development,2026-12-29T11:26:15+00:00,2026-12-29T11:37:42+00:00,https://github.com/CodeManEthan/moxi,,,,,MIT,"agents, claude-code, codex, harness"
 specprism,45915133,,,,,,,,,,,,
 cf-webui-package-manager,45915128,,,,,,,,,,,,
 dlubal-api,45915126,,,,,,,,,,,,
