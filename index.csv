@@ -628,7 +628,7 @@ virtax,45951596,,,,,,,,,,,,
 betteroffice-pptx,45951590,,,,2026-11-25T18:55:19+00:00,,,,,,,,
 fastship,45951580,,,,2026-12-07T22:13:10+00:00,,,,,,,,
 wiseretry,45951579,,,,,,,,,,,,
-logseq-mcp-server,45951574,2.7.0,"MCP server for LogSeq graphs: batched Datalog queries, bounded results, one native binary. Read-only unless memory tools are on.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Programming Language :: Rust; Topic :: Software Development :: Libraries,2026-12-29T15:46:40+00:00,,https://github.com/eborden/logseq-mcp-server,v2.7.0,8,skills/logseq-skills/SKILL.md,claude; claude-code; datalog; knowledge-graph; logseq; mcp; model-context-protocol; pkm; rust,MIT,"logseq, mcp, model-context-protocol, knowledge-graph, rust"
+logseq-mcp-server,45951574,3.0.0,"MCP server for LogSeq graphs: batched Datalog queries, bounded results, one native binary. Read-only unless memory tools are on.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Programming Language :: Rust; Topic :: Software Development :: Libraries,2026-12-30T01:09:44+00:00,2026-12-30T02:52:43+00:00,https://github.com/eborden/logseq-mcp-server,v3.0.0,8,skills/logseq-skills/SKILL.md,claude; claude-code; datalog; knowledge-graph; logseq; mcp; model-context-protocol; pkm; rust,MIT,"logseq, mcp, model-context-protocol, knowledge-graph, rust"
 honeybee-schema,45951573,,,,2026-11-12T17:02:50+00:00,,,,,,,,
 dvn,45951566,,,,,,,,,,,,
 ascendrsi,45951563,,,,2026-12-29T01:43:30+00:00,,,,,,,,
