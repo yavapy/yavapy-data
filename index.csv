@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-tooweak,45976858,,,,,,,,,,,,
-dibidb,45976857,,,,,,,,,,,,
-emmett,45976849,,,,2026-11-18T15:03:36+00:00,,,,,,,,
-vobiz,45976846,,,,,,,,,,,,
-pictograph,45976843,,,,2026-12-29T09:36:24+00:00,,,,,,,,
-power-automate-mcp,45976840,,,,,,,,,,,,
-kogwistar-llm-wiki,45976836,,,,2026-12-13T11:17:58+00:00,,,,,,,,
-simple-proxy-tester,45976833,,,,,,,,,,,,
-nightskill,45976830,0.9.45,"Your agents learn any app overnight, while you sleep: verified Agent Skills and MCP servers for any desktop or web app.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Topic :: Desktop Environment; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Software Development :: Testing,2026-12-30T10:45:30+00:00,,https://github.com/melih-unsal/nightskill,v0.9.45,337,outputs/todo/skills/todo-add/SKILL.md,accessibility; agent-skills; ai-agents; automation; claude; claude-code; codex; computer-use; gemini-cli; langgraph; llm; mcp; mcp-server; model-context-protocol; ollama; playwright; question-answering; skills; testing; vllm,Apache-2.0,"accessibility, agent-skills, ai-agents, claude, computer-use, desktop-automation, langgraph, llm, mcp, model-context-protocol, playwright, ui-automation, web-automation"
-pytest-doubles,45976827,,,,,,,,,,,,
+tooweak,45976858,0.10.1,Finds weak Python tests: mutates one expression and reports the changes your tests did not notice.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Rust; Topic :: Software Development :: Quality Assurance; Topic :: Software Development :: Testing,2026-12-30T12:12:03+00:00,2026-12-30T12:37:42+00:00,https://github.com/golyshevskii/tooweak,v0.10.1,0,,code-quality; mutation-testing; pytest; python; test-quality; testing,Apache-2.0,"code-quality, mutation-testing, pytest, python, testing"
+dibidb,45976857,,,,2026-12-30T12:12:02+00:00,2026-12-30T12:37:42+00:00,,,,,,,
+emmett,45976849,,,,2026-12-30T12:11:58+00:00,2026-12-30T12:37:42+00:00,,,,,,,
+vobiz,45976846,,,,2026-12-30T12:11:53+00:00,2026-12-30T12:37:42+00:00,,,,,,,
+pictograph,45976843,,,,2026-12-30T12:11:40+00:00,2026-12-30T12:37:42+00:00,,,,,,,
+power-automate-mcp,45976840,,,,2026-12-30T12:11:34+00:00,2026-12-30T12:37:42+00:00,,,,,,,
+kogwistar-llm-wiki,45976836,,,,2026-12-30T12:11:19+00:00,2026-12-30T12:37:42+00:00,,,,,,,
+simple-proxy-tester,45976833,,,,2026-12-30T12:11:10+00:00,2026-12-30T12:37:42+00:00,,,,,,,
+nightskill,45976830,0.9.46,"Your agents learn any app overnight, while you sleep: verified Agent Skills and MCP servers for any desktop or web app.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Topic :: Desktop Environment; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Software Development :: Testing,2026-12-30T12:10:54+00:00,2026-12-30T12:37:42+00:00,https://github.com/melih-unsal/nightskill,v0.9.46,337,outputs/todo/skills/todo-add/SKILL.md,accessibility; agent-skills; ai-agents; automation; claude; claude-code; codex; computer-use; gemini-cli; langgraph; llm; mcp; mcp-server; model-context-protocol; ollama; playwright; question-answering; skills; testing; vllm,Apache-2.0,"accessibility, agent-skills, ai-agents, claude, computer-use, desktop-automation, langgraph, llm, mcp, model-context-protocol, playwright, ui-automation, web-automation"
+pytest-doubles,45976827,,,,2026-12-30T12:10:52+00:00,2026-12-30T12:37:42+00:00,,,,,,,
 cdk8s-awscdk-resolver,45976826,,,,2026-12-17T12:11:14+00:00,,,,,,,,
 ambertraceai,45976819,,,,,,,,,,,,
 moltrust,45976816,,,,,,,,,,,,
