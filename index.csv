@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-probe-research-cli,45992440,,,,2026-12-26T00:46:11+00:00,,,,,,,,
-sis-live-check,45992438,,,,,,,,,,,,
-livingproof-evaluator-scenario,45992435,,,,2026-12-13T12:18:35+00:00,,,,,,,,
-mcp-terminal-client,45992432,,,,2026-12-03T13:19:08+00:00,,,,,,,,
-bindery-cli,45992426,1.37.0,"Audit EPUB body text and repair broken EPUBs with deterministic, validator-gated fixes and atomic in-place replacement in a Calibre library.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Utilities,2026-12-27T04:01:29+00:00,,https://github.com/VirInvictus/bindery-cli,v1.37.0,0,,calibre; calibre-plugin; cli; ebook; ebook-audit; ebook-management; ebook-tools; ebook-validation; ebooks; epub; epub-repair; epub3; epubcheck; epubveri; html-repair; python; python-cli; repair; stdlib; watermarks,MIT,"calibre, ebook, epub, epubcheck, html-repair, repair, watermarks"
-jaeger,45992423,,,,,,,,,,,,
-dace-alloy,45992420,,,,,,,,,,,,
-fsga,45992417,,,,2026-10-12T15:02:57+00:00,,,,,,,,
-archon-operating-system,45992414,,,,,,,,,,,,
-puku-ai-sdk,45992411,,,,2026-09-29T06:11:24+00:00,,,,,,,,
+probe-research-cli,45992440,,,,2026-12-30T17:44:33+00:00,2026-12-30T18:37:42+00:00,,,,,,,
+sis-live-check,45992438,,,,2026-12-30T17:44:28+00:00,2026-12-30T18:37:42+00:00,,,,,,,
+livingproof-evaluator-scenario,45992435,,,,2026-12-30T17:44:26+00:00,2026-12-30T18:37:42+00:00,,,,,,,
+mcp-terminal-client,45992432,,,,2026-12-30T17:44:25+00:00,2026-12-30T18:37:42+00:00,,,,,,,
+bindery-cli,45992426,1.47.8,"Audit EPUB body text and repair broken EPUBs with deterministic, validator-gated fixes and atomic in-place replacement in a Calibre library.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Utilities,2026-12-30T17:44:02+00:00,2026-12-30T18:37:42+00:00,https://github.com/VirInvictus/bindery-cli,v1.47.8,0,,calibre; calibre-plugin; cli; ebook; ebook-audit; ebook-management; ebook-tools; ebook-validation; ebooks; epub; epub-repair; epub3; epubcheck; epubveri; html-repair; python; python-cli; repair; stdlib; watermarks,MIT,"calibre, ebook, epub, epubcheck, html-repair, repair, watermarks"
+jaeger,45992423,,,,2026-12-30T17:43:59+00:00,2026-12-30T18:37:42+00:00,,,,,,,
+dace-alloy,45992420,,,,2026-12-30T17:43:53+00:00,2026-12-30T18:37:42+00:00,,,,,,,
+fsga,45992417,,,,2026-12-30T17:43:45+00:00,2026-12-30T18:37:42+00:00,,,,,,,
+archon-operating-system,45992414,,,,2026-12-30T17:43:42+00:00,2026-12-30T18:37:42+00:00,,,,,,,
+puku-ai-sdk,45992411,,,,2026-12-30T18:23:35+00:00,2026-12-30T18:37:42+00:00,,,,,,,
 vulnlens,45992408,0.3.1,"Security scanner that sorts code, dependency and secret findings into Act now / Review / Context, using CISA KEV, EPSS and CVSS.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Information Technology; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Security; Topic :: Software Development :: Quality Assurance,2026-10-26T14:33:40+00:00,,https://github.com/harishakshay/open-source-vulnerability-scanner,v0.3.1,0,,cisa-kev; devsecops; epss; github-actions; llm; python; sast; secret-scanning; security; vulnerability-scanner,MIT,"security, sast, sca, cve, epss, kev, sarif, secrets, vulnerability-scanner, devsecops"
 phx,45992405,,,,2026-12-29T14:01:14+00:00,,,,,,,,
 veneer-fastapi,45992402,,,,,,,,,,,,
