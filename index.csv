@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-polars-genson,45951466,,,,2026-10-26T20:08:16+00:00,,,,,,,,
-domino-proxy,45951464,,,,,,,,,,,,
-finpii,45951458,,,,,,,,,,,,
-pyink-react,45951457,,,,,,,,,,,,
-mat3ra-standata,45951452,,,,2026-12-10T22:43:42+00:00,,,,,,,,
-trainwave-cli,45951449,0.4.3,Trainwave CLI - A command-line interface for managing Trainwave resources,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Science/Research; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Software Development :: Libraries :: Python Modules,2026-11-20T21:46:22+00:00,,,,,,,,"ai, cli, machine-learning, trainwave"
-treedx,45951446,,,,,,,,,,,,
-chronovm,45951443,,,,,,,,,,,,
-adapt-gate,45951440,,,,,,,,,,,,
-ordine,45951435,,,,2026-10-22T09:21:16+00:00,,,,,,,,
+polars-genson,45951466,,,,2026-12-30T01:06:58+00:00,2026-12-30T01:37:57+00:00,,,,,,,
+domino-proxy,45951464,,,,2026-12-30T01:06:50+00:00,2026-12-30T01:37:57+00:00,,,,,,,
+finpii,45951458,,,,2026-12-30T01:06:42+00:00,2026-12-30T01:37:57+00:00,,,,,,,
+pyink-react,45951457,0.0.2,"React for interactive command-line apps, in Python. It starts as a port of Ink, with the same component model, hooks, and Flexbox-style layout, and already adds more widgets than Ink ships and takes it beyond Ink.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: User Interfaces; Topic :: Terminals; Typing :: Typed,2026-12-30T01:06:42+00:00,2026-12-30T01:37:57+00:00,https://github.com/praveen-nair/pyink-react,,,,,MIT,"cli, hooks, ink, react, rich, terminal, tui"
+mat3ra-standata,45951452,,,,2026-12-30T01:06:37+00:00,2026-12-30T01:37:57+00:00,,,,,,,
+trainwave-cli,45951449,0.4.4,Trainwave CLI - A command-line interface for managing Trainwave resources,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Science/Research; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Software Development :: Libraries :: Python Modules,2026-12-30T01:06:32+00:00,2026-12-30T01:37:57+00:00,,,,,,,"ai, cli, machine-learning, trainwave"
+treedx,45951446,,,,2026-12-30T01:06:18+00:00,2026-12-30T01:37:57+00:00,,,,,,,
+chronovm,45951443,,,,2026-12-30T01:06:11+00:00,2026-12-30T01:37:57+00:00,,,,,,,
+adapt-gate,45951440,,,,2026-12-30T01:06:09+00:00,2026-12-30T01:37:57+00:00,,,,,,,
+ordine,45951435,,,,2026-12-30T01:05:54+00:00,2026-12-30T01:37:57+00:00,,,,,,,
 cyksuid,45951432,,,,,,,,,,,,
 sarj-python-lint,45951423,,,,2026-12-27T00:12:51+00:00,,,,,,,,
 rdflib-turbo,45951420,,,,2026-12-27T05:01:16+00:00,,,,,,,,
