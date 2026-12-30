@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-rustdantist,45989174,,,,2026-11-28T17:09:21+00:00,,,,,,,,
-passagemath-modules,45989171,,,,2026-12-10T05:15:02+00:00,,,,,,,,
-proxytee-mcp,45989167,,,,,,,,,,,,
-mcp-terminal-client-dev,45989166,,,,2026-12-03T12:55:25+00:00,,,,,,,,
-sbss-toolkit,45989163,,,,2026-10-25T12:36:06+00:00,,,,,,,,
-splent-cli,45989156,,,,2026-12-04T21:06:43+00:00,,,,,,,,
-pymupdf-stubs,45989152,,,,,,,,,,,,
-cpyte,45989148,,,,,,,,,,,,
-xuanqiao,45989147,,,,,,,,,,,,
-coding-agent-cost,45989140,0.6.0,Estimate AI coding agent (Claude Code / Codex CLI) token usage and cost from local logs,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Build Tools; Topic :: Utilities,2026-11-30T07:38:29+00:00,,https://github.com/shiki-yusuke/agent-cost,v0.6.0,0,,ai-agents; claude-code; cli; codex-cli; cost-estimation; developer-tools; observability; python; token-usage,MIT,"ai-agents, claude-code, codex-cli, cost-estimation, local-first, token-usage"
+rustdantist,45989174,,,,2026-12-30T16:44:38+00:00,2026-12-30T17:37:42+00:00,,,,,,,
+passagemath-modules,45989171,,,,2026-12-17T04:19:59+00:00,2026-12-30T17:37:42+00:00,,,,,,,
+proxytee-mcp,45989167,,,,2026-12-30T16:33:33+00:00,2026-12-30T17:37:42+00:00,,,,,,,
+mcp-terminal-client-dev,45989166,,,,2026-12-30T16:43:45+00:00,2026-12-30T17:37:42+00:00,,,,,,,
+sbss-toolkit,45989163,,,,2026-12-30T16:43:42+00:00,2026-12-30T17:37:42+00:00,,,,,,,
+splent-cli,45989156,,,,2026-12-30T16:43:36+00:00,2026-12-30T17:37:42+00:00,,,,,,,
+pymupdf-stubs,45989152,2.3.post1,"Type stubs for PyMuPDF (fitz), automatically generated",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.8; Programming Language :: Python :: 3.9; Topic :: Software Development :: Libraries :: Python Modules; Topic :: Utilities; Typing :: Stubs Only,2026-12-30T16:43:34+00:00,2026-12-30T17:37:42+00:00,https://github.com/elohmeier/pymupdf-stubs,,,,,Apache-2.0,"fitz, mupdf, mypy, pdf, pymupdf, stubs, type hints, typing"
+cpyte,45989148,,,,2026-12-30T16:43:32+00:00,2026-12-30T17:37:42+00:00,,,,,,,
+xuanqiao,45989147,1.0.4,"XuanQiao (玄桥): a standalone, strictly typed Discord framework for Python with an integrated command framework and DI, voice/DAVE E2EE stack and Discord REST/Gateway API v10 coverage",Development Status :: 4 - Beta; Environment :: Console; Framework :: AsyncIO; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Natural Language :: English; Operating System :: OS Independent; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Programming Language :: Python :: Implementation :: CPython; Topic :: Communications :: Chat; Topic :: Internet :: WWW/HTTP; Topic :: Software Development :: Libraries; Typing :: Typed,2026-12-30T16:43:31+00:00,2026-12-30T17:37:42+00:00,https://github.com/tangsan1337/XuanQiao,v1.0.4,0,,asyncio; components-v2; dave; discord; discord-api; discord-bot; discord-framework; discord-library; python; voice,MIT,"asyncio, discord, discord-api, discord-bot, discord-library, framework, voice"
+coding-agent-cost,45989140,0.7.0,Estimate AI coding agent (Claude Code / Codex CLI) token usage and cost from local logs,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Build Tools; Topic :: Utilities,2026-12-30T16:43:27+00:00,2026-12-30T17:37:42+00:00,https://github.com/shiki-yusuke/agent-cost,v0.7.0,0,,ai-agents; claude-code; cli; codex-cli; cost-estimation; developer-tools; observability; python; token-usage,MIT,"ai-agents, claude-code, codex-cli, cost-estimation, local-first, token-usage"
 zoho-terminal,45989136,,,,,,,,,,,,
 pyqt-reactive,45989132,,,,2026-11-17T02:29:20+00:00,,,,,,,,
 html2pdf4doc,45989131,,,,,,,,,,,,
