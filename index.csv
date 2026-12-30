@@ -453,7 +453,7 @@ classifyre-cli,45997048,,,,,,,,,,,,
 classifyre-schemas,45997044,,,,,,,,,,,,
 diploid-agent,45997039,,,,2026-10-23T12:13:30+00:00,,,,,,,,
 dircue,45997036,,,,2026-10-07T16:13:08+00:00,,,,,,,,
-sessioncost,45997035,1.2.11,"See how many tokens each turn of your coding-agent chat sends, why, and what to cut. Cost goes down with it.",Environment :: Console; Programming Language :: Python :: 3,2026-11-28T11:53:25+00:00,,https://github.com/kish21/sessioncost,v1.2.11,3,skills/liveguard/SKILL.md,,MIT,"claude-code, codex, cursor, antigravity, tokens, cost"
+sessioncost,45997035,1.2.12,"See how many tokens each turn of your coding-agent chat sends, why, and what to cut. Cost goes down with it.",Environment :: Console; Programming Language :: Python :: 3,2026-12-30T19:27:07+00:00,2026-12-30T20:52:54+00:00,https://github.com/kish21/sessioncost,v1.2.12,3,skills/liveguard/SKILL.md,,MIT,"claude-code, codex, cursor, antigravity, copilot, github-copilot, tokens, cost"
 unitedstats-mcp,45997025,,,,,,,,,,,,
 suprsonic,45997022,,,,2026-10-19T11:08:43+00:00,,,,,,,,
 dataforge-sdk,45997015,,,,,,,,,,,,
@@ -523,7 +523,7 @@ mcbp,45996744,,,,2026-11-22T09:53:10+00:00,,,,,,,,
 mcbp-core,45996741,,,,2026-11-26T13:38:03+00:00,,,,,,,,
 agent-soc,45996735,,,,,,,,,,,,
 doc-store-client,45996732,,,,2026-11-12T20:22:51+00:00,,,,,,,,
-slopthreshold,45996729,2.9.1,"SlopThreshold - the threshold slop doesn't cross. zh CLI: style-guide tag validation, package health gate, Sonar drift and metrics for the ZhEaIsNsAaBn house rules.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-12-28T19:45:17+00:00,,https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.SlopThreshold,v2.9.1,9,skills/slopthreshold-review/SKILL.md,ai-code-review; ci; code-quality; dotnet; linting; python; quality-gate; static-analysis,MIT,"ai-code-review, code-quality, dotnet, lint, sonarqube, style-guide"
+slopthreshold,45996729,2.9.1,"SlopThreshold - the threshold slop doesn't cross. zh CLI: style-guide tag validation, package health gate, Sonar drift and metrics for the ZhEaIsNsAaBn house rules.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-12-28T19:45:17+00:00,2026-12-30T20:52:54+00:00,https://github.com/ZHEAISNSAABN/ZhEaIsNsAaBn.SlopThreshold,v2.9.1,9,skills/slopthreshold-review/SKILL.md,ai-code-review; ci; code-quality; dotnet; linting; python; quality-gate; static-analysis,MIT,"ai-code-review, code-quality, dotnet, lint, sonarqube, style-guide"
 omega-evidence,45996726,,,,,,,,,,,,
 moltrust-langchain,45996723,,,,,,,,,,,,
 flet-mcp,45996722,,,,2026-11-06T23:29:49+00:00,,,,,,,,
