@@ -191377,16 +191377,16 @@ logometer,41509009,0.1.0,Tail your logs. Catch anomalies. Skip the 2am grep.,Dev
 roasterbro,41508967,0.2.0,"A CLI that scans your codebase, interrogates you, and then roasts it.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Quality Assurance; Topic :: Utilities,2026-09-27T07:15:17+00:00,2026-12-31T13:38:11+00:00,https://github.com/gaoharimran29-glitch/Roasterbro,v0.2.0,0,,ai-humor; analyzer; cli; cli-tool; click; code-analysis; code-roast; codebase-analysis; developer-humor; developer-tools; git-analysis; langchain; llm; ollama; python; repo-scanner; repo-scanning; repository-analysis; roast; static-analysis,MIT,"cli, code-analysis, git, roast, developer-tools, llm"
 digital-registrar-schema-editor,41508912,,,,2026-09-27T07:12:47+00:00,2026-12-31T13:38:11+00:00,,,,,,,
 digital-registrar-gui,41508911,,,,2026-09-27T07:12:46+00:00,2026-12-31T13:38:11+00:00,,,,,,,
-digital-registrar-annotator,41508910,,,,,,,,,,,,
-digital-registrar,41508909,,,,,,,,,,,,
-passvault-cli,41508897,,,,,,,,,,,,
-mcpdump,41508836,,,,,,,,,,,,
-enroll,41508808,,,,,,,,,,,,
-swiss-electricity-mcp,41508793,,,,,,,,,,,,
-pypic-poisson,41508666,,,,,,,,,,,,
-priveil,41508624,,,,,,,,,,,,
-seejx,41508596,,,,,,,,,,,,
-swiss-food-safety-mcp,41508593,,,,,,,,,,,,
+digital-registrar-annotator,41508910,,,,2026-09-27T07:12:45+00:00,2026-12-31T13:52:51+00:00,,,,,,,
+digital-registrar,41508909,,,,2026-09-27T07:12:45+00:00,2026-12-31T13:52:51+00:00,,,,,,,
+passvault-cli,41508897,0.1.3,"A local, encrypted, offline password manager CLI.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Security :: Cryptography; Topic :: Utilities,2026-09-27T07:12:25+00:00,2026-12-31T13:52:51+00:00,https://github.com/Ajeet2005/passvault,,,,,MIT,"cli, encryption, offline, password-manager, security, vault"
+mcpdump,41508836,0.1.0,"The missing terminal toolkit for MCP servers — inspect, call, watch and test any Model Context Protocol server.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Debuggers; Topic :: Software Development :: Testing,2026-09-27T07:09:32+00:00,2026-12-31T13:52:51+00:00,https://github.com/xsw77492-code/mcpdump,,,,,MIT,"ai-agents, cli, debugging, json-rpc, mcp, model-context-protocol, testing, tui"
+enroll,41508808,,,,2026-09-27T07:07:34+00:00,2026-12-31T13:52:51+00:00,,,,,,,
+swiss-electricity-mcp,41508793,,,,2026-09-27T07:05:34+00:00,2026-12-31T13:52:51+00:00,,,,,,,
+pypic-poisson,41508666,,,,2026-09-27T05:17:54+00:00,2026-12-31T13:52:51+00:00,,,,,,,
+priveil,41508624,,,,2026-09-27T06:58:51+00:00,2026-12-31T13:52:51+00:00,,,,,,,
+seejx,41508596,0.3.3,Interactive JSONL browser with rich rendering and full-screen scrolling (fork of seej),Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: POSIX; Programming Language :: Python :: 3; Topic :: Utilities,2026-09-27T06:56:18+00:00,2026-12-31T13:52:51+00:00,,,,,,,"jsonl, browser, cli, rich, viewer, tui, pager"
+swiss-food-safety-mcp,41508593,,,,2026-09-27T06:56:09+00:00,2026-12-31T13:52:51+00:00,,,,,,,
 ghostpatch,41508578,,,,,,,,,,,,
 litlm,41508573,,,,,,,,,,,,
 milkha,41508554,,,,,,,,,,,,
