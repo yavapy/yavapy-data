@@ -358,7 +358,7 @@ ipycore,46014488,,,,,,,,,,,,
 open-data-products-semantics,46014483,,,,,,,,,,,,
 beehaus,46014480,,,,,,,,,,,,
 agenium-sdk,46014477,,,,,,,,,,,,
-agent-doc,46014474,0.35.616,Interactive document sessions with AI agents,Development Status :: 3 - Alpha; Environment :: Console; Topic :: Software Development :: Documentation,2026-12-30T00:41:05+00:00,,https://github.com/btakita/agent-doc,v0.35.616,6,SKILL.md,,Apache-2.0,
+agent-doc,46014474,0.35.616,Interactive document sessions with AI agents,Development Status :: 3 - Alpha; Environment :: Console; Topic :: Software Development :: Documentation,2026-12-30T00:41:05+00:00,2026-12-31T04:52:44+00:00,https://github.com/btakita/agent-doc,,,,,,
 aft-language,46014466,,,,2026-12-30T20:45:44+00:00,,,,,,,,
 stl-driver,46014460,,,,2026-12-27T23:20:17+00:00,,,,,,,,
 holmc,46014454,,,,2026-12-31T02:18:24+00:00,,,,,,,,
@@ -378,7 +378,7 @@ kvalve,46014387,,,,,,,,,,,,
 csp-headers-check,46014375,,,,,,,,,,,,
 flop-sdk,46014373,,,,2026-12-04T06:47:26+00:00,,,,,,,,
 rgapi,46014367,,,,2026-11-06T23:20:00+00:00,,,,,,,,
-oncebitten,46014363,0.14.0,Turns a correction to your coding agent into a tested rule that acts in the agent and at git push,Development Status :: 3 - Alpha; Environment :: Console; Programming Language :: Rust,2026-12-29T20:09:02+00:00,,https://github.com/bcmyguest/oncebitten,v0.14.0,2,packaging/claude/skills/new-rule/SKILL.md,agent-guardrails; ai-agents; ast-grep; claude-code; claude-code-hooks; claude-code-plugin; codex-cli; coding-agents; cursor; developer-tools; git-hooks; github-copilot; opencode; rust,Apache-2.0,"claude-code, codex, cursor, copilot, opencode, coding-agent, ai-agent, agent-hooks, guardrails, git-hooks, ast-grep"
+oncebitten,46014363,0.16.0,"Stop your coding agent from repeating the same mistakes: corrections, reverts and repeated failures become rules you approve",Development Status :: 3 - Alpha; Environment :: Console; Programming Language :: Rust,2026-12-31T04:35:32+00:00,2026-12-31T04:52:44+00:00,https://github.com/bcmyguest/oncebitten,v0.16.0,2,packaging/claude/skills/new-rule/SKILL.md,agent-guardrails; ai-agents; ast-grep; claude-code; claude-code-hooks; claude-code-plugin; codex-cli; coding-agents; cursor; developer-tools; git-hooks; github-copilot; opencode; rust,Apache-2.0,"claude-code, codex, cursor, copilot, opencode, coding-agent, ai-agent, agent-hooks, guardrails, git-hooks, ast-grep"
 bekci-guard,46014350,0.1.1,See what your coding agent can do without asking you: a read-only audit and a PreToolUse guard for Claude Code and Codex.,Environment :: Console; Intended Audience :: Developers; Operating System :: POSIX; Programming Language :: Python :: 3; Topic :: Security,2026-12-09T11:26:09+00:00,,,,,,,,"ai-agents, claude-code, codex, devops, hooks, security"
 aidialog,46014346,,,,2026-11-03T08:25:49+00:00,,,,,,,,
 fastship,46014345,,,,2026-12-30T04:07:18+00:00,,,,,,,,
