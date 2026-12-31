@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-cabildo,46024381,0.1.238,Messaging and advisory locks for Claude Code sessions working on the same repository,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Communications :: Chat; Topic :: Software Development :: Libraries; Typing :: Typed,2026-11-24T13:39:25+00:00,,https://gitlab.com/cardona-oss/cabildo,,,,,,"agents, claude-code, coordination, ipc, mcp, multi-agent"
-autoclip-mcp,46024378,,,,2026-12-01T02:38:30+00:00,,,,,,,,
-chemilva-mcp,46024375,,,,,,,,,,,,
-th-tool,46024372,,,,2026-12-17T19:17:03+00:00,,,,,,,,
-coconut-prelude,46024366,,,,,,,,,,,,
-meerschaum,46024363,,,,2026-12-11T01:15:38+00:00,,,,,,,,
-kvcr,46024362,,,,2026-12-18T21:02:59+00:00,,,,,,,,
-omnibase-infra,46024358,,,,,,,,,,,,
-ai-model-detector,46024354,,,,,,,,,,,,
-pacenotes,46024353,,,,,,,,,,,,
+cabildo,46024381,0.1.395,Messaging and advisory locks for Claude Code sessions working on the same repository,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Communications :: Chat; Topic :: Software Development :: Libraries; Typing :: Typed,2026-12-31T08:36:44+00:00,2026-12-31T08:52:41+00:00,https://gitlab.com/cardona-oss/cabildo,,,,,,"agents, claude-code, coordination, ipc, mcp, multi-agent"
+autoclip-mcp,46024378,,,,2026-12-31T08:21:26+00:00,2026-12-31T08:52:41+00:00,,,,,,,
+chemilva-mcp,46024375,,,,2026-12-31T08:21:19+00:00,2026-12-31T08:52:41+00:00,,,,,,,
+th-tool,46024372,,,,2026-12-31T08:21:13+00:00,2026-12-31T08:52:41+00:00,,,,,,,
+coconut-prelude,46024366,,,,2026-12-31T08:20:52+00:00,2026-12-31T08:52:41+00:00,,,,,,,
+meerschaum,46024363,,,,2026-12-31T08:20:46+00:00,2026-12-31T08:52:41+00:00,,,,,,,
+kvcr,46024362,,,,2026-12-18T21:02:59+00:00,2026-12-31T08:52:41+00:00,,,,,,,
+omnibase-infra,46024358,,,,2026-12-31T08:20:25+00:00,2026-12-31T08:52:41+00:00,,,,,,,
+ai-model-detector,46024354,2.2.0,Deep hardware scanner that recommends and auto-downloads the best local AI model for your system,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: System :: Hardware,2026-12-31T08:20:21+00:00,2026-12-31T08:52:41+00:00,https://github.com/eliekh05/AI-Model-Detector-Auto-Downloader,v2.2.0,0,,,MIT,"ollama, llm, ai, hardware, model-selection, local-ai"
+pacenotes,46024353,0.5.0,Development skills for Claude Code that keep their state in a repository's GitHub or GitLab issues,Environment :: Console; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development,2026-12-31T08:20:20+00:00,2026-12-31T08:52:41+00:00,https://github.com/Toilal/pacenotes,v0.5.0,57,skills/new/SKILL.md,claude-code; claude-code-plugin; github-issues,MIT,"claude, claude-code, github, issues, skills, workflow"
 envwhere,46024348,,,,,,,,,,,,
 pixtreme-infer,46024344,,,,,,,,,,,,
 localats,46024341,,,,,,,,,,,,
