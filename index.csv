@@ -190813,16 +190813,16 @@ agentfactory-studio,41517884,,,,2026-08-17T14:37:03+00:00,2026-12-31T08:07:53+00
 termcraft,41517868,0.1.3,"A lightweight Python library for creating beautiful, consistent terminal output for CLI applications.",Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12,2026-07-15T03:30:21+00:00,2026-12-31T08:07:53+00:00,,,,,,,
 docs-to-md,41517857,,,,2026-09-27T14:31:18+00:00,2026-12-31T08:07:53+00:00,,,,,,,
 freqcascade,41517805,,,,2026-09-27T14:29:39+00:00,2026-12-31T08:07:53+00:00,,,,,,,
-aether-context,41517790,,,,,,,,,,,,
-aptc,41517762,,,,,,,,,,,,
-hypercompress-py,41517757,,,,,,,,,,,,
-agnes-video-25-mcp,41517697,,,,,,,,,,,,
-trackertast,41517663,,,,,,,,,,,,
-manga-termux,41517625,,,,,,,,,,,,
-robotframework-keepasslibrary,41517622,,,,,,,,,,,,
-chaoscrypt,41517426,,,,,,,,,,,,
-ai-infradr,41517396,,,,,,,,,,,,
-yaqpy,41517354,,,,,,,,,,,,
+aether-context,41517790,,,,2026-09-27T14:28:10+00:00,2026-12-31T08:22:45+00:00,,,,,,,
+aptc,41517762,,,,2026-09-27T14:27:21+00:00,2026-12-31T08:22:45+00:00,,,,,,,
+hypercompress-py,41517757,,,,2026-09-27T14:27:09+00:00,2026-12-31T08:22:45+00:00,,,,,,,
+agnes-video-25-mcp,41517697,,,,2026-09-27T14:25:54+00:00,2026-12-31T08:22:45+00:00,,,,,,,
+trackertast,41517663,,,,2026-09-27T14:22:52+00:00,2026-12-31T08:22:45+00:00,,,,,,,
+manga-termux,41517625,1.0.6,"Manga downloader CLI for Termux — weebcentral.com, CBZ/PDF/images, chapter ranges, live search, aria2c.",Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: Multimedia,2026-09-27T14:20:59+00:00,2026-12-31T08:22:45+00:00,,,,,,,"manga, downloader, termux, weebcentral, android, cli, aria2c"
+robotframework-keepasslibrary,41517622,,,,2026-09-27T14:20:51+00:00,2026-12-31T08:22:45+00:00,,,,,,,
+chaoscrypt,41517426,4.2.6,"A chaos-based obfuscation cipher with a bilingual TUI, a full CLI and a clean Python API.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Education; Intended Audience :: End Users/Desktop; Natural Language :: Chinese (Simplified); Natural Language :: English; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.8; Programming Language :: Python :: 3.9; Topic :: Education; Topic :: Security :: Cryptography; Topic :: Utilities,2026-09-27T14:14:35+00:00,2026-12-31T08:22:45+00:00,,,,,,,"encryption, cipher, obfuscation, chaos, xor, keystream, tui, cli, education"
+ai-infradr,41517396,0.1.0,"Diagnose PyTorch, CUDA, NVIDIA GPU, and NCCL environment problems with evidence-based checks.",Development Status :: 3 - Alpha; Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Software Development :: Debuggers; Topic :: System :: Systems Administration,2026-09-27T14:11:35+00:00,2026-12-31T08:22:45+00:00,https://github.com/xxPcy/ai-infradr,v0.1.0,0,,ai-infrastructure; cuda-compatibility; cuda-toolkit; devtools; diagnostics; gpu-diagnostics; nccl; pytorch,MIT,"pytorch, cuda, nccl, gpu, diagnostics, mlops, llm"
+yaqpy,41517354,0.8.0,"YAML and more—Query editor in Python: query, update and convert YAML / JSON / XML / CSV / TOML / properties / TOON with the mikefarah/yq expression language, in pure Python (stdlib only)",Development Status :: 4 - Beta; Environment :: Console; Environment :: Web Environment; Intended Audience :: Developers; Intended Audience :: System Administrators; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Text Processing :: Markup; Topic :: Utilities; Typing :: Typed,2026-09-27T14:09:19+00:00,2026-12-31T08:22:45+00:00,https://github.com/sgtao/yaqpy,v0.8.0,0,,,MIT,"yaml, json, xml, csv, toml, toon, yq, jq, query, cli, json-schema"
 catalisa-decision,41517340,,,,,,,,,,,,
 tacit-deid,41517293,,,,,,,,,,,,
 perfhound,41517231,,,,,,,,,,,,
