@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-lekalo14-analyzer,46021774,,,,,,,,,,,,
-seed-toolbox,46021771,,,,2026-10-22T13:35:50+00:00,,,,,,,,
-pulumi-rabbitmq,46021770,,,,2026-10-27T19:03:48+00:00,,,,,,,,
-eyeclean,46021765,,,,,,,,,,,,
-seed-kernel,46021762,,,,2026-11-27T09:48:24+00:00,,,,,,,,
-perftrackerlib,46021759,,,,,,,,,,,,
-pysl1c3r,46021756,,,,,,,,,,,,
-pachcaio,46021755,,,,2026-12-06T21:57:14+00:00,,,,,,,,
-mantrap,46021752,1.7.7,OS-enforced sandbox CLI: run untrusted commands inside a deny-by-default bubblewrap sandbox,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: Security,2026-12-28T07:14:30+00:00,,https://github.com/arynull/mantrap,v1.7.7,0,,ai-agents; bubblewrap; cli; linux; python; sandbox; security,MIT,"sandbox, bubblewrap, isolation, security"
-evalpen,46021749,,,,2026-12-01T06:59:08+00:00,,,,,,,,
+lekalo14-analyzer,46021774,1.5.7,The Design Pattern Analyzer: reads the code of seven languages and draws its logic on the lekalo14 map,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: Software Development :: Quality Assurance,2026-12-31T07:07:12+00:00,2026-12-31T07:37:41+00:00,https://github.com/vskuba/lekalo14,v1.5.7,0,,,MIT,"design-patterns, architecture, static-analysis, lekalo14"
+seed-toolbox,46021771,,,,2026-12-31T07:22:52+00:00,2026-12-31T07:37:41+00:00,,,,,,,
+pulumi-rabbitmq,46021770,,,,2026-12-24T11:29:54+00:00,2026-12-31T07:37:41+00:00,,,,,,,
+eyeclean,46021765,,,,2026-12-31T07:07:03+00:00,2026-12-31T07:37:41+00:00,,,,,,,
+seed-kernel,46021762,,,,2026-12-31T07:22:42+00:00,2026-12-31T07:37:41+00:00,,,,,,,
+perftrackerlib,46021759,,,,2026-12-31T07:06:57+00:00,2026-12-31T07:37:41+00:00,,,,,,,
+pysl1c3r,46021756,,,,2026-12-31T07:09:26+00:00,2026-12-31T07:37:41+00:00,,,,,,,
+pachcaio,46021755,,,,2026-12-31T07:06:46+00:00,2026-12-31T07:37:41+00:00,,,,,,,
+mantrap,46021752,1.7.10,OS-enforced sandbox CLI: run untrusted commands inside a deny-by-default bubblewrap sandbox,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: Security,2026-12-31T07:06:43+00:00,2026-12-31T07:37:41+00:00,https://github.com/arynull/mantrap,v1.7.10,0,,ai-agents; bubblewrap; cli; linux; python; sandbox; security,MIT,"sandbox, bubblewrap, isolation, security"
+evalpen,46021749,,,,2026-12-31T07:06:33+00:00,2026-12-31T07:37:41+00:00,,,,,,,
 igvplot,46021746,,,,,,,,,,,,
 pulumi-pagerduty,46021745,,,,2026-10-27T19:09:58+00:00,,,,,,,,
 ys-base,46021742,,,,2026-11-09T10:18:05+00:00,,,,,,,,
