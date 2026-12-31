@@ -190705,16 +190705,16 @@ lockkeeper,41519843,1.4.0,"Skill router and prompt-injection firewall for AI cod
 erabi,41519780,,,,2026-09-27T15:48:50+00:00,2026-12-31T06:38:16+00:00,,,,,,,
 irl-pkg,41519738,2.1.0,"A gamified terminal command center: universal installer, games, lofi, and a pet. Software for Humans.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: GNU Affero General Public License v3 or later (AGPLv3+); Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.8; Programming Language :: Python :: 3.9; Topic :: Games/Entertainment; Topic :: Software Development; Topic :: Utilities,2026-09-27T15:46:22+00:00,2026-12-31T06:38:16+00:00,https://github.com/Dev2Creator/IRL-,v2.1.0,0,,,AGPL-3.0,"terminal, cli, installer, games, lofi, tui, productivity"
 pyhiveapi,41519614,,,,2023-12-11T18:01:14+00:00,2026-12-31T06:38:16+00:00,,,,,,,
-mossn,41519591,,,,,,,,,,,,
-tokmd,41519532,,,,,,,,,,,,
-kanoa,41519497,,,,,,,,,,,,
-financial-calc,41519491,,,,,,,,,,,,
-peblar,41519485,,,,,,,,,,,,
-docclaims,41519441,,,,,,,,,,,,
-tokenjuggler,41519436,,,,,,,,,,,,
-collectfasta,41519421,,,,,,,,,,,,
-sql-harness,41519407,,,,,,,,,,,,
-mcp-oura,41519363,,,,,,,,,,,,
+mossn,41519591,,,,2026-09-27T15:40:03+00:00,2026-12-31T06:53:12+00:00,,,,,,,
+tokmd,41519532,2.0.0,"Count tokens per section of a Markdown file, with the right tokenizer for your target platform (Claude, OpenAI, and more).",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Documentation; Topic :: Text Processing :: Linguistic,2026-09-27T15:38:40+00:00,2026-12-31T06:53:12+00:00,https://github.com/fferdgelis/tokmd,v2.0.0,0,,,Apache-2.0,"tokenizer, tokens, markdown, claude, openai, cli"
+kanoa,41519497,,,,2026-09-27T15:37:19+00:00,2026-12-31T06:53:12+00:00,,,,,,,
+financial-calc,41519491,,,,2026-09-27T15:37:13+00:00,2026-12-31T06:53:12+00:00,,,,,,,
+peblar,41519485,,,,2026-09-27T15:37:03+00:00,2026-12-31T06:53:12+00:00,,,,,,,
+docclaims,41519441,0.4.0,"Check the numbers your README states against where they come from. No markup in the prose, no dependencies.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Topic :: Documentation; Topic :: Software Development :: Quality Assurance; Topic :: Software Development :: Testing,2026-09-27T15:35:27+00:00,2026-12-31T06:53:12+00:00,,,,,,,"documentation, readme, ci, docs-drift, testing"
+tokenjuggler,41519436,,,,2026-09-27T15:35:11+00:00,2026-12-31T06:53:12+00:00,,,,,,,
+collectfasta,41519421,,,,2026-09-27T15:34:28+00:00,2026-12-31T06:53:12+00:00,,,,,,,
+sql-harness,41519407,0.3.10,Single-process SQL + SSH CLI for LLM agents. PostgreSQL/MySQL/SSH via SQLAlchemy + paramiko. Plaintext credentials in one TOML file. Helpers auto-injected into the heredoc namespace.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3.12; Topic :: Database; Topic :: System :: Shells,2026-09-27T15:33:51+00:00,2026-12-31T06:53:12+00:00,https://github.com/ZHLX2005/sql-harness,v0.3.10,1,SKILL.md,,,"agent, cli, database, heredoc, mysql, postgres, sql, ssh"
+mcp-oura,41519363,,,,2026-09-27T15:32:20+00:00,2026-12-31T06:53:12+00:00,,,,,,,
 runvera,41519304,,,,,,,,,,,,
 thuvien-toan-nguyen-anh-quan,41519288,,,,,,,,,,,,
 kenteken,41519277,,,,,,,,,,,,
