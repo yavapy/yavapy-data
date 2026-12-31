@@ -190988,16 +190988,16 @@ waldmann-enocean,41515872,0.1.3,"Control Waldmann TALK MODUL EnOcean luminaires 
 gyraph,41515862,,,,,2026-12-31T09:52:47+00:00,,,,,,,
 autosign-buaa-cli,41515802,0.1.4,BUAA iClass AutoSign command-line tool,Environment :: Console; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.9,2026-09-27T12:53:21+00:00,2026-12-31T09:52:47+00:00,https://github.com/DeNeRATe-cool/AutoSign,,,,,,"buaa, iclass, autosign, cli"
 mfgparams,41515587,,,,2026-09-27T12:49:32+00:00,2026-12-31T09:52:47+00:00,,,,,,,
-timelib2,41515576,,,,,,,,,,,,
-camoscope,41515563,,,,,,,,,,,,
-flowsense-engine,41515547,,,,,,,,,,,,
-dualmesh-multiphysics,41515541,,,,,,,,,,,,
-data-refiner-pyspark,41515499,,,,,,,,,,,,
-jot-editor,41515495,,,,,,,,,,,,
-foliodoc,41515489,,,,,,,,,,,,
-keyhole-mcp,41515476,,,,,,,,,,,,
-django-bgt,41515464,,,,,,,,,,,,
-midvideo,41515458,,,,,,,,,,,,
+timelib2,41515576,,,,,2026-12-31T10:07:55+00:00,,,,,,,
+camoscope,41515563,0.1.3,Investigate potentially concealed app windows in online interviews on macOS.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.9; Topic :: System :: Monitoring,2026-09-27T12:46:24+00:00,2026-12-31T10:07:55+00:00,https://github.com/sponsors/rajiitmandi21,,,,,,
+flowsense-engine,41515547,0.5.1,Temporal drift and anomaly detection for Apache Airflow,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Typing :: Typed,2026-09-27T12:45:33+00:00,2026-12-31T10:07:55+00:00,https://github.com/omercengiz/flowsense-engine,v0.5.1,0,,ai; airflow; docker; mcp; pypi-package; python,NOASSERTION,"airflow, anomaly-detection, data-engineering, observability"
+dualmesh-multiphysics,41515541,,,,,2026-12-31T10:07:55+00:00,,,,,,,
+data-refiner-pyspark,41515499,,,,2026-09-27T12:43:34+00:00,2026-12-31T10:07:55+00:00,,,,,,,
+jot-editor,41515495,0.2.0,"Tiny inline terminal editor for git commit messages, with message history and search.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Software Development :: Version Control :: Git; Topic :: Text Editors; Typing :: Typed,2026-09-27T12:43:19+00:00,2026-12-31T10:07:55+00:00,https://github.com/epicodic/jot,v0.2.0,0,,,MIT,"git, commit, editor, terminal, tui, textual, cli"
+foliodoc,41515489,,,,2026-09-27T12:42:26+00:00,2026-12-31T10:07:55+00:00,,,,,,,
+keyhole-mcp,41515476,0.5.0,"Let ChatGPT read, and carefully edit, only the local folders you choose - through OpenAI's Secure MCP Tunnel, with no shell and no public port.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: End Users/Desktop; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Security; Topic :: Utilities,2026-09-27T12:41:33+00:00,2026-12-31T10:07:55+00:00,https://github.com/L-Jovi/keyhole,v0.5.0,1,skills/keyhole/SKILL.md,ai-safety; chatgpt; chatgpt-plugin; cli; developer-mode; file-access; filesystem; local-files; macos; mcp; mcp-server; model-context-protocol; openai; python; secure-mcp-tunnel,MIT,"chatgpt, filesystem, local-files, mcp, secure-mcp-tunnel"
+django-bgt,41515464,,,,2026-09-27T12:41:01+00:00,2026-12-31T10:07:55+00:00,,,,,,,
+midvideo,41515458,,,,2026-09-27T12:40:55+00:00,2026-12-31T10:07:55+00:00,,,,,,,
 rfcentral,41515390,,,,,,,,,,,,
 yokan,41515384,,,,,,,,,,,,
 django-cotton-ui,41515379,,,,,,,,,,,,
