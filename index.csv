@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-holddown,46028148,,,,2026-12-29T07:57:43+00:00,,,,,,,,
-ai-editor-tree-engine-dev,46028145,,,,,,,,,,,,
-caddforge-core,46028142,,,,2026-12-04T22:44:47+00:00,,,,,,,,
-w4f,46028139,0.21.0,Passive TLS / CDN / WAF / edge fingerprinting of API endpoints,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Information Technology; Intended Audience :: System Administrators; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Internet :: WWW/HTTP; Topic :: Security,2026-12-31T02:18:37+00:00,,https://github.com/hdyrawan/w4f,v0.21.0,0,,enumeration; osint; osint-python; osint-tool; osint-tools; penetration-testing; penetration-testing-tools; security; security-audit; security-automation; security-scanner; security-tools; waf; waf-detection,MIT,"cdn, waf, fingerprint, tls, edge, dns, security, recon"
-text2spoken,46028136,,,,2026-12-23T04:04:48+00:00,,,,,,,,
-ai-editor-tree-sitter-bsl-dev,46028133,,,,2026-12-04T12:22:15+00:00,,,,,,,,
-graphlox,46028130,,,,,,,,,,,,
-computeml,46028125,,,,2026-12-22T14:57:23+00:00,,,,,,,,
-trusted-tech-myca,46028122,,,,,,,,,,,,
-molbakery,46028121,,,,,,,,,,,,
+holddown,46028148,,,,2026-12-31T09:52:14+00:00,2026-12-31T10:34:33+00:00,,,,,,,
+ai-editor-tree-engine-dev,46028145,,,,2026-12-31T09:51:58+00:00,2026-12-31T10:34:33+00:00,,,,,,,
+caddforge-core,46028142,,,,2026-12-31T09:51:51+00:00,2026-12-31T10:34:33+00:00,,,,,,,
+w4f,46028139,0.33.2,Passive TLS / CDN / WAF / edge fingerprinting of API endpoints,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Information Technology; Intended Audience :: System Administrators; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Internet :: WWW/HTTP; Topic :: Security,2026-12-31T10:33:54+00:00,2026-12-31T10:34:33+00:00,https://github.com/hdyrawan/w4f,v0.33.2,0,,bug-bounty; cdn; cdn-detection; enumeration; fingerprinting; osint; osint-python; osint-tool; osint-tools; passive-reconnaissance; penetration-testing; penetration-testing-tools; security; security-audit; security-automation; security-scanner; security-tools; tls; waf; waf-detection,MIT,"cdn, waf, fingerprint, tls, edge, dns, security, recon"
+text2spoken,46028136,,,,2026-12-31T10:03:55+00:00,2026-12-31T10:34:33+00:00,,,,,,,
+ai-editor-tree-sitter-bsl-dev,46028133,,,,2026-12-31T09:51:28+00:00,2026-12-31T10:34:33+00:00,,,,,,,
+graphlox,46028130,,,,2026-12-31T09:51:26+00:00,2026-12-31T10:34:33+00:00,,,,,,,
+computeml,46028125,,,,2026-12-31T09:51:21+00:00,2026-12-31T10:34:33+00:00,,,,,,,
+trusted-tech-myca,46028122,,,,2026-12-31T09:48:54+00:00,2026-12-31T10:34:33+00:00,,,,,,,
+molbakery,46028121,,,,2026-12-31T09:51:16+00:00,2026-12-31T10:34:33+00:00,,,,,,,
 rawmocs,46028118,,,,,,,,,,,,
 molcrafts-molvis-nightly,46028112,,,,,,,,,,,,
 plugin-scanner,46028109,3.63.0,"Lint, verify, and gate plugin ecosystems for maintainers, CI, and publish workflows.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Security; Topic :: Software Development :: Quality Assurance,2026-12-23T22:28:46+00:00,,https://github.com/hashgraph-online/hol-guard,v3.63.0,17,docs/guard/SKILL.md,agent-security; ai-agent-security; ai-agents; ai-antivirus; ai-security; claude-code; cursor; devsecops; gemini-cli; mcp; mcp-security; openclaw; opencode; prompt-injection; runtime-security; secrets-detection; security; security-scanner; supply-chain-security; vulnify,Apache-2.0,"cli, mcp security, plugin scanner, plugin security"
