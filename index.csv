@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-markdown-to-mrkdwn,46025661,,,,2026-12-03T13:38:30+00:00,,,,,,,,
-supercov-cli,46025660,5.4.2,"Free, open-source coverage for coding agents: line, branch and MC/DC per test, plus optional security and code quality",Development Status :: 5 - Production/Stable; Environment :: Console; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Rust; Topic :: Software Development :: Testing,2026-12-29T15:40:28+00:00,,https://github.com/supercorp-ai/supercov,v5.4.2,2,plugins/supercov/skills/supercov/SKILL.md,agent-skills; claude-code; code-coverage; code-quality; codex; coding-agents; coverage; gemini-cli-extension; go; javascript; jev; mcdc; python; ruby; rust; security; test-coverage; testing; typesafe; typescript,MIT,"coverage, code-coverage, test-coverage, branch-coverage, mcdc, pytest, testing, security, code-quality, coding-agents, claude-code, codex, cli"
-modelinputprotocol,46025657,,,,,,,,,,,,
-chematic,46025650,,,,2026-11-29T14:14:09+00:00,,,,,,,,
-yellowcode,46025640,,,,2026-12-20T02:52:58+00:00,,,,,,,,
-sightradar,46025637,,,,2026-10-27T03:40:57+00:00,,,,,,,,
-tucana,46025631,,,,2026-11-21T18:31:19+00:00,,,,,,,,
-omni-ingest,46025626,,,,2026-11-26T13:31:53+00:00,,,,,,,,
-xrf-visualizer,46025621,,,,2026-11-26T15:17:13+00:00,,,,,,,,
-django-taggit-anywhere,46025619,,,,2026-11-13T07:23:04+00:00,,,,,,,,
+markdown-to-mrkdwn,46025661,,,,2026-12-31T08:51:53+00:00,2026-12-31T09:37:53+00:00,,,,,,,
+supercov-cli,46025660,5.4.3,"Free, open-source coverage for coding agents: line, branch and MC/DC per test, plus optional security and code quality",Development Status :: 5 - Production/Stable; Environment :: Console; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Rust; Topic :: Software Development :: Testing,2026-12-31T08:52:09+00:00,2026-12-31T09:37:53+00:00,https://github.com/supercorp-ai/supercov,v5.4.3,2,plugins/supercov/skills/supercov/SKILL.md,agent-skills; claude-code; code-coverage; code-quality; codex; coding-agents; coverage; gemini-cli-extension; go; javascript; jev; mcdc; python; ruby; rust; security; test-coverage; testing; typesafe; typescript,MIT,"coverage, code-coverage, test-coverage, branch-coverage, mcdc, pytest, testing, security, code-quality, coding-agents, claude-code, codex, cli"
+modelinputprotocol,46025657,,,,2026-12-31T08:51:50+00:00,2026-12-31T09:37:53+00:00,,,,,,,
+chematic,46025650,,,,2026-12-31T08:51:47+00:00,2026-12-31T09:37:53+00:00,,,,,,,
+yellowcode,46025640,,,,2026-12-31T08:52:43+00:00,2026-12-31T09:37:53+00:00,,,,,,,
+sightradar,46025637,,,,2026-12-21T05:02:45+00:00,2026-12-31T09:37:53+00:00,,,,,,,
+tucana,46025631,,,,2026-12-31T08:51:15+00:00,2026-12-31T09:37:53+00:00,,,,,,,
+omni-ingest,46025626,,,,2026-12-18T09:31:47+00:00,2026-12-31T09:37:53+00:00,,,,,,,
+xrf-visualizer,46025621,,,,2026-12-31T08:51:06+00:00,2026-12-31T09:37:53+00:00,,,,,,,
+django-taggit-anywhere,46025619,,,,2026-12-31T08:51:06+00:00,2026-12-31T09:37:53+00:00,,,,,,,
 docfence,46025609,,,,,,,,,,,,
 hexmeet-hjt,46025601,1.0.4.1,HexMeet-HJT MCP server for WorkBuddy: create and control Dorado video conferences,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Communications :: Conferencing; Topic :: Office/Business,2026-12-25T10:07:13+00:00,,,,,,,,"mcp, workbuddy, hexmeet, hjt, dorado, conference, videoconference, model-context-protocol"
 uag,46025594,,,,2026-12-20T02:23:23+00:00,,,,,,,,
