@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-ssage,46032194,,,,2026-10-01T19:11:00+00:00,,,,,,,,
-slideforge-studio,46032191,,,,2026-11-02T07:59:11+00:00,,,,,,,,
-notte-sdk,46032188,,,,2026-12-16T17:23:28+00:00,,,,,,,,
-notte-llm,46032187,,,,2026-12-16T17:23:27+00:00,,,,,,,,
-notte-core,46032186,,,,2026-12-16T17:23:26+00:00,,,,,,,,
-notte-browser,46032185,,,,2026-12-16T17:23:26+00:00,,,,,,,,
-notte,46032184,,,,2026-12-16T17:23:22+00:00,,,,,,,,
-vaillant-plus-cn-api,46032173,,,,2026-11-22T01:46:41+00:00,,,,,,,,
-icebrewer,46032172,,,,,,,,,,,,
-plugin-scanner,46032171,3.63.0,"Lint, verify, and gate plugin ecosystems for maintainers, CI, and publish workflows.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Security; Topic :: Software Development :: Quality Assurance,2026-12-23T22:28:46+00:00,,https://github.com/hashgraph-online/hol-guard,v3.63.0,17,docs/guard/SKILL.md,agent-security; ai-agent-security; ai-agents; ai-antivirus; ai-security; claude-code; cursor; devsecops; gemini-cli; mcp; mcp-security; openclaw; opencode; prompt-injection; runtime-security; secrets-detection; security; security-scanner; supply-chain-security; vulnify,Apache-2.0,"cli, mcp security, plugin scanner, plugin security"
+ssage,46032194,,,,2026-12-31T11:00:01+00:00,2026-12-31T11:22:43+00:00,,,,,,,
+slideforge-studio,46032191,,,,2026-12-31T10:59:55+00:00,2026-12-31T11:22:43+00:00,,,,,,,
+notte-sdk,46032188,,,,2026-12-31T10:59:40+00:00,2026-12-31T11:22:43+00:00,,,,,,,
+notte-llm,46032187,,,,2026-12-31T10:59:39+00:00,2026-12-31T11:22:43+00:00,,,,,,,
+notte-core,46032186,,,,2026-12-31T10:59:38+00:00,2026-12-31T11:22:43+00:00,,,,,,,
+notte-browser,46032185,,,,2026-12-31T10:59:38+00:00,2026-12-31T11:22:43+00:00,,,,,,,
+notte,46032184,,,,2026-12-31T10:59:37+00:00,2026-12-31T11:22:43+00:00,,,,,,,
+vaillant-plus-cn-api,46032173,,,,2026-12-31T10:59:25+00:00,2026-12-31T11:22:43+00:00,,,,,,,
+icebrewer,46032172,0.5.0,Local visual pipeline editor and Apache Iceberg runner,Development Status :: 3 - Alpha; Environment :: Console; Environment :: Web Environment; Intended Audience :: Developers; Intended Audience :: Information Technology; Operating System :: MacOS :: MacOS X; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Database,2026-12-31T10:59:24+00:00,2026-12-31T11:22:43+00:00,https://github.com/DE-Dobby/Icebrewer,v0.5.0,0,,apache-iceberg; data-engineering; data-pipeline; datafusion; elt; etl; pyiceberg; yaml,Apache-2.0,"apache-iceberg, data-pipeline, etl, elt, datafusion, pyiceberg, data-engineering, yaml"
+plugin-scanner,46032171,3.63.0,"Lint, verify, and gate plugin ecosystems for maintainers, CI, and publish workflows.",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: Apache Software License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Security; Topic :: Software Development :: Quality Assurance,2026-12-23T22:28:46+00:00,2026-12-31T11:22:43+00:00,https://github.com/hashgraph-online/hol-guard,v3.63.0,17,docs/guard/SKILL.md,agent-security; ai-agent-security; ai-agents; ai-antivirus; ai-security; claude-code; cursor; devsecops; gemini-cli; mcp; mcp-security; openclaw; opencode; prompt-injection; runtime-security; secrets-detection; security; security-scanner; supply-chain-security; vulnify,Apache-2.0,"cli, mcp security, plugin scanner, plugin security"
 sarj-standards,46032164,,,,2026-12-31T02:17:56+00:00,,,,,,,,
 code-standards,46032163,,,,2026-12-31T02:17:55+00:00,,,,,,,,
 stl-driver,46032162,,,,2026-12-31T05:12:16+00:00,,,,,,,,
