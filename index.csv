@@ -193171,16 +193171,16 @@ stack-lang-engine,41484097,,,,2026-09-26T10:57:27+00:00,2027-01-01T06:37:58+00:0
 parrant,41484094,,,,2026-09-26T10:57:16+00:00,2027-01-01T06:37:58+00:00,,,,,,,
 amakaflow-fitfiletool,41484072,,,,2026-09-26T10:55:56+00:00,2027-01-01T06:37:58+00:00,,,,,,,
 shapg2p,41484042,,,,2026-09-26T10:54:18+00:00,2027-01-01T06:37:58+00:00,,,,,,,
-pydonglora,41484036,,,,,,,,,,,,
-oneapii,41484033,,,,,,,,,,,,
-appmem,41484025,,,,,,,,,,,,
-openscad-lalr-parser,41484022,,,,,,,,,,,,
-openscad-parser,41484016,,,,,,,,,,,,
-medgaze,41484001,,,,,,,,,,,,
-aitmeral-enhancer,41483822,,,,,,,,,,,,
-linguistics-evolution-simulator,41483804,,,,,,,,,,,,
-mcp-gemini-google-search,41483746,,,,,,,,,,,,
-stdplus-ext,41483520,,,,,,,,,,,,
+pydonglora,41484036,,,,2026-09-26T10:54:06+00:00,2027-01-01T06:52:52+00:00,,,,,,,
+oneapii,41484033,,,,2026-09-26T10:53:19+00:00,2027-01-01T06:52:52+00:00,,,,,,,
+appmem,41484025,0.2.0,"Live terminal view of RAM and swap usage per application, not per process",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: System Administrators; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: System :: Monitoring,2026-09-26T10:53:01+00:00,2027-01-01T06:52:52+00:00,https://github.com/DamianPala/appmem,0.2.0,1,skills/appmem/SKILL.md,,MIT,"ram, swap, memory, cgroup, systemd, tui, monitoring, linux"
+openscad-lalr-parser,41484022,2.1.0,"A fast LALR(1) parser for the OpenSCAD language with AST generation, powered by Lark.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Manufacturing; Operating System :: MacOS :: MacOS X; Operating System :: Microsoft :: Windows; Operating System :: POSIX; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Artistic Software; Topic :: Multimedia :: Graphics :: 3D Modeling; Topic :: Multimedia :: Graphics :: 3D Rendering; Topic :: Software Development :: Libraries; Topic :: Software Development :: Libraries :: Python Modules,2026-09-26T10:52:48+00:00,2027-01-01T06:52:52+00:00,https://github.com/BelfrySCAD/openscad_lalr_parser,v2.1.0,0,,,MIT,"openscad, openscad parser, parser, lalr"
+openscad-parser,41484016,3.1.0,"A PEG parser to read OpenSCAD language source code, with optional AST tree generation.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Manufacturing; Operating System :: MacOS :: MacOS X; Operating System :: Microsoft :: Windows; Operating System :: POSIX; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Artistic Software; Topic :: Multimedia :: Graphics :: 3D Modeling; Topic :: Multimedia :: Graphics :: 3D Rendering; Topic :: Software Development :: Libraries; Topic :: Software Development :: Libraries :: Python Modules,2026-09-26T10:52:41+00:00,2027-01-01T06:52:52+00:00,https://github.com/belfryscad/openscad_parser,v3.1.0,1,.claude/skills/review-code/SKILL.md,openscad; openscad-lang; openscad-language; openscad-language-support,MIT,"openscad, openscad parser, parser"
+medgaze,41484001,,,,,2027-01-01T06:52:52+00:00,,,,,,,
+aitmeral-enhancer,41483822,2.0.2,"AITMERAL v2 — AI Video/Image Enhancer, Upscaler & RAW Lossless Converter (mmagic + Real-ESRGAN + ffmpeg)",Environment :: Console; Environment :: Web Environment; Operating System :: MacOS :: MacOS X; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: Multimedia :: Video :: Conversion; Topic :: Scientific/Engineering :: Artificial Intelligence,2026-09-26T10:43:21+00:00,2027-01-01T06:52:52+00:00,,,,,,,"video, upscaler, enhancer, ffmpeg, hdr, sdr, lossless, raw, yt-dlp, tui, textual, web-ui, ai, mmagic, real-esrgan, super-resolution, image-enhancement"
+linguistics-evolution-simulator,41483804,,,,2026-09-26T10:42:55+00:00,2027-01-01T06:52:52+00:00,,,,,,,
+mcp-gemini-google-search,41483746,,,,2026-09-26T10:36:43+00:00,2027-01-01T06:52:52+00:00,,,,,,,
+stdplus-ext,41483520,,,,2026-09-26T10:29:43+00:00,2027-01-01T06:52:52+00:00,,,,,,,
 pyfixit-cli,41483490,,,,,,,,,,,,
 detangle,41483453,,,,,,,,,,,,
 gtx-broker,41483318,,,,,,,,,,,,
