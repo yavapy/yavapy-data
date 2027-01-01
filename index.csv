@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-langfun,46078527,,,,2024-07-23T03:35:18+00:00,,,,,,,,
-argocd-mcp,46078524,,,,,,,,,,,,
-fibernet,46078521,,,,,,,,,,,,
-lemonaid-inbox,46078516,,,,2026-12-21T07:07:01+00:00,,,,,,,,
-c4studio,46078515,,,,2026-11-09T04:05:13+00:00,,,,,,,,
-semframe,46078510,,,,2026-12-28T20:21:14+00:00,,,,,,,,
-decpy,46078509,,,,,,,,,,,,
-aimpg,46078506,0.7.1,Real-world energy per solved task for AI coding agents,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: Software Development,2026-11-08T10:40:14+00:00,,https://github.com/kumarganduri/aimpg,v0.7.1,0,,ai-coding; benchmark; claude-code; codex; developer-tools; green-software; llm,MIT,"ai, carbon, claude-code, energy, llm, sustainability"
-bakefile,46078503,,,,2026-12-22T08:01:38+00:00,,,,,,,,
-comicat,46078500,,,,,,,,,,,,
+langfun,46078527,,,,2024-07-23T03:35:18+00:00,2027-01-01T08:37:39+00:00,,,,,,,
+argocd-mcp,46078524,,,,2027-01-01T08:03:25+00:00,2027-01-01T08:37:39+00:00,,,,,,,
+fibernet,46078521,,,,2027-01-01T08:03:16+00:00,2027-01-01T08:37:39+00:00,,,,,,,
+lemonaid-inbox,46078516,,,,2027-01-01T08:02:58+00:00,2027-01-01T08:37:39+00:00,,,,,,,
+c4studio,46078515,,,,2027-01-01T08:02:57+00:00,2027-01-01T08:37:39+00:00,,,,,,,
+semframe,46078510,,,,2027-01-01T08:02:08+00:00,2027-01-01T08:37:39+00:00,,,,,,,
+decpy,46078509,,,,2027-01-01T08:33:06+00:00,2027-01-01T08:37:39+00:00,,,,,,,
+aimpg,46078506,0.17.1,Miles per gallon for AI coding: what each change cost that shipped and lasted,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: Software Development,2027-01-01T08:02:00+00:00,2027-01-01T08:37:39+00:00,https://github.com/kumarganduri/aimpg,v0.17.1,0,,ai-attribution; ai-coding; benchmark; claude-code; cli; codex; cost-tracking; cursor; developer-tools; git; green-software; llm,MIT,"ai, carbon, claude-code, energy, llm, sustainability"
+bakefile,46078503,,,,2027-01-01T08:01:57+00:00,2027-01-01T08:37:39+00:00,,,,,,,
+comicat,46078500,,,,2027-01-01T08:01:47+00:00,2027-01-01T08:37:39+00:00,,,,,,,
 tradeiq-lab-pro,46078497,,,,,,,,,,,,
 agent-bridge-mcp,46078495,,,,,,,,,,,,
 xy-forever,46078483,0.3.0,"Boot your Open-XY build once on an OP-XY running XY Forever: xyf stock-os, xyf dev, xyf logs, xyf settings",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: Multimedia :: Sound/Audio,2026-12-23T10:31:57+00:00,,https://github.com/trappar/xy-forever,v0.3.0,0,,dual-boot; firmware; op-xy; open-xy; teenage-engineering; web-serial,MIT,"op-xy, open-xy, teenage engineering, xy-forever"
