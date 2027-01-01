@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-mail-proof-mcp,46083653,,,,,,,,,,,,
-infinovae,46083650,,,,,,,,,,,,
-lium-io,46083645,,,,,,,,,,,,
-rapidoc,46083642,,,,2026-11-16T21:50:38+00:00,,,,,,,,
-tanod,46083639,,,,2026-12-04T11:54:37+00:00,,,,,,,,
-django-csv-preflight,46083638,,,,,,,,,,,,
-rtljet,46083633,,,,,,,,,,,,
-symphony-forge,46083630,,,,,,,,,,,,
-chimera-morph,46083625,,,,,,,,,,,,
-aiovodafone,46083622,,,,2026-11-22T20:52:44+00:00,,,,,,,,
+mail-proof-mcp,46083653,,,,2027-01-01T11:04:14+00:00,2027-01-01T11:37:39+00:00,,,,,,,
+infinovae,46083650,,,,2027-01-01T11:04:12+00:00,2027-01-01T11:37:39+00:00,,,,,,,
+lium-io,46083645,0.60.0,"Rent NVIDIA GPU pods per second from Lium (lium.io), the GPU marketplace (B300, B200, H200, H100, RTX PRO 6000, RTX 5090 and more). CLI and Python SDK to launch, manage and scale GPU pods.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Science/Research; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: Software Development :: Libraries :: Python Modules; Topic :: System :: Distributed Computing,2027-01-01T11:04:06+00:00,2027-01-01T11:37:39+00:00,https://github.com/Datura-ai/lium-skill,,,,agent-skills; ai-agents; claude-code; cloud-gpu; cloud-gpus; codex; cursor; gpu; gpu-rental; llms-txt,MIT,"agent-skills, ai-agents, ai-infrastructure, b200, b300, cli, cloud-compute, cloud-gpu, decentralized-compute, deep-learning, gpu, gpu-cloud, gpu-marketplace, gpu-rental, h100, h200, machine-learning, rtx-4090, rtx-5090, rtx-pro-6000, sdk"
+rapidoc,46083642,,,,2027-01-01T11:03:50+00:00,2027-01-01T11:37:39+00:00,,,,,,,
+tanod,46083639,,,,2027-01-01T11:03:27+00:00,2027-01-01T11:37:39+00:00,,,,,,,
+django-csv-preflight,46083638,0.2.0,"Validate CSV columns, required values and unique keys before import.",Environment :: Console; Framework :: Django; Intended Audience :: Developers; Programming Language :: Python :: 3,2027-01-01T11:03:26+00:00,2027-01-01T11:37:39+00:00,https://github.com/ramazon07-cmd/django-csv-preflight,v0.2.0,0,,cli; csv; csv-import; django; python; validation,MIT,"csv, django, import, validation"
+rtljet,46083633,,,,2027-01-01T11:03:21+00:00,2027-01-01T11:37:39+00:00,,,,,,,
+symphony-forge,46083630,,,,2027-01-01T11:03:18+00:00,2027-01-01T11:37:39+00:00,,,,,,,
+chimera-morph,46083625,1.2.0,"Control the Chimera VPN app from Python: on, off, status and logs",Development Status :: 4 - Beta; Environment :: Console; Operating System :: MacOS :: MacOS X; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Topic :: System :: Networking; Typing :: Typed,2027-01-01T11:03:05+00:00,2027-01-01T11:37:39+00:00,https://github.com/claytonralph/Chimera-Morph-Andromeda-1.0,v1.2.0,0,,amneziawg3; amneziawgubuntu; linux; post-quantum; post-quantum-algorithms; post-quantum-encryption; post-quantum-security; post-quantum-signature; vpn; vpn-client; vpn-server; vpn-service; windows; windows-11; wireguard,Apache-2.0,"amneziawg, censorship-circumvention, chimera, networking, post-quantum, privacy, vpn, wireguard"
+aiovodafone,46083622,,,,2027-01-01T11:03:01+00:00,2027-01-01T11:37:39+00:00,,,,,,,
 axon-sandbox,46083619,,,,2027-01-01T09:03:50+00:00,,,,,,,,
 xdgpspconf,46083616,,,,,,,,,,,,
 sqlmesh-mcp,46083613,,,,2026-10-19T11:50:25+00:00,,,,,,,,
