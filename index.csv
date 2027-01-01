@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-ampio-mqtt,46085302,,,,2026-11-05T12:07:24+00:00,,,,,,,,
-kimi-bridge,46085299,,,,,,,,,,,,
-gofish-graphics,46085296,,,,,,,,,,,,
-ai-crawler-audit,46085293,,,,,,,,,,,,
-mikey-pro-ruff-config,46085290,,,,2026-11-06T04:27:50+00:00,,,,,,,,
-mcp-http-probe,46085285,,,,,,,,,,,,
-c2cgeoportal-admin,46085280,,,,2026-12-07T08:22:51+00:00,,,,,,,,
-c2cgeoportal-geoportal,46085278,,,,2026-12-07T08:22:49+00:00,,,,,,,,
-c2cgeoportal-commons,46085276,,,,2026-12-26T20:58:05+00:00,,,,,,,,
-ascendrsi,46085274,,,,2026-12-29T01:43:30+00:00,,,,,,,,
+ampio-mqtt,46085302,,,,2027-01-01T12:05:10+00:00,2027-01-01T12:37:35+00:00,,,,,,,
+kimi-bridge,46085299,1.6.0,"Control a local Kimi Code agent from Feishu, QQ, Telegram, or WeChat",Development Status :: 3 - Alpha; Environment :: Console; Framework :: AsyncIO; Intended Audience :: Developers; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Communications :: Chat; Topic :: Software Development :: User Interfaces,2027-01-01T12:04:23+00:00,2027-01-01T12:37:35+00:00,https://github.com/Mtrya/kimi-bridge,v1.6.0,1,.agents/skills/doc-writing/SKILL.md,,MIT,"agent, chatbot, feishu, kimi-code, qq, telegram, wechat"
+gofish-graphics,46085296,,,,2025-11-15T21:37:03+00:00,2027-01-01T12:37:35+00:00,,,,,,,
+ai-crawler-audit,46085293,0.1.1,"Zero-dependency CLI and GitHub Action to audit robots.txt AI-crawler access (GPTBot, ClaudeBot, PerplexityBot), validate /llms.txt (llmstxt.org), and measure HTML-to-Markdown token bloat",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Internet :: WWW/HTTP; Topic :: Software Development :: Quality Assurance; Topic :: Utilities,2027-01-01T12:04:08+00:00,2027-01-01T12:37:35+00:00,https://github.com/everlasting-data-labs/ai-crawler-check,v0.1.1,0,,aeo; ai-crawlers; geo; llms-txt; python-cli; robots-txt; sarif; seo,MIT,"llms-txt, robots-txt, ai-crawlers, gptbot, claudebot, perplexitybot, seo, geo, aeo, cli, sarif"
+mikey-pro-ruff-config,46085290,,,,2027-01-01T12:04:06+00:00,2027-01-01T12:37:35+00:00,,,,,,,
+mcp-http-probe,46085285,0.1.1,"Zero-dependency CLI and GitHub Action to probe MCP Streamable HTTP (/mcp) endpoints, lint tool JSON Schemas (Draft 2020-12), measure latency, and emit SARIF 2.1.0 or mcp.json snippets",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Software Development :: Quality Assurance; Topic :: Software Development :: Testing; Topic :: Utilities,2027-01-01T12:03:57+00:00,2027-01-01T12:37:35+00:00,https://github.com/everlasting-data-labs/mcp-http-probe,v0.1.1,0,,developer-tools; json-rpc; mcp; model-context-protocol; python-cli; sarif; streamable-http,MIT,"mcp, model-context-protocol, streamable-http, json-rpc, json-schema, cli, linter, testing, sarif, ai-agents"
+c2cgeoportal-admin,46085280,,,,2026-12-30T20:27:00+00:00,2027-01-01T12:37:35+00:00,,,,,,,
+c2cgeoportal-geoportal,46085278,,,,2026-12-30T20:26:56+00:00,2027-01-01T12:37:35+00:00,,,,,,,
+c2cgeoportal-commons,46085276,,,,2026-12-30T20:26:53+00:00,2027-01-01T12:37:35+00:00,,,,,,,
+ascendrsi,46085274,,,,2027-01-01T12:23:40+00:00,2027-01-01T12:37:35+00:00,,,,,,,
 policyengine-uk,46085271,,,,2027-01-01T05:01:24+00:00,,,,,,,,
 carbatpy,46085268,,,,,,,,,,,,
 mantissa-gru,46085265,,,,,,,,,,,,
