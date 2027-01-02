@@ -78100,26 +78100,26 @@ hadal-flow,45047454,,,,,,,,,,,,
 plumbgate,45047423,,,,,,,,,,,,
 bytx,45047411,,,,,,,,,,,,
 govapi-client,45047386,,,,,,,,,,,,
-ontoreview,45047366,,,,2026-11-26T02:53:04+00:00,,,,,,,,
-worldloom,45047357,,,,,,,,,,,,
-transistorsoft-loganalyzer,45047354,,,,,,,,,,,,
-pyvisa-rs,45047336,,,,,,,,,,,,
-sdkgen-client,45047219,,,,,,,,,,,,
-pxr-vt-dev,45047213,,,,,,,,,,,,
-pxr-vt,45047198,,,,,,,,,,,,
-lib2opds,45047191,,,,,,,,,,,,
-smdb-logger,45047094,,,,,,,,,,,,
-pvbess,45047031,,,,,,,,,,,,
-kuzychat,45047028,0.8.18,JSON-first XMPP chat client for Kuzys agents.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Utilities,2026-11-16T16:02:09+00:00,,https://gitlab.com/kuzys/kuzychat,,,,,,"kuzys, chat, xmpp, agents"
-bigbrain-memory,45047010,,,,2026-11-20T19:55:52+00:00,,,,,,,,
-kuzymail,45046963,1.4.1,JSON-first mail client and watch daemon for Kuzys.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Utilities,2026-11-14T15:15:16+00:00,,https://gitlab.com/kuzys/kuzymail,,,,,,"kuzys, mail, imap, smtp, agents"
-agentcabin,45046937,,,,2026-11-17T22:26:44+00:00,,,,,,,,
-rodecaster-mcp,45046919,,,,2026-12-07T13:03:33+00:00,,,,,,,,
-calculatessqft,45046814,,,,,,,,,,,,
-pxr-work-dev,45046800,,,,,,,,,,,,
-clpip,45046796,,,,,,,,,,,,
-pxr-work,45046785,,,,,,,,,,,,
-pyo3-partition-tree,45046774,,,,,,,,,,,,
+ontoreview,45047366,,,,2026-12-13T18:36:23+00:00,2027-01-02T17:38:00+00:00,,,,,,,
+worldloom,45047357,,,,2026-12-13T18:36:14+00:00,2027-01-02T17:38:00+00:00,,,,,,,
+transistorsoft-loganalyzer,45047354,0.1.7,Triage Background Geolocation SDK logs: parse an iOS or Android capture into a redacted digest and an interactive map,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Scientific/Engineering :: GIS; Topic :: Software Development :: Debuggers,2026-12-13T18:36:11+00:00,2027-01-02T17:38:00+00:00,https://github.com/transistorsoft/react-native-background-geolocation,,,,background; background-geolocation; background-location; location-tracking; react-native,MIT,"background-geolocation, diagnostics, gps, logs, triage"
+pyvisa-rs,45047336,,,,2026-12-13T18:35:26+00:00,2027-01-02T17:38:00+00:00,,,,,,,
+sdkgen-client,45047219,,,,2026-12-13T18:31:50+00:00,2027-01-02T17:38:00+00:00,,,,,,,
+pxr-vt-dev,45047213,,,,2026-12-13T18:31:40+00:00,2027-01-02T17:38:00+00:00,,,,,,,
+pxr-vt,45047198,,,,2026-12-13T18:31:24+00:00,2027-01-02T17:38:00+00:00,,,,,,,
+lib2opds,45047191,0.6.0,Static OPDS catalog generator powered by Python,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Information Technology; Intended Audience :: System Administrators; Operating System :: POSIX :: Linux; Programming Language :: Python; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12,2026-12-13T18:31:20+00:00,2027-01-02T17:38:00+00:00,https://codeberg.org/oxdef/lib2opds,,,,,,"ebook, epub, opds"
+smdb-logger,45047094,,,,2026-12-13T18:30:17+00:00,2027-01-02T17:38:00+00:00,,,,,,,
+pvbess,45047031,,,,2026-12-13T18:28:54+00:00,2027-01-02T17:38:00+00:00,,,,,,,
+kuzychat,45047028,0.9.0,JSON-first XMPP chat client for Kuzys agents.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Utilities,2026-12-13T18:28:33+00:00,2027-01-02T17:38:00+00:00,https://gitlab.com/kuzys/kuzychat,,,,,,"kuzys, chat, xmpp, agents"
+bigbrain-memory,45047010,,,,2026-12-13T18:27:51+00:00,2027-01-02T17:38:00+00:00,,,,,,,
+kuzymail,45046963,1.5.0,JSON-first mail client and watch daemon for Kuzys.,Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Utilities,2026-12-13T18:26:36+00:00,2027-01-02T17:38:00+00:00,https://gitlab.com/kuzys/kuzymail,,,,,,"kuzys, mail, imap, smtp, agents"
+agentcabin,45046937,,,,2026-12-13T18:26:03+00:00,2027-01-02T17:38:00+00:00,,,,,,,
+rodecaster-mcp,45046919,,,,2026-12-13T18:25:51+00:00,2027-01-02T17:38:00+00:00,,,,,,,
+calculatessqft,45046814,,,,2026-12-13T18:24:57+00:00,2027-01-02T17:38:00+00:00,,,,,,,
+pxr-work-dev,45046800,,,,2026-12-13T18:24:11+00:00,2027-01-02T17:38:00+00:00,,,,,,,
+clpip,45046796,0.1.2,"JWT security: negative test battery for verifiers, honeytokens and hygiene inspection.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Information Technology; Natural Language :: English; Programming Language :: Python :: 3; Topic :: Security; Topic :: Software Development :: Testing,2026-12-13T18:24:07+00:00,2027-01-02T17:38:00+00:00,https://github.com/JulianRodriguezETH/clpip,v0.1.2,0,,,MIT,"jwt, security, jws, testing, honeytoken, cybersecurity, defense"
+pxr-work,45046785,,,,2026-12-13T18:23:59+00:00,2027-01-02T17:38:00+00:00,,,,,,,
+pyo3-partition-tree,45046774,,,,2026-12-13T18:23:54+00:00,2027-01-02T17:38:00+00:00,,,,,,,
 presidio-hardened-x402,45046725,,,,2026-12-13T18:23:38+00:00,2027-01-02T17:22:43+00:00,,,,,,,
 cngpu,45046608,0.1.0,"Zero-dependency CLI & agent toolkit (cngpu-kit) for Chinese domestic AI GPUs — capability index, calibrated errata selftest/fix, and performance regression guards.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Science/Research; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Scientific/Engineering :: Artificial Intelligence; Topic :: System :: Hardware,2026-12-13T18:22:03+00:00,2027-01-02T17:22:43+00:00,https://github.com/cngpu/cngpu-kit,v0.1.0,1,SKILL.md,,NOASSERTION,"gpu, cngpu, domestic-gpu, musa, ascend, dcu, ppu, vllm, llm, cli"
 fmind,45046590,4.0.2,"Read Médéric Hurier's portfolio and daily tech news from the terminal, or bridge its MCP server over stdio.",Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.15; Topic :: Utilities,2026-12-13T18:20:59+00:00,2026-12-13T18:37:35+00:00,https://github.com/fmind/cli,v4.0.2,1,.agents/skills/release/SKILL.md,cli; mcp; portfolio; python; rich; typer,MIT,"portfolio, cli, fmind, resume, articles, news, mcp"
