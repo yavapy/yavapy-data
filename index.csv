@@ -196754,16 +196754,16 @@ foglock,41426347,0.1.0,"Encrypt passwords and other secrets in config files: Fer
 horustrace,41426242,0.6.0,Policy-as-code security analysis for AI agents,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Information Technology; License :: OSI Approved :: Apache Software License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Topic :: Security,2026-09-24T20:15:19+00:00,2027-01-02T18:12:24+00:00,https://github.com/psandhir/horustrace,v0.6.0,0,,adk; adk-google; agent-security; agent-security-benchmark; agent-security-eval; agent-security-optimization; agent-security-red-teaming; agent-security-scanner; agent-security-tools; agentic-ai; ai-security; cloud-security; devsecops; policy-as-code; policy-engine; security-scanner; static-analysis,Apache-2.0,"ai-security, agents, mcp, openai, google-adk, pydantic-ai, fast-agent, gcp, security, static-analysis"
 vfs-federation-studio,41426177,,,,2026-09-24T20:11:57+00:00,2027-01-02T18:12:24+00:00,,,,,,,
 tensorcode,41426125,,,,2026-09-24T20:10:36+00:00,2027-01-02T18:12:24+00:00,,,,,,,
-fairscape-cli,41426123,,,,,,,,,,,,
-argox,41426113,,,,,,,,,,,,
-recovery-lab-math,41426110,,,,,,,,,,,,
-pulse-viewers,41426096,,,,,,,,,,,,
-chroniclelabs,41426011,,,,,,,,,,,,
-commit-rewriter,41426006,,,,,,,,,,,,
-cgreet,41425802,,,,,,,,,,,,
-mne-denoise,41425790,,,,,,,,,,,,
-sgpg,41425713,,,,,,,,,,,,
-costperdecade-cli,41425632,,,,,,,,,,,,
+fairscape-cli,41426123,1.2.11,A utility for packaging objects and validating metadata for FAIRSCAPE,Development Status :: 5 - Production/Stable; Environment :: Console; Framework :: Pydantic :: 2; Intended Audience :: Developers; Intended Audience :: Science/Research; Operating System :: OS Independent; Programming Language :: Python; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.8; Programming Language :: Python :: 3.9; Topic :: File Formats :: JSON; Topic :: Scientific/Engineering :: Bio-Informatics; Topic :: Software Development :: Build Tools; Topic :: Software Development :: Libraries :: Python Modules,2026-09-24T20:10:35+00:00,2027-01-02T18:22:48+00:00,https://github.com/fairscape/fairscape-cli,,,,,Apache-2.0,"fairscape, reproducibility, FAIR, B2AI, CLI, RO-Crate"
+argox,41426113,,,,2026-09-24T20:10:23+00:00,2027-01-02T18:22:48+00:00,,,,,,,
+recovery-lab-math,41426110,1.0.0,"Home recovery purchase vs gym drop-in, in the terminal: true heater draw, per-session supplies, amortized hardware, and the break-even frequency",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Scientific/Engineering; Topic :: Utilities,2026-09-24T20:10:17+00:00,2027-01-02T18:22:48+00:00,https://github.com/scrapertweeter3-prog/recovery-lab-math,,,,,MIT,"sauna, cold-plunge, recovery, biohacking, cost-per-session, break-even, longevity, cli"
+pulse-viewers,41426096,,,,2026-09-24T20:09:58+00:00,2027-01-02T18:22:48+00:00,,,,,,,
+chroniclelabs,41426011,,,,2026-09-24T20:07:57+00:00,2027-01-02T18:22:48+00:00,,,,,,,
+commit-rewriter,41426006,,,,2026-09-24T20:07:55+00:00,2027-01-02T18:22:48+00:00,,,,,,,
+cgreet,41425802,,,,2026-09-24T20:01:50+00:00,2027-01-02T18:22:48+00:00,,,,,,,
+mne-denoise,41425790,,,,2026-09-24T20:01:35+00:00,2027-01-02T18:22:48+00:00,,,,,,,
+sgpg,41425713,,,,2026-09-24T19:59:50+00:00,2027-01-02T18:22:48+00:00,,,,,,,
+costperdecade-cli,41425632,1.0.0,"Buy-it-for-life math in the terminal: cost per decade, cost per use, break-even year and a durable-vs-cheap verdict",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Intended Audience :: End Users/Desktop; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Office/Business :: Financial; Topic :: Utilities,2026-09-24T19:57:42+00:00,2027-01-02T18:22:48+00:00,https://github.com/scrapertweeter3-prog/cost-per-decade,,,,,MIT,"buy-it-for-life, cost-per-decade, bifl, frugal, cli, personal-finance, comparison"
 pulse-beacon,41425596,,,,,,,,,,,,
 morphosml,41425594,,,,,,,,,,,,
 pulse-data,41425582,,,,,,,,,,,,
