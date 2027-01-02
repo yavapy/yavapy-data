@@ -78042,27 +78042,27 @@ boxframe,45025601,,,,2026-11-12T16:00:51+00:00,,,,,,,,
 dynamic-dual-model,45025586,,,,,,,,,,,,
 songs,45025562,,,,,,,,,,,,
 axtbot-plugin-help,45025549,,,,,,,,,,,,
-mujoco-robot-kit,45025533,,,,,,,,,,,,
-freeall,45025516,,,,,,,,,,,,
-unitrack,45025473,,,,,,,,,,,,
-vyrin-code,45025458,,,,2026-12-12T18:07:34+00:00,,,,,,,,
+mujoco-robot-kit,45025533,,,,2026-12-13T08:08:43+00:00,2027-01-02T06:52:54+00:00,,,,,,,
+freeall,45025516,0.1.0,"Agent-first collector for the world's high-value free offers: one-time credits, daily check-ins and evergreen free tiers.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13,2026-12-13T08:08:37+00:00,2027-01-02T06:52:54+00:00,https://github.com/gjx55067hhh/FreeAll,v0.1.0,1,skills/freeall/SKILL.md,agent; ai; automation; cli; credits; developer-tools; free-tier; llm; mcp; python,MIT,"agent, automation, check-in, credits, free-tier, mcp"
+unitrack,45025473,,,,2026-12-13T08:06:53+00:00,2027-01-02T06:52:54+00:00,,,,,,,
+vyrin-code,45025458,,,,2026-12-13T08:06:34+00:00,2027-01-02T06:52:54+00:00,,,,,,,
 cliany-site,45025449,0.16.400,Turn browser workflows into reusable site-specific CLI commands.,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: Internet :: WWW/HTTP :: Browsers; Topic :: Software Development :: Libraries :: Python Modules,2026-12-13T08:06:19+00:00,2026-12-13T08:37:40+00:00,https://github.com/pearjelly/cliany.site,v0.16.400,3,SKILL.md,accessibility-tree; axtree; browser-automation; chrome-cdp; cli; code-generation; devtools; llm; python; workflow-automation,MIT,"automation, browser, cdp, cli, llm, workflow"
-audiolabtools,45025408,,,,2026-11-23T12:26:46+00:00,,,,,,,,
-fable-library,45025343,,,,2026-11-20T20:49:02+00:00,,,,,,,,
-agentbrakes,45025304,,,,,,,,,,,,
-hugesitemap,45025296,,,,,,,,,,,,
-heocr-models-modern,45025295,,,,,,,,,,,,
-heocr-models-print,45025286,,,,,,,,,,,,
-heocr-models-pointed,45025285,,,,,,,,,,,,
-pg-lock-tracer,45025190,,,,2026-11-09T19:28:12+00:00,,,,,,,,
-dsup,45025166,0.2.1,"Docker container supervisor in your terminal — local or over SSH, agentless",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: System Administrators; Operating System :: MacOS; Operating System :: POSIX; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: System :: Monitoring; Topic :: System :: Systems Administration,2026-12-09T11:13:45+00:00,,https://github.com/ainayves/docker-tui,v0.2.1,0,,,MIT,"containers, docker, monitoring, terminal, tui"
-hachure-ai,45025103,,,,,,,,,,,,
-fxcss,45025036,0.26.0,"Live-reload, inspect and screenshot-test Firefox userChrome.css themes",Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Topic :: Software Development :: Testing,2026-11-10T14:15:08+00:00,,https://github.com/AdamXweb/fxcss,v0.26.0,0,,css; firefox; firefoxcss; marionette; testing; theme; userchrome; visual-regression,MIT,"firefox, userchrome, css, theme, firefoxcss, testing"
-hachure-lattice-mt,45025033,,,,,,,,,,,,
-astraos-guard,45025013,,,,,,,,,,,,
-semkernels,45025007,,,,,,,,,,,,
-stls-identity,45024993,,,,2026-11-11T17:04:53+00:00,,,,,,,,
-schemashim,45024990,,,,,,,,,,,,
+audiolabtools,45025408,,,,2026-12-13T08:05:43+00:00,2027-01-02T06:52:54+00:00,,,,,,,
+fable-library,45025343,,,,2026-11-20T20:49:02+00:00,2027-01-02T06:52:54+00:00,,,,,,,
+agentbrakes,45025304,,,,2026-12-13T08:02:47+00:00,2027-01-02T06:52:54+00:00,,,,,,,
+hugesitemap,45025296,2.4.7,Generate sitemap.xml (sitemaps.org 0.9) by scanning a site's content directories,Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Typing :: Typed,2026-12-13T08:02:40+00:00,2027-01-02T06:52:54+00:00,https://github.com/bitranox/hugesitemap,v2.4.7,0,,cli; gitignore; gzip; pypi; python; seo; sitemap; sitemap-generator; sitemap-xml; xml,MIT,"cli, lxml, rich-click, seo, sitemap, sitemap.xml"
+heocr-models-modern,45025295,,,,2026-12-13T08:02:38+00:00,2027-01-02T06:52:54+00:00,,,,,,,
+heocr-models-print,45025286,,,,2026-12-13T08:02:34+00:00,2027-01-02T06:52:54+00:00,,,,,,,
+heocr-models-pointed,45025285,,,,2026-12-13T08:02:33+00:00,2027-01-02T06:52:54+00:00,,,,,,,
+pg-lock-tracer,45025190,,,,2026-12-13T08:01:03+00:00,2027-01-02T06:52:54+00:00,,,,,,,
+dsup,45025166,0.3.1,"A quick look at the Docker containers on your VPS: one local command over SSH, nothing to install on the server",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: System Administrators; Operating System :: MacOS; Operating System :: POSIX; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: System :: Monitoring; Topic :: System :: Systems Administration,2026-12-13T07:59:18+00:00,2027-01-02T06:52:54+00:00,https://github.com/ainayves/docker-tui,v0.3.1,0,,,MIT,"containers, docker, monitoring, terminal, tui"
+hachure-ai,45025103,,,,2026-12-13T07:56:10+00:00,2027-01-02T06:52:54+00:00,,,,,,,
+fxcss,45025036,0.29.0,"Try, install, live-reload and test Firefox userChrome.css themes",Environment :: Console; Intended Audience :: Developers; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.9; Topic :: Software Development :: Testing,2026-12-13T07:54:08+00:00,2027-01-02T06:52:54+00:00,https://github.com/AdamXweb/fxcss,v0.29.0,0,,css; firefox; firefoxcss; marionette; testing; theme; userchrome; visual-regression,MIT,"firefox, userchrome, css, theme, firefoxcss, testing"
+hachure-lattice-mt,45025033,,,,2026-12-13T07:53:40+00:00,2027-01-02T06:52:54+00:00,,,,,,,
+astraos-guard,45025013,0.6.1,"Zero-dependency local AI Agent, MCP, DLP, AntiFraud Scam, File & Post-Quantum TLS security CLI by Nebjet (Win/Mac/Linux — no Docker)",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Information Technology; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.9; Topic :: Security; Topic :: Security :: Cryptography,2026-12-13T07:52:00+00:00,2027-01-02T06:52:54+00:00,https://github.com/01ashwani/astraos-guard,,,,,NOASSERTION,"ai-security, prompt-injection, mcp-security, dlp, post-quantum, cnsa-2, llm-firewall, cybersecurity, astraos, nebjet"
+semkernels,45025007,,,,2026-12-13T07:51:53+00:00,2027-01-02T06:52:54+00:00,,,,,,,
+stls-identity,45024993,,,,2026-12-13T07:50:52+00:00,2027-01-02T06:52:54+00:00,,,,,,,
+schemashim,45024990,,,,2026-12-13T07:49:37+00:00,2027-01-02T06:52:54+00:00,,,,,,,
 btx-skill-jev-judge,45024984,0.3.12,"Batch-judge items with the TypeSafe Jev API: run, summarize and check-key from the command line",Environment :: Console; License :: OSI Approved :: MIT License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3 :: Only; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Programming Language :: Python :: 3.15; Typing :: Typed,2026-12-13T07:48:33+00:00,2026-12-13T08:37:40+00:00,https://github.com/bitranox/btx-skill-jev-judge,v0.3.12,1,skills/jev-judge/SKILL.md,agent-skills; ai-agents; anthropic; batch-processing; classification; claude; claude-code; claude-code-plugin; claude-code-skills; cli; data-labeling; developer-tools; jev; llm; llm-judge; pypi; python; typesafe; uvx,MIT,"batch, claude-code-skill, cli, jev, llm-judge, typesafe"
 again-cli,45024949,,,,2026-12-13T07:46:56+00:00,2027-01-02T06:37:57+00:00,,,,,,,
 djlogd,45024868,,,,2026-12-13T07:44:22+00:00,2027-01-02T06:37:57+00:00,,,,,,,
