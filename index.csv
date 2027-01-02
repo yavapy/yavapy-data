@@ -196114,16 +196114,16 @@ aioteleco,41439701,,,,2026-09-25T05:20:11+00:00,2027-01-02T11:22:52+00:00,,,,,,,
 z-omni-logger,41439649,,,,2026-09-25T05:17:41+00:00,2027-01-02T11:22:52+00:00,,,,,,,
 tidequant,41439644,,,,2026-09-25T05:17:28+00:00,2027-01-02T11:22:52+00:00,,,,,,,
 simphone,41439591,,,,2026-09-25T05:15:50+00:00,2027-01-02T11:22:52+00:00,,,,,,,
-gdcutils,41439588,,,,,,,,,,,,
-zigotrace-partner,41439567,,,,,,,,,,,,
-shelf-life,41439500,,,,,,,,,,,,
-teeth,41439482,,,,,,,,,,,,
-passrate,41439459,,,,,,,,,,,,
-astblock,41439334,,,,,,,,,,,,
-openbot-mcp,41439296,,,,,,,,,,,,
-homefield,41439288,,,,,,,,,,,,
-readme-lies,41439267,,,,,,,,,,,,
-neuralyzer,41439247,,,,,,,,,,,,
+gdcutils,41439588,,,,2026-09-25T05:15:49+00:00,2027-01-02T11:38:10+00:00,,,,,,,
+zigotrace-partner,41439567,,,,2026-09-25T05:15:16+00:00,2027-01-02T11:38:10+00:00,,,,,,,
+shelf-life,41439500,0.1.0,How long does your agent code actually survive? Survival analysis on your git history.,Environment :: Console; Programming Language :: Python :: 3; Topic :: Software Development :: Testing,2026-09-25T05:13:47+00:00,2027-01-02T11:38:10+00:00,https://github.com/sandeepsirodia/shelf-life,v0.1.0,0,,ai-agents; claude-code; code-quality; developer-tools; git; kaplan-meier; statistics; survival-analysis,MIT,"survival-analysis, git, ai-agents, claude-code, code-quality, statistics"
+teeth,41439482,0.1.0,Your tests are green. Do they bite? Diff-scoped mutation testing for agent-written code.,Environment :: Console; Programming Language :: Python :: 3; Topic :: Software Development :: Testing,2026-09-25T05:13:31+00:00,2027-01-02T11:38:10+00:00,https://github.com/sandeepsirodia/teeth,v0.1.0,0,,ai-agents; claude-code; code-review; developer-tools; javascript; mutation-testing; python; testing,MIT,"mutation-testing, testing, claude-code, ai-agents, code-review, ci"
+passrate,41439459,0.1.0,"lucky: hyperfine, but for pass rates. Is it better, or did you get lucky?",Environment :: Console; Programming Language :: Python :: 3; Topic :: Software Development :: Testing,2026-09-25T05:13:08+00:00,2027-01-02T11:38:10+00:00,https://github.com/sandeepsirodia/lucky,v0.1.0,0,,benchmark; cli; developer-tools; evals; flaky-tests; llm; statistics; testing,MIT,"statistics, flaky-tests, evals, llm, benchmark, ab-testing, cli"
+astblock,41439334,,,,2026-09-25T05:08:22+00:00,2027-01-02T11:38:10+00:00,,,,,,,
+openbot-mcp,41439296,,,,2026-09-25T05:07:16+00:00,2027-01-02T11:38:10+00:00,,,,,,,
+homefield,41439288,0.2.0,Benchmarks are away games. Rank coding agents on your own repo's git history.,Environment :: Console; Programming Language :: Python :: 3; Topic :: Software Development :: Testing,2026-09-25T05:06:53+00:00,2027-01-02T11:38:10+00:00,https://github.com/sandeepsirodia/homefield,v0.2.0,0,,ai-agents; benchmark; claude-code; codex; developer-tools; evals; llm; swe-bench,MIT,"benchmark, ai-agents, claude-code, codex, evals, llm"
+readme-lies,41439267,0.1.0,"Your README is lying. Catches docs that reference scripts, files, anchors and symbols that no longer exist.",Environment :: Console; Programming Language :: Python :: 3; Topic :: Documentation,2026-09-25T05:06:15+00:00,2027-01-02T11:38:10+00:00,https://github.com/sandeepsirodia/readme-lies,v0.1.0,0,,ci; developer-tools; docs; documentation; github-actions; linter; markdown; readme,MIT,"documentation, readme, lint, ci, markdown, docs-drift"
+neuralyzer,41439247,0.1.0,Make your AI agent forget the secrets it saw. Finds and redacts API keys in Claude Code / Codex transcripts.,Environment :: Console; Programming Language :: Python :: 3; Topic :: Security,2026-09-25T05:05:00+00:00,2027-01-02T11:38:10+00:00,https://github.com/sandeepsirodia/neuralyzer,v0.1.0,0,,ai-agents; claude-code; cli; codex; privacy; redaction; secrets; security,MIT,"claude-code, codex, secrets, security, ai-agents, redaction"
 jgtpricedb-util,41439242,,,,,,,,,,,,
 kaparoo-python,41439239,,,,,,,,,,,,
 nlp-lab-experiments,41439108,,,,,,,,,,,,
