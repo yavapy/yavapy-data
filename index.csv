@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-kapfinance,46130960,,,,2026-12-11T19:11:23+00:00,,,,,,,,
-linearcompute,46130959,,,,,,,,,,,,
-fsdp2-verifier,46130950,,,,,,,,,,,,
-unitroot,46130947,,,,,,,,,,,,
-verovo-buyer-ledger,46130946,,,,,,,,,,,,
-verovo,46130937,0.13.0,"Buyer-side AI service charge and delivery review, supported bill recounts and local agent diagnostics. Zero external dependencies.",Development Status :: 3 - Alpha; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.9; Topic :: Software Development :: Quality Assurance,2026-11-04T04:32:29+00:00,,,,,,,,"agent, codex, claude, observability, measurement, healthcheck, conformance"
-fem3d,46130936,,,,,,,,,,,,
-sorb-mcp,46130935,,,,2026-11-11T08:25:02+00:00,,,,,,,,
-opcua-nodeset-linker,46130934,,,,2026-11-10T08:34:01+00:00,,,,,,,,
-modelglot,46130925,,,,2027-01-01T01:25:49+00:00,,,,,,,,
+kapfinance,46130960,,,,2027-01-02T09:57:18+00:00,2027-01-02T10:37:35+00:00,,,,,,,
+linearcompute,46130959,,,,2027-01-02T09:57:17+00:00,2027-01-02T10:37:35+00:00,,,,,,,
+fsdp2-verifier,46130950,,,,2027-01-02T10:34:48+00:00,2027-01-02T10:37:35+00:00,,,,,,,
+unitroot,46130947,,,,2027-01-02T09:56:59+00:00,2027-01-02T10:37:35+00:00,,,,,,,
+verovo-buyer-ledger,46130946,2.3.1,Compatibility alias for the Buyer Ledger now shipped inside the unified verovo distribution.,Development Status :: 6 - Mature; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.9,2027-01-02T09:56:58+00:00,2027-01-02T10:37:35+00:00,https://github.com/roy-tong/Verovo,v2.3.1,1,skills/verovo/SKILL.md,acceptance-testing; agent-economics; ai-agents; ai-billing; ai-cost; ai-finops; audit-trail; buyer-tools; cli; conformance; cost-per-success; delivery-verification; invoice-reconciliation; invoice-verification; mcp; ovo-lab; spend-audit; token-accounting; tool-selection; usage-based-billing,MIT,"verovo, buyer-ledger, compatibility"
+verovo,46130937,2.3.1,Check AI bills against your own records and compare the cost of tools and sources on tasks your team accepts.,Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.9; Topic :: Software Development :: Quality Assurance,2027-01-02T09:56:50+00:00,2027-01-02T10:37:35+00:00,https://github.com/roy-tong/Verovo,v2.3.1,1,skills/verovo/SKILL.md,acceptance-testing; agent-economics; ai-agents; ai-billing; ai-cost; ai-finops; audit-trail; buyer-tools; cli; conformance; cost-per-success; delivery-verification; invoice-reconciliation; invoice-verification; mcp; ovo-lab; spend-audit; token-accounting; tool-selection; usage-based-billing,MIT,"agent, codex, claude, ai-billing, invoice-reconciliation, agent-economics, tool-selection, mcp, buyer-ledger"
+fem3d,46130936,,,,2027-01-02T09:56:50+00:00,2027-01-02T10:37:35+00:00,,,,,,,
+sorb-mcp,46130935,,,,2027-01-02T09:56:48+00:00,2027-01-02T10:37:35+00:00,,,,,,,
+opcua-nodeset-linker,46130934,,,,2027-01-02T09:56:47+00:00,2027-01-02T10:37:35+00:00,,,,,,,
+modelglot,46130925,,,,2027-01-02T10:28:32+00:00,2027-01-02T10:37:35+00:00,,,,,,,
 sarj-python-lint,46130922,,,,2026-12-30T04:35:41+00:00,,,,,,,,
 ai-automation-toolkit,46130913,,,,2027-01-02T09:22:54+00:00,,,,,,,,
 dataspring-cli,46130908,0.6.0,DataSpring CLI - Query metrics and manage dashboards from the terminal,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Intended Audience :: Science/Research; License :: Other/Proprietary License; Operating System :: OS Independent; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Programming Language :: Python :: 3.14; Topic :: Database; Topic :: Scientific/Engineering :: Information Analysis,2026-11-02T11:39:26+00:00,,,,,,,,"analytics, bi, dashboard, dbt, metricflow, metrics"
