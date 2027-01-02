@@ -1,14 +1,14 @@
 name,serial,version,summary,classifiers,released_at,checked_at,repo_url,tag,skill_count,skill_path,topics,license,keywords
-socktty,46151568,,,,,,,,,,,,
-aistash,46151566,,,,2026-12-13T03:45:59+00:00,,,,,,,,
-ingot-grpcio,46151564,,,,2026-12-05T06:35:52+00:00,,,,,,,,
-check-pdf-numbers,46151561,,,,,,,,,,,,
-lncrawl,46151558,,,,,,,,,,,,
-ingot-starlette,46151557,,,,2026-12-05T06:36:02+00:00,,,,,,,,
-servicetrees,46151550,,,,2026-12-01T09:26:48+00:00,,,,,,,,
-welltaut,46151548,,,,,,,,,,,,
-pvsyst-cli-mcp,46151546,,,,2026-12-25T20:43:33+00:00,,,,,,,,
-mindroom,46151543,,,,2026-12-30T03:33:44+00:00,,,,,,,,
+socktty,46151568,1.0.1,"Hardened cross-platform multi-protocol WebSocket terminal CLI (ttyd, GoTTY, Terminado/Jupyter, Proxmox VE, raw PTY).",Development Status :: 5 - Production/Stable; Environment :: Console; Intended Audience :: Developers; Intended Audience :: System Administrators; Operating System :: MacOS; Operating System :: Microsoft :: Windows :: Windows 10; Operating System :: Microsoft :: Windows :: Windows 11; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.10; Programming Language :: Python :: 3.11; Programming Language :: Python :: 3.12; Programming Language :: Python :: 3.13; Topic :: System :: Shells; Topic :: System :: Systems Administration; Topic :: Terminals,2027-01-02T18:24:41+00:00,2027-01-02T18:37:37+00:00,https://github.com/Lustaly/socktty,v1.0.1,0,,cli; conpty; gotty; gotty-cli; jupyter; jupyter-cli; proxmox; proxmox-cli; pty; python; terminado; terminado-cli; terminal; termproxy; ttyd; ttyd-cli; websocket; websocket-cli; webtty; xterm-cli,MIT,"websocket, terminal, cli, ttyd, gotty, terminado, jupyter, proxmox, termproxy, pty, conpty"
+aistash,46151566,,,,2027-01-02T18:13:11+00:00,2027-01-02T18:37:37+00:00,,,,,,,
+ingot-grpcio,46151564,,,,2027-01-02T18:12:47+00:00,2027-01-02T18:37:37+00:00,,,,,,,
+check-pdf-numbers,46151561,0.1.0,"Find the places where the text of a PDF says something else than its page: footnote marks stuck to prices, crossed-out values, ticked boxes, hidden text.",Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; Operating System :: OS Independent; Programming Language :: Python :: 3; Topic :: Text Processing,2027-01-02T18:12:38+00:00,2027-01-02T18:37:37+00:00,https://github.com/mbakuzi73/check-pdf-numbers,v0.1.0,1,skills/check-pdf-numbers/SKILL.md,agent-skills; ai-agents; document-ai; llm; pdf; pdf-parser; python; rag,MIT,"ai-agents, document-ai, llm, pdf, pdf-parser, pdfplumber, rag, text-extraction"
+lncrawl,46151558,,,,2027-01-02T18:12:36+00:00,2027-01-02T18:37:37+00:00,,,,,,,
+ingot-starlette,46151557,,,,2027-01-02T18:12:34+00:00,2027-01-02T18:37:37+00:00,,,,,,,
+servicetrees,46151550,,,,2027-01-02T18:37:28+00:00,2027-01-02T18:37:37+00:00,,,,,,,
+welltaut,46151548,,,,2027-01-02T18:12:29+00:00,2027-01-02T18:37:37+00:00,,,,,,,
+pvsyst-cli-mcp,46151546,,,,2027-01-02T18:12:09+00:00,2027-01-02T18:37:37+00:00,,,,,,,
+mindroom,46151543,,,,2027-01-02T18:12:02+00:00,2027-01-02T18:37:37+00:00,,,,,,,
 hindsight-gate,46151541,,,,,,,,,,,,
 minomodul,46151540,,,,,,,,,,,,
 pmcp,46151535,8.1.0,PMCP - Progressive MCP: Minimal context bloat with on-demand tool discovery,Development Status :: 4 - Beta; Environment :: Console; Intended Audience :: Developers; License :: OSI Approved :: MIT License; Operating System :: MacOS; Operating System :: Microsoft :: Windows; Operating System :: POSIX :: Linux; Programming Language :: Python :: 3; Programming Language :: Python :: 3.12; Topic :: Internet :: WWW/HTTP; Topic :: Software Development :: Libraries :: Application Frameworks; Typing :: Typed,2027-01-01T18:18:18+00:00,,https://github.com/Consiliency/pmcp,v8.1.0,1,src/pmcp/skills/builtin/gateway-health/SKILL.md,,MIT,"ai, anthropic, claude, disclosure, llm, mcp, progressive"
